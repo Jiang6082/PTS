@@ -1,8 +1,8 @@
 # Part-Time Internship Scan (v1: ATS boards)
 
-Scanned: 2026-11-27T21:52:27.138Z
+Scanned: 2026-11-28T20:48:50.174Z
 Employers in universe: 308
-Employers with at least one live ATS board: 244
+Employers with at least one live ATS board: 247
 Part-time roles: 3
 Term-time roles, hours not stated: 2
 
@@ -24,6 +24,7 @@ Criteria: open posting on an official ATS board; intern / student / co-op / fell
 - Google
 - Meta
 - Apple
+- Netflix
 - Mistral AI
 - Anysphere (Cursor)
 - dbt Labs
@@ -31,14 +32,10 @@ Criteria: open posting on an official ATS board; intern / student / co-op / fell
 - Retool
 - Inmar Intelligence
 - Chainalysis
-- Morningstar
-- S&P Global
-- Arrowstreet
+- Russell Investments
 - Two Sigma
 - Citadel
 - D. E. Shaw
-- Blue Owl Capital
-- Oaktree Capital Management
 - KKR
 - Carlyle
 - Bain Capital

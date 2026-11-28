@@ -1,8 +1,8 @@
 # Part-Time Internship Scan v2
 
-Scanned: 2026-11-27T21:55:54.768Z
+Scanned: 2026-11-28T20:52:10.760Z
 Employers searched: 308
-Career pages checked: 720
+Career pages checked: 721
 Part-time roles: 3
 Term-time roles, hours not stated: 2
 
@@ -86,8 +86,8 @@ _None._
 - Apollo Global Management
 - Ares Management
 - Ariel Investments
+- Arrowstreet
 - Asana
-- Automattic
 - Avant
 - B2C2
 - Baillie Gifford
@@ -101,6 +101,7 @@ _None._
 - Betterment
 - Blackstone
 - Blockhouse
+- Blue Owl Capital
 - Braviant Holdings
 - Brex
 - Bridgewater Associates
@@ -203,17 +204,18 @@ _None._
 - Modal
 - MongoDB
 - Morgan Stanley
+- Morningstar
 - Motorola Solutions
 - Mozilla
 - NVIDIA
 - Nasdaq
 - Nationwide
-- Netflix
 - Neuberger Berman
 - Northern Trust Asset Management
 - Northwestern Mutual
 - Nubank
 - Nuveen
+- Oaktree Capital Management
 - Old Mission Capital
 - OpenAI
 - Optiver
@@ -238,7 +240,7 @@ _None._
 - Ripple
 - Robinhood
 - Roblox
-- Russell Investments
+- S&P Global
 - Salesforce
 - Samsara
 - Scale AI
@@ -299,14 +301,13 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Adobe
 - Apple
 - Argonne National Laboratory
-- Arrowstreet
+- Automattic
 - BMO Capital Markets
 - Bain Capital Ventures
 - Bank of America
 - Barclays
 - BlackRock
 - Bloomberg
-- Blue Owl Capital
 - Brevan Howard
 - Calamos Investments
 - Capital One
@@ -347,18 +348,17 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Madison Dearborn Partners
 - Mastercard
 - Meta
-- Morningstar
 - NEA
 - NORC at the University of Chicago
+- Netflix
 - OCA Ventures
-- Oaktree Capital Management
 - Origin Ventures
 - Pacific Life
 - Packback
 - Pritzker Group Venture Capital
 - Pritzker Private Capital
 - Retool
-- S&P Global
+- Russell Investments
 - ShipBob
 - Snowflake
 - State Street
