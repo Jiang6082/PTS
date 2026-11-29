@@ -1,6 +1,6 @@
 # Current Part-Time Roles Not In Your Tracker
 
-Current scan: 2026-11-28T20:52:10.760Z
+Current scan: 2026-11-29T21:16:59.869Z
 Historical tracker URLs: 0
 Current roles absent from tracker: 5
 

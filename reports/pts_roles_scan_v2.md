@@ -1,6 +1,6 @@
 # Part-Time Internship Scan v2
 
-Scanned: 2026-11-28T20:52:10.760Z
+Scanned: 2026-11-29T21:16:59.869Z
 Employers searched: 308
 Career pages checked: 721
 Part-time roles: 3
@@ -215,7 +215,6 @@ _None._
 - Northwestern Mutual
 - Nubank
 - Nuveen
-- Oaktree Capital Management
 - Old Mission Capital
 - OpenAI
 - Optiver
@@ -240,6 +239,7 @@ _None._
 - Ripple
 - Robinhood
 - Roblox
+- Russell Investments
 - S&P Global
 - Salesforce
 - Samsara
@@ -352,13 +352,13 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - NORC at the University of Chicago
 - Netflix
 - OCA Ventures
+- Oaktree Capital Management
 - Origin Ventures
 - Pacific Life
 - Packback
 - Pritzker Group Venture Capital
 - Pritzker Private Capital
 - Retool
-- Russell Investments
 - ShipBob
 - Snowflake
 - State Street

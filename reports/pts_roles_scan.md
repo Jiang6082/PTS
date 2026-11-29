@@ -1,6 +1,6 @@
 # Part-Time Internship Scan (v1: ATS boards)
 
-Scanned: 2026-11-28T20:48:50.174Z
+Scanned: 2026-11-29T21:13:16.748Z
 Employers in universe: 308
 Employers with at least one live ATS board: 247
 Part-time roles: 3
@@ -32,10 +32,10 @@ Criteria: open posting on an official ATS board; intern / student / co-op / fell
 - Retool
 - Inmar Intelligence
 - Chainalysis
-- Russell Investments
 - Two Sigma
 - Citadel
 - D. E. Shaw
+- Oaktree Capital Management
 - KKR
 - Carlyle
 - Bain Capital
