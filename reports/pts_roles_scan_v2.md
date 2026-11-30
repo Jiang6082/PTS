@@ -1,10 +1,10 @@
 # Part-Time Internship Scan v2
 
-Scanned: 2026-11-29T21:16:59.869Z
+Scanned: 2026-11-30T10:45:08.749Z
 Employers searched: 308
 Career pages checked: 721
-Part-time roles: 3
-Term-time roles, hours not stated: 2
+Part-time roles: 4
+Term-time roles, hours not stated: 1
 
 Scope: part-time / academic-year / term-time internships (fall 2026, winter and spring 2027) in software engineering, data (data science, analytics, ML, data engineering) and finance (asset management, hedge funds, investment research, PE/VC, fintech), plus VC scout programs and UChicago student research-assistant roles. Remote in the US only, except UChicago roles. Summer-only, full-time off-cycle co-ops, senior, PhD/MBA-only and roles running past June 2027 are excluded.
 
@@ -32,15 +32,15 @@ _None._
 
 _None._
 
-### UChicago RA / Student (0)
+### UChicago RA / Student (1)
 
-_None._
+- **University of Chicago** - [Research Assistant](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Research-Assistant_JR35821) - Chicago, IL - Confirmed official posting (Official ATS Workday:uchicago/External): part-time (commitment: Part time); on campus / Chicago
 
 ## Term-Time Roles, Hours Not Stated (check the posting)
 
-### Software (1)
+### Software (0)
 
-- **Notion** - [Software Engineer Intern, Mobile (Winter 2027)](https://jobs.ashbyhq.com/notion/2b587e66-deac-421a-a824-9415ba78b5a7) - San Francisco, California - Confirmed official posting (Official ATS Ashby:notion): hours not stated; term: Winter 2027; fully remote
+_None._
 
 ### Data (1)
 
@@ -198,7 +198,6 @@ _None._
 - Mercor
 - Mercury
 - Merkle Science
-- Microsoft
 - Millennium
 - Mistral AI
 - Modal
@@ -210,11 +209,14 @@ _None._
 - NVIDIA
 - Nasdaq
 - Nationwide
+- Netflix
 - Neuberger Berman
 - Northern Trust Asset Management
 - Northwestern Mutual
+- Notion
 - Nubank
 - Nuveen
+- Oaktree Capital Management
 - Old Mission Capital
 - OpenAI
 - Optiver
@@ -268,7 +270,6 @@ _None._
 - TransMarket Group
 - Travelers
 - Twilio
-- University of Chicago
 - Upstart
 - Vanguard
 - Vercel
@@ -348,11 +349,10 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Madison Dearborn Partners
 - Mastercard
 - Meta
+- Microsoft
 - NEA
 - NORC at the University of Chicago
-- Netflix
 - OCA Ventures
-- Oaktree Capital Management
 - Origin Ventures
 - Pacific Life
 - Packback

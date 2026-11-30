@@ -1,14 +1,13 @@
 # Current Part-Time Roles Not In Your Tracker
 
-Current scan: 2026-11-29T21:16:59.869Z
+Current scan: 2026-11-30T10:45:08.749Z
 Historical tracker URLs: 0
 Current roles absent from tracker: 5
 
 These roles are not in inputs/internship_tracker.csv (add URLs there as you apply). They are not necessarily newly posted.
 
-### Software (2)
+### Software (1)
 
-- **Notion** - [Software Engineer Intern, Mobile (Winter 2027)](https://jobs.ashbyhq.com/notion/2b587e66-deac-421a-a824-9415ba78b5a7) - San Francisco, California - Confirmed official posting (Official ATS Ashby:notion): hours not stated; term: Winter 2027; fully remote
 - **OneEthos** - [R&D Intern (Fall 2026/Spring-Summer 2027)](https://job-boards.greenhouse.io/oneethos/jobs/4459193009) - United States - Remote - Confirmed official posting (Official ATS Greenhouse:oneethos): part-time (20 hrs/week max); term: Fall 2026, Spring 2027, Summer 2027; fully remote
 
 ### Data (3)
@@ -25,6 +24,6 @@ _None._
 
 _None._
 
-### UChicago RA / Student (0)
+### UChicago RA / Student (1)
 
-_None._
+- **University of Chicago** - [Research Assistant](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Research-Assistant_JR35821) - Chicago, IL - Confirmed official posting (Official ATS Workday:uchicago/External): part-time (commitment: Part time); on campus / Chicago

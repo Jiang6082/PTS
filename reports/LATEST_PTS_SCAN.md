@@ -1,24 +1,25 @@
 # PTS Latest Part-Time Internship Scan
 
-Last updated: 2026-11-29T21:16:59.869Z
+Last updated: 2026-11-30T10:45:08.749Z
 
 ## Summary
 
 - Employers searched: 308
 - Career pages checked: 721
-- Current roles: 5 (3 part-time, 2 term-time with hours not stated)
+- Current roles: 5 (4 part-time, 1 term-time with hours not stated)
 - New stable job URLs since previous scan: 0
 - No longer present since previous scan: 0
 - Employers with matching roles: 5
 - Confirmed no open postings: 4
-- Openings but no matching role: 225
-- Could not fully verify: 74
+- Openings but no matching role: 226
+- Could not fully verify: 73
 
 ## Roles By Employer Category
 
 - Remote-First Companies: 2
-- High-Growth Startups & Dev Tools: 2
 - AI & Data Companies: 1
+- High-Growth Startups & Dev Tools: 1
+- UChicago & Research: 1
 
 ## New Roles Since Previous Scan
 
