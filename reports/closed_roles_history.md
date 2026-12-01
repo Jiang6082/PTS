@@ -1,11 +1,15 @@
 # Closed / Removed Roles History
 
-Total closures recorded: 7
-Last updated: 2026-11-30T10:45:08.749Z
+Total closures recorded: 8
+Last updated: 2026-12-01T03:45:52.812Z
 
 Each role below was present in an earlier scan and absent in a later one. "Detected closed" is the first scan that no longer saw the posting; it actually came down sometime between the previous scan and that one. Roles later seen open again are annotated as reopened.
 
 ## Closures By Date Detected
+
+### 2026-12-01 (1)
+
+- **Notion** - [Software Engineer Intern, Mobile (Winter 2027)](https://jobs.ashbyhq.com/notion/2b587e66-deac-421a-a824-9415ba78b5a7) - San Francisco, California
 
 ### 2026-11-24 (1)
 

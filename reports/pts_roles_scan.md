@@ -1,10 +1,10 @@
 # Part-Time Internship Scan (v1: ATS boards)
 
-Scanned: 2026-11-30T10:41:19.823Z
+Scanned: 2026-12-01T03:41:57.685Z
 Employers in universe: 308
-Employers with at least one live ATS board: 248
+Employers with at least one live ATS board: 247
 Part-time roles: 4
-Term-time roles, hours not stated: 1
+Term-time roles, hours not stated: 0
 
 Criteria: open posting on an official ATS board; intern / student / co-op / fellow / scout / research-assistant role; software, data or finance (asset management, hedge funds, research, PE/VC, fintech) work; part-time signal (commitment field, title, <=30 hrs/week, academic-year or while-enrolled wording) or a fall/winter/spring term inside Oct 2026 - Jun 2027 with no full-time statement; remote in the US (UChicago roles may be on campus). Excludes summer-only, full-time off-cycle co-ops, senior, PhD/MBA-only, investment banking / corporate finance, and roles dated outside the window.
 
@@ -17,7 +17,7 @@ Criteria: open posting on an official ATS board; intern / student / co-op / fell
 
 ## Term-Time Roles, Hours Not Stated
 
-- **Stand Together** — [KIP Spring 2027 - Policy Data Analyst Intern - Empire Center for Public Policy](https://jobs.lever.co/standtogether/35deb481-fc0b-4513-abf5-68880006189b) — New York (Data; hours not stated; term: Spring 2027; fully remote)
+_None._
 
 ## Employers Without A Live ATS Board (v1)
 
@@ -66,6 +66,7 @@ Criteria: open posting on an official ATS board; intern / student / co-op / fell
 - Lightbank
 - OCA Ventures
 - Sensiba
+- U.S. Bank
 - Goldman Sachs
 - Citi
 - ShipBob

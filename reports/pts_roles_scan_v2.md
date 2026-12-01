@@ -1,10 +1,10 @@
 # Part-Time Internship Scan v2
 
-Scanned: 2026-11-30T10:45:08.749Z
+Scanned: 2026-12-01T03:45:52.812Z
 Employers searched: 308
 Career pages checked: 721
 Part-time roles: 4
-Term-time roles, hours not stated: 1
+Term-time roles, hours not stated: 0
 
 Scope: part-time / academic-year / term-time internships (fall 2026, winter and spring 2027) in software engineering, data (data science, analytics, ML, data engineering) and finance (asset management, hedge funds, investment research, PE/VC, fintech), plus VC scout programs and UChicago student research-assistant roles. Remote in the US only, except UChicago roles. Summer-only, full-time off-cycle co-ops, senior, PhD/MBA-only and roles running past June 2027 are excluded.
 
@@ -42,9 +42,9 @@ _None._
 
 _None._
 
-### Data (1)
+### Data (0)
 
-- **Stand Together** - [KIP Spring 2027 - Policy Data Analyst Intern - Empire Center for Public Policy](https://jobs.lever.co/standtogether/35deb481-fc0b-4513-abf5-68880006189b) - New York - Confirmed official posting (Official ATS Lever:standtogether): hours not stated; term: Spring 2027; fully remote
+_None._
 
 ### Finance (0)
 
@@ -82,7 +82,6 @@ _None._
 - Anchorage Digital
 - Andreessen Horowitz
 - Anduril
-- Anysphere (Cursor)
 - Apollo Global Management
 - Ares Management
 - Ariel Investments
@@ -257,6 +256,7 @@ _None._
 - Sprout Social
 - Squarepoint Capital
 - Stand Out For Good
+- Stand Together
 - Stripe
 - Supabase
 - T. Rowe Price
@@ -300,6 +300,7 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 
 - Accel
 - Adobe
+- Anysphere (Cursor)
 - Apple
 - Argonne National Laboratory
 - Automattic

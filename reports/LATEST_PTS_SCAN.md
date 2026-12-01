@@ -1,22 +1,22 @@
 # PTS Latest Part-Time Internship Scan
 
-Last updated: 2026-11-30T10:45:08.749Z
+Last updated: 2026-12-01T03:45:52.812Z
 
 ## Summary
 
 - Employers searched: 308
 - Career pages checked: 721
-- Current roles: 5 (4 part-time, 1 term-time with hours not stated)
-- New stable job URLs since previous scan: 0
-- No longer present since previous scan: 0
-- Employers with matching roles: 5
+- Current roles: 4 (4 part-time, 0 term-time with hours not stated)
+- New stable job URLs since previous scan: 1
+- No longer present since previous scan: 1
+- Employers with matching roles: 4
 - Confirmed no open postings: 4
 - Openings but no matching role: 226
-- Could not fully verify: 73
+- Could not fully verify: 74
 
 ## Roles By Employer Category
 
-- Remote-First Companies: 2
+- Remote-First Companies: 1
 - AI & Data Companies: 1
 - High-Growth Startups & Dev Tools: 1
 - UChicago & Research: 1
@@ -39,13 +39,13 @@ _None._
 
 _None._
 
-### UChicago RA / Student (0)
+### UChicago RA / Student (1)
 
-_None._
+- **University of Chicago** - [Research Assistant](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Research-Assistant_JR35821) - Chicago, IL
 
 ## No Longer Present
 
-_None._
+- **Notion** - [Software Engineer Intern, Mobile (Winter 2027)](https://jobs.ashbyhq.com/notion/2b587e66-deac-421a-a824-9415ba78b5a7) - San Francisco, California
 
 ## Full Reports
 
