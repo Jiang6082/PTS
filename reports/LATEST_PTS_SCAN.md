@@ -1,25 +1,24 @@
 # PTS Latest Part-Time Internship Scan
 
-Last updated: 2026-12-01T03:45:52.812Z
+Last updated: 2026-12-02T11:42:05.441Z
 
 ## Summary
 
 - Employers searched: 308
 - Career pages checked: 721
-- Current roles: 4 (4 part-time, 0 term-time with hours not stated)
-- New stable job URLs since previous scan: 1
+- Current roles: 3 (3 part-time, 0 term-time with hours not stated)
+- New stable job URLs since previous scan: 0
 - No longer present since previous scan: 1
-- Employers with matching roles: 4
-- Confirmed no open postings: 4
-- Openings but no matching role: 226
-- Could not fully verify: 74
+- Employers with matching roles: 3
+- Confirmed no open postings: 5
+- Openings but no matching role: 184
+- Could not fully verify: 116
 
 ## Roles By Employer Category
 
 - Remote-First Companies: 1
 - AI & Data Companies: 1
 - High-Growth Startups & Dev Tools: 1
-- UChicago & Research: 1
 
 ## New Roles Since Previous Scan
 
@@ -39,13 +38,13 @@ _None._
 
 _None._
 
-### UChicago RA / Student (1)
+### UChicago RA / Student (0)
 
-- **University of Chicago** - [Research Assistant](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Research-Assistant_JR35821) - Chicago, IL
+_None._
 
 ## No Longer Present
 
-- **Notion** - [Software Engineer Intern, Mobile (Winter 2027)](https://jobs.ashbyhq.com/notion/2b587e66-deac-421a-a824-9415ba78b5a7) - San Francisco, California
+- **Stand Together** - [KIP Spring 2027 - Policy Data Analyst Intern - Empire Center for Public Policy](https://jobs.lever.co/standtogether/35deb481-fc0b-4513-abf5-68880006189b) - New York
 
 ## Full Reports
 

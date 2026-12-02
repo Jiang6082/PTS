@@ -1,10 +1,10 @@
 # New Part-Time Roles Since Last Run
 
-Previous scan: 2026-11-30T10:45:08.749Z
-Current scan: 2026-12-01T03:45:52.812Z
-Previous rows: 5
-Current rows: 4
-New stable job URLs: 1
+Previous scan: 2026-12-01T03:45:52.812Z
+Current scan: 2026-12-02T11:42:05.441Z
+Previous rows: 4
+Current rows: 3
+New stable job URLs: 0
 No longer present: 1
 
 ## New Roles By Track
@@ -25,10 +25,10 @@ _None._
 
 _None._
 
-### UChicago RA / Student (1)
+### UChicago RA / Student (0)
 
-- **University of Chicago** - [Research Assistant](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Research-Assistant_JR35821) - Chicago, IL - Confirmed official posting (Official ATS Workday:uchicago/External): part-time (commitment: Part time); on campus / Chicago
+_None._
 
 ## No Longer Present
 
-- **Notion** - [Software Engineer Intern, Mobile (Winter 2027)](https://jobs.ashbyhq.com/notion/2b587e66-deac-421a-a824-9415ba78b5a7)
+- **Stand Together** - [KIP Spring 2027 - Policy Data Analyst Intern - Empire Center for Public Policy](https://jobs.lever.co/standtogether/35deb481-fc0b-4513-abf5-68880006189b)

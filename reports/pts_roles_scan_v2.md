@@ -1,9 +1,9 @@
 # Part-Time Internship Scan v2
 
-Scanned: 2026-12-01T03:45:52.812Z
+Scanned: 2026-12-02T11:42:05.441Z
 Employers searched: 308
 Career pages checked: 721
-Part-time roles: 4
+Part-time roles: 3
 Term-time roles, hours not stated: 0
 
 Scope: part-time / academic-year / term-time internships (fall 2026, winter and spring 2027) in software engineering, data (data science, analytics, ML, data engineering) and finance (asset management, hedge funds, investment research, PE/VC, fintech), plus VC scout programs and UChicago student research-assistant roles. Remote in the US only, except UChicago roles. Summer-only, full-time off-cycle co-ops, senior, PhD/MBA-only and roles running past June 2027 are excluded.
@@ -32,9 +32,9 @@ _None._
 
 _None._
 
-### UChicago RA / Student (1)
+### UChicago RA / Student (0)
 
-- **University of Chicago** - [Research Assistant](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Research-Assistant_JR35821) - Chicago, IL - Confirmed official posting (Official ATS Workday:uchicago/External): part-time (commitment: Part time); on campus / Chicago
+_None._
 
 ## Term-Time Roles, Hours Not Stated (check the posting)
 
@@ -60,10 +60,11 @@ _None._
 
 ## Confirmed: Enumerated Source Reports No Open Postings
 
+- Baillie Gifford
 - Deel
-- Franklin Templeton
 - GTCR
 - Index Ventures
+- Visa
 
 ## Confirmed: Open Postings Exist, None Matched
 
@@ -75,22 +76,15 @@ _None._
 - Airbnb
 - Airtable
 - Akuna Capital
-- AllianceBernstein
-- Allstate
 - Alpaca
 - Amazon
 - Anchorage Digital
 - Andreessen Horowitz
 - Anduril
-- Apollo Global Management
-- Ares Management
 - Ariel Investments
-- Arrowstreet
 - Asana
 - Avant
 - B2C2
-- Baillie Gifford
-- Bain Capital
 - Basis Technologies
 - Battery Ventures
 - Belvedere Trading
@@ -98,16 +92,12 @@ _None._
 - Benzinga
 - Bessemer Venture Partners
 - Betterment
-- Blackstone
 - Blockhouse
-- Blue Owl Capital
 - Braviant Holdings
 - Brex
 - Bridgewater Associates
 - Buffer
-- CME Group
 - Canonical
-- Capital Group
 - Center for AI Safety
 - Chicago Trading Company
 - Chime
@@ -124,7 +114,6 @@ _None._
 - Datadog
 - Decagon
 - Deutsche Bank
-- Dimensional Fund Advisors
 - Discord
 - DoorDash
 - Dropbox
@@ -139,7 +128,6 @@ _None._
 - FactSet
 - Faire
 - Fidelity Investments
-- Fifth Third Bank
 - Figma
 - Fivetran
 - Flexport
@@ -153,11 +141,8 @@ _None._
 - Geneva Trading
 - GitLab
 - Glean
-- Global Payments
 - Grafana Labs
 - Groupon
-- Grubhub
-- Guardian Life
 - GuidePoint Security
 - Handshake
 - Harris Associates (Oakmark)
@@ -171,60 +156,42 @@ _None._
 - Insight Partners
 - Instacart
 - Intel
-- Invesco
 - Invisible Technologies
 - JPMorgan Chase
-- Jain Global
 - Jane Street
 - Jump Trading
-- KeyBank
 - Keyrock
 - Khan Academy
 - Khosla Ventures
 - Kin Insurance
 - Kleiner Perkins
 - Kraken
-- Lightcast
 - Lightspeed Venture Partners
 - Linear
 - Lucid Software
 - Lyft
-- M&T Bank
-- MFS Investment Management
 - Man Group
-- MassMutual
 - Menlo Ventures
 - Mercor
 - Mercury
 - Merkle Science
+- Microsoft
 - Millennium
 - Mistral AI
 - Modal
 - MongoDB
 - Morgan Stanley
-- Morningstar
-- Motorola Solutions
 - Mozilla
 - NVIDIA
 - Nasdaq
-- Nationwide
 - Netflix
-- Neuberger Berman
-- Northern Trust Asset Management
-- Northwestern Mutual
 - Notion
 - Nubank
-- Nuveen
-- Oaktree Capital Management
 - Old Mission Capital
 - OpenAI
 - Optiver
-- PGIM
-- PIMCO
 - Palantir
 - Paxos
-- PayPal
-- Peak6
 - Pear VC
 - Perplexity
 - Pinterest
@@ -233,15 +200,12 @@ _None._
 - PostHog
 - Qube Research & Technologies
 - Ramp
-- Raymond James
 - Reddit
 - Relativity
 - Replit
 - Ripple
 - Robinhood
 - Roblox
-- Russell Investments
-- S&P Global
 - Salesforce
 - Samsara
 - Scale AI
@@ -259,24 +223,20 @@ _None._
 - Stand Together
 - Stripe
 - Supabase
-- T. Rowe Price
 - TPG
 - Talos
 - The Athletic
-- The Hartford
 - Thrive Capital
 - Toast
 - Tower Research Capital
 - TransMarket Group
-- Travelers
 - Twilio
+- University of Chicago
 - Upstart
-- Vanguard
 - Vercel
 - Verition Fund Management
 - Verkada
 - Virtu Financial
-- Visa
 - Vista Equity Partners
 - Vivid Seats
 - Voleon Group
@@ -285,7 +245,6 @@ _None._
 - Wealthfront
 - Wealthsimple
 - Wellington Management
-- Wells Fargo
 - Wikimedia Foundation
 - William Blair
 - Workday
@@ -300,18 +259,28 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 
 - Accel
 - Adobe
+- AllianceBernstein
+- Allstate
 - Anysphere (Cursor)
+- Apollo Global Management
 - Apple
+- Ares Management
 - Argonne National Laboratory
+- Arrowstreet
 - Automattic
 - BMO Capital Markets
+- Bain Capital
 - Bain Capital Ventures
 - Bank of America
 - Barclays
 - BlackRock
+- Blackstone
 - Bloomberg
+- Blue Owl Capital
 - Brevan Howard
+- CME Group
 - Calamos Investments
+- Capital Group
 - Capital One
 - Carlyle
 - Cboe Global Markets
@@ -324,51 +293,83 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Collide Capital
 - Contrary
 - D. E. Shaw
+- Dimensional Fund Advisors
 - Discover Financial Services
 - Doist
 - FIS
 - Federal Reserve System
 - Felicis
+- Fifth Third Bank
 - First Round Capital (Dorm Room Fund)
 - Fiserv
 - Five Rings
 - Founders Fund
+- Franklin Templeton
 - GenZVC
 - General Catalyst
+- Global Payments
 - Goldman Sachs
 - Google
 - Graham Capital Management
 - Greylock
+- Grubhub
+- Guardian Life
 - HashiCorp
 - Hyde Park Venture Partners
+- Invesco
+- Jain Global
 - Jump Capital
 - KKR
+- KeyBank
 - LPL Financial
 - Lightbank
+- Lightcast
+- M&T Bank
 - M25
+- MFS Investment Management
 - Macquarie
 - Madison Dearborn Partners
+- MassMutual
 - Mastercard
 - Meta
-- Microsoft
+- Morningstar
+- Motorola Solutions
 - NEA
 - NORC at the University of Chicago
+- Nationwide
+- Neuberger Berman
+- Northern Trust Asset Management
+- Northwestern Mutual
+- Nuveen
 - OCA Ventures
+- Oaktree Capital Management
 - Origin Ventures
+- PGIM
+- PIMCO
 - Pacific Life
 - Packback
+- PayPal
+- Peak6
 - Pritzker Group Venture Capital
 - Pritzker Private Capital
+- Raymond James
 - Retool
+- Russell Investments
+- S&P Global
 - ShipBob
 - Snowflake
 - State Street
 - Synchrony
+- T. Rowe Price
 - Tempus AI
+- The Hartford
 - Thoma Bravo
+- Travelers
 - Two Sigma
 - U.S. Bank
 - Uptake
+- Vanguard
 - Viking Global Investors
+- Wells Fargo
 - Wind Point Partners
 - dbt Labs

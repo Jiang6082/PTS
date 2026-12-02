@@ -1,8 +1,8 @@
 # Current Part-Time Roles Not In Your Tracker
 
-Current scan: 2026-12-01T03:45:52.812Z
+Current scan: 2026-12-02T11:42:05.441Z
 Historical tracker URLs: 0
-Current roles absent from tracker: 4
+Current roles absent from tracker: 3
 
 These roles are not in inputs/internship_tracker.csv (add URLs there as you apply). They are not necessarily newly posted.
 
@@ -23,6 +23,6 @@ _None._
 
 _None._
 
-### UChicago RA / Student (1)
+### UChicago RA / Student (0)
 
-- **University of Chicago** - [Research Assistant](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Research-Assistant_JR35821) - Chicago, IL - Confirmed official posting (Official ATS Workday:uchicago/External): part-time (commitment: Part time); on campus / Chicago
+_None._
