@@ -1,6 +1,6 @@
 # PTS Latest Part-Time Internship Scan
 
-Last updated: 2026-12-02T11:42:05.441Z
+Last updated: 2026-12-03T15:46:07.481Z
 
 ## Summary
 
@@ -10,9 +10,9 @@ Last updated: 2026-12-02T11:42:05.441Z
 - New stable job URLs since previous scan: 0
 - No longer present since previous scan: 1
 - Employers with matching roles: 3
-- Confirmed no open postings: 5
-- Openings but no matching role: 184
-- Could not fully verify: 116
+- Confirmed no open postings: 4
+- Openings but no matching role: 189
+- Could not fully verify: 112
 
 ## Roles By Employer Category
 
@@ -44,7 +44,7 @@ _None._
 
 ## No Longer Present
 
-- **Stand Together** - [KIP Spring 2027 - Policy Data Analyst Intern - Empire Center for Public Policy](https://jobs.lever.co/standtogether/35deb481-fc0b-4513-abf5-68880006189b) - New York
+- **University of Chicago** - [Research Assistant](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Research-Assistant_JR35821) - Chicago, IL
 
 ## Full Reports
 

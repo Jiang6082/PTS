@@ -1,11 +1,15 @@
 # Closed / Removed Roles History
 
-Total closures recorded: 9
-Last updated: 2026-12-02T11:42:05.441Z
+Total closures recorded: 10
+Last updated: 2026-12-03T15:46:07.481Z
 
 Each role below was present in an earlier scan and absent in a later one. "Detected closed" is the first scan that no longer saw the posting; it actually came down sometime between the previous scan and that one. Roles later seen open again are annotated as reopened.
 
 ## Closures By Date Detected
+
+### 2026-12-03 (1)
+
+- **University of Chicago** - [Research Assistant](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Research-Assistant_JR35821) - Chicago, IL
 
 ### 2026-12-02 (1)
 

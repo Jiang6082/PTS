@@ -1,6 +1,6 @@
 # Part-Time Internship Scan v2
 
-Scanned: 2026-12-02T11:42:05.441Z
+Scanned: 2026-12-03T15:46:07.481Z
 Employers searched: 308
 Career pages checked: 721
 Part-time roles: 3
@@ -60,11 +60,10 @@ _None._
 
 ## Confirmed: Enumerated Source Reports No Open Postings
 
-- Baillie Gifford
 - Deel
 - GTCR
 - Index Ventures
-- Visa
+- Northern Trust Asset Management
 
 ## Confirmed: Open Postings Exist, None Matched
 
@@ -76,6 +75,7 @@ _None._
 - Airbnb
 - Airtable
 - Akuna Capital
+- Allstate
 - Alpaca
 - Amazon
 - Anchorage Digital
@@ -85,6 +85,7 @@ _None._
 - Asana
 - Avant
 - B2C2
+- Bain Capital
 - Basis Technologies
 - Battery Ventures
 - Belvedere Trading
@@ -92,6 +93,7 @@ _None._
 - Benzinga
 - Bessemer Venture Partners
 - Betterment
+- Blackstone
 - Blockhouse
 - Braviant Holdings
 - Brex
@@ -113,7 +115,6 @@ _None._
 - Databricks
 - Datadog
 - Decagon
-- Deutsche Bank
 - Discord
 - DoorDash
 - Dropbox
@@ -127,7 +128,6 @@ _None._
 - ExodusPoint
 - FactSet
 - Faire
-- Fidelity Investments
 - Figma
 - Fivetran
 - Flexport
@@ -143,6 +143,7 @@ _None._
 - Glean
 - Grafana Labs
 - Groupon
+- Grubhub
 - GuidePoint Security
 - Handshake
 - Harris Associates (Oakmark)
@@ -158,6 +159,7 @@ _None._
 - Intel
 - Invisible Technologies
 - JPMorgan Chase
+- Jain Global
 - Jane Street
 - Jump Trading
 - Keyrock
@@ -166,6 +168,7 @@ _None._
 - Kin Insurance
 - Kleiner Perkins
 - Kraken
+- Lightcast
 - Lightspeed Venture Partners
 - Linear
 - Lucid Software
@@ -182,9 +185,9 @@ _None._
 - MongoDB
 - Morgan Stanley
 - Mozilla
-- NVIDIA
 - Nasdaq
 - Netflix
+- Neuberger Berman
 - Notion
 - Nubank
 - Old Mission Capital
@@ -233,11 +236,12 @@ _None._
 - Twilio
 - University of Chicago
 - Upstart
+- Vanguard
 - Vercel
 - Verition Fund Management
 - Verkada
 - Virtu Financial
-- Vista Equity Partners
+- Visa
 - Vivid Seats
 - Voleon Group
 - Walleye Capital
@@ -260,7 +264,6 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Accel
 - Adobe
 - AllianceBernstein
-- Allstate
 - Anysphere (Cursor)
 - Apollo Global Management
 - Apple
@@ -269,12 +272,11 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Arrowstreet
 - Automattic
 - BMO Capital Markets
-- Bain Capital
+- Baillie Gifford
 - Bain Capital Ventures
 - Bank of America
 - Barclays
 - BlackRock
-- Blackstone
 - Bloomberg
 - Blue Owl Capital
 - Brevan Howard
@@ -293,12 +295,14 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Collide Capital
 - Contrary
 - D. E. Shaw
+- Deutsche Bank
 - Dimensional Fund Advisors
 - Discover Financial Services
 - Doist
 - FIS
 - Federal Reserve System
 - Felicis
+- Fidelity Investments
 - Fifth Third Bank
 - First Round Capital (Dorm Room Fund)
 - Fiserv
@@ -312,18 +316,15 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Google
 - Graham Capital Management
 - Greylock
-- Grubhub
 - Guardian Life
 - HashiCorp
 - Hyde Park Venture Partners
 - Invesco
-- Jain Global
 - Jump Capital
 - KKR
 - KeyBank
 - LPL Financial
 - Lightbank
-- Lightcast
 - M&T Bank
 - M25
 - MFS Investment Management
@@ -336,9 +337,8 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Motorola Solutions
 - NEA
 - NORC at the University of Chicago
+- NVIDIA
 - Nationwide
-- Neuberger Berman
-- Northern Trust Asset Management
 - Northwestern Mutual
 - Nuveen
 - OCA Ventures
@@ -368,8 +368,8 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Two Sigma
 - U.S. Bank
 - Uptake
-- Vanguard
 - Viking Global Investors
+- Vista Equity Partners
 - Wells Fargo
 - Wind Point Partners
 - dbt Labs
