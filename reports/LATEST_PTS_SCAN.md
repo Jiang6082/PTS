@@ -1,18 +1,18 @@
 # PTS Latest Part-Time Internship Scan
 
-Last updated: 2026-12-03T15:46:07.481Z
+Last updated: 2026-12-04T21:26:38.100Z
 
 ## Summary
 
 - Employers searched: 308
-- Career pages checked: 721
+- Career pages checked: 722
 - Current roles: 3 (3 part-time, 0 term-time with hours not stated)
 - New stable job URLs since previous scan: 0
-- No longer present since previous scan: 1
+- No longer present since previous scan: 0
 - Employers with matching roles: 3
-- Confirmed no open postings: 4
-- Openings but no matching role: 189
-- Could not fully verify: 112
+- Confirmed no open postings: 7
+- Openings but no matching role: 188
+- Could not fully verify: 110
 
 ## Roles By Employer Category
 
@@ -44,7 +44,7 @@ _None._
 
 ## No Longer Present
 
-- **University of Chicago** - [Research Assistant](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Research-Assistant_JR35821) - Chicago, IL
+_None._
 
 ## Full Reports
 
