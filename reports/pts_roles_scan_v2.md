@@ -1,6 +1,6 @@
 # Part-Time Internship Scan v2
 
-Scanned: 2026-12-05T21:14:07.660Z
+Scanned: 2026-12-06T21:10:36.170Z
 Employers searched: 308
 Career pages checked: 722
 Part-time roles: 3
@@ -61,9 +61,9 @@ _None._
 ## Confirmed: Enumerated Source Reports No Open Postings
 
 - Deel
+- Franklin Templeton
 - GTCR
 - Index Ventures
-- Nasdaq
 - Visa
 
 ## Confirmed: Open Postings Exist, None Matched
@@ -79,13 +79,11 @@ _None._
 - Alpaca
 - Amazon
 - Anchorage Digital
-- Andreessen Horowitz
 - Anduril
 - Ariel Investments
 - Asana
 - Avant
 - B2C2
-- Bain Capital
 - Bain Capital Ventures
 - Basis Technologies
 - Belvedere Trading
@@ -93,7 +91,6 @@ _None._
 - Benzinga
 - Bessemer Venture Partners
 - Betterment
-- Blackstone
 - Blockhouse
 - Braviant Holdings
 - Brex
@@ -141,7 +138,6 @@ _None._
 - Geneva Trading
 - GitLab
 - Glean
-- Global Payments
 - Grafana Labs
 - Groupon
 - Grubhub
@@ -155,11 +151,11 @@ _None._
 - Hugging Face
 - IMC Trading
 - Inmar Intelligence
+- Insight Partners
 - Instacart
 - Intel
 - Invisible Technologies
 - JPMorgan Chase
-- Jain Global
 - Jane Street
 - Jump Trading
 - Keyrock
@@ -178,6 +174,7 @@ _None._
 - Mercor
 - Mercury
 - Merkle Science
+- Microsoft
 - Millennium
 - Mistral AI
 - Modal
@@ -185,7 +182,8 @@ _None._
 - Morgan Stanley
 - Mozilla
 - NVIDIA
-- Neuberger Berman
+- Nasdaq
+- Netflix
 - Notion
 - Nubank
 - Old Mission Capital
@@ -261,6 +259,7 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Adobe
 - AllianceBernstein
 - Allstate
+- Andreessen Horowitz
 - Anysphere (Cursor)
 - Apollo Global Management
 - Apple
@@ -270,10 +269,12 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Automattic
 - BMO Capital Markets
 - Baillie Gifford
+- Bain Capital
 - Bank of America
 - Barclays
 - Battery Ventures
 - BlackRock
+- Blackstone
 - Bloomberg
 - Blue Owl Capital
 - Brevan Howard
@@ -305,9 +306,9 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Fiserv
 - Five Rings
 - Founders Fund
-- Franklin Templeton
 - GenZVC
 - General Catalyst
+- Global Payments
 - Goldman Sachs
 - Google
 - Graham Capital Management
@@ -315,8 +316,8 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Guardian Life
 - HashiCorp
 - Hyde Park Venture Partners
-- Insight Partners
 - Invesco
+- Jain Global
 - Jump Capital
 - KKR
 - KeyBank
@@ -330,13 +331,12 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - MassMutual
 - Mastercard
 - Meta
-- Microsoft
 - Morningstar
 - Motorola Solutions
 - NEA
 - NORC at the University of Chicago
 - Nationwide
-- Netflix
+- Neuberger Berman
 - Northern Trust Asset Management
 - Northwestern Mutual
 - Nuveen
