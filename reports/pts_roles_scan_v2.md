@@ -1,6 +1,6 @@
 # Part-Time Internship Scan v2
 
-Scanned: 2026-12-06T21:10:36.170Z
+Scanned: 2026-12-08T02:53:24.430Z
 Employers searched: 308
 Career pages checked: 722
 Part-time roles: 3
@@ -60,6 +60,7 @@ _None._
 
 ## Confirmed: Enumerated Source Reports No Open Postings
 
+- AllianceBernstein
 - Deel
 - Franklin Templeton
 - GTCR
@@ -79,11 +80,14 @@ _None._
 - Alpaca
 - Amazon
 - Anchorage Digital
+- Andreessen Horowitz
 - Anduril
 - Ariel Investments
+- Arrowstreet
 - Asana
 - Avant
 - B2C2
+- Bain Capital
 - Bain Capital Ventures
 - Basis Technologies
 - Belvedere Trading
@@ -112,6 +116,7 @@ _None._
 - Databricks
 - Datadog
 - Decagon
+- Dimensional Fund Advisors
 - Discord
 - DoorDash
 - Dropbox
@@ -125,6 +130,7 @@ _None._
 - ExodusPoint
 - FactSet
 - Faire
+- Fifth Third Bank
 - Figma
 - Fivetran
 - Flexport
@@ -156,8 +162,10 @@ _None._
 - Intel
 - Invisible Technologies
 - JPMorgan Chase
+- Jain Global
 - Jane Street
 - Jump Trading
+- KeyBank
 - Keyrock
 - Khan Academy
 - Khosla Ventures
@@ -170,22 +178,26 @@ _None._
 - Lucid Software
 - Lyft
 - Man Group
+- MassMutual
 - Menlo Ventures
 - Mercor
 - Mercury
 - Merkle Science
-- Microsoft
 - Millennium
 - Mistral AI
 - Modal
 - MongoDB
 - Morgan Stanley
+- Morningstar
 - Mozilla
 - NVIDIA
 - Nasdaq
+- Nationwide
 - Netflix
+- Neuberger Berman
 - Notion
 - Nubank
+- Oaktree Capital Management
 - Old Mission Capital
 - OpenAI
 - Optiver
@@ -222,6 +234,7 @@ _None._
 - Stand Together
 - Stripe
 - Supabase
+- T. Rowe Price
 - TPG
 - Talos
 - The Athletic
@@ -229,9 +242,11 @@ _None._
 - Toast
 - Tower Research Capital
 - TransMarket Group
+- Travelers
 - Twilio
 - University of Chicago
 - Upstart
+- Vanguard
 - Vercel
 - Verition Fund Management
 - Verkada
@@ -243,6 +258,7 @@ _None._
 - Wealthfront
 - Wealthsimple
 - Wellington Management
+- Wells Fargo
 - Wikimedia Foundation
 - William Blair
 - Workday
@@ -257,19 +273,15 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 
 - Accel
 - Adobe
-- AllianceBernstein
 - Allstate
-- Andreessen Horowitz
 - Anysphere (Cursor)
 - Apollo Global Management
 - Apple
 - Ares Management
 - Argonne National Laboratory
-- Arrowstreet
 - Automattic
 - BMO Capital Markets
 - Baillie Gifford
-- Bain Capital
 - Bank of America
 - Barclays
 - Battery Ventures
@@ -294,14 +306,12 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Contrary
 - D. E. Shaw
 - Deutsche Bank
-- Dimensional Fund Advisors
 - Discover Financial Services
 - Doist
 - FIS
 - Federal Reserve System
 - Felicis
 - Fidelity Investments
-- Fifth Third Bank
 - First Round Capital (Dorm Room Fund)
 - Fiserv
 - Five Rings
@@ -317,10 +327,8 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - HashiCorp
 - Hyde Park Venture Partners
 - Invesco
-- Jain Global
 - Jump Capital
 - KKR
-- KeyBank
 - LPL Financial
 - Lightbank
 - M&T Bank
@@ -328,20 +336,16 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - MFS Investment Management
 - Macquarie
 - Madison Dearborn Partners
-- MassMutual
 - Mastercard
 - Meta
-- Morningstar
+- Microsoft
 - Motorola Solutions
 - NEA
 - NORC at the University of Chicago
-- Nationwide
-- Neuberger Berman
 - Northern Trust Asset Management
 - Northwestern Mutual
 - Nuveen
 - OCA Ventures
-- Oaktree Capital Management
 - Origin Ventures
 - PGIM
 - PIMCO
@@ -359,17 +363,13 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Snowflake
 - State Street
 - Synchrony
-- T. Rowe Price
 - Tempus AI
 - The Hartford
 - Thoma Bravo
-- Travelers
 - Two Sigma
 - U.S. Bank
 - Uptake
-- Vanguard
 - Viking Global Investors
 - Vista Equity Partners
-- Wells Fargo
 - Wind Point Partners
 - dbt Labs
