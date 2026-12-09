@@ -1,9 +1,9 @@
 # Part-Time Internship Scan v2
 
-Scanned: 2026-12-08T02:53:24.430Z
+Scanned: 2026-12-08T23:59:26.320Z
 Employers searched: 308
 Career pages checked: 722
-Part-time roles: 3
+Part-time roles: 2
 Term-time roles, hours not stated: 0
 
 Scope: part-time / academic-year / term-time internships (fall 2026, winter and spring 2027) in software engineering, data (data science, analytics, ML, data engineering) and finance (asset management, hedge funds, investment research, PE/VC, fintech), plus VC scout programs and UChicago student research-assistant roles. Remote in the US only, except UChicago roles. Summer-only, full-time off-cycle co-ops, senior, PhD/MBA-only and roles running past June 2027 are excluded.
@@ -19,9 +19,8 @@ Status guide:
 
 - **OneEthos** - [R&D Intern (Fall 2026/Spring-Summer 2027)](https://job-boards.greenhouse.io/oneethos/jobs/4459193009) - United States - Remote - Confirmed official posting (Official ATS Greenhouse:oneethos): part-time (20 hrs/week max); term: Fall 2026, Spring 2027, Summer 2027; fully remote
 
-### Data (2)
+### Data (1)
 
-- **ACLU** - [Spring 2027 Undergraduate Intern, Technology and Analytics Department- Educate Pod](https://job-boards.greenhouse.io/acluinternships/jobs/8919540002) - Remote/Hybrid- New York City - Confirmed official posting (Official ATS Greenhouse:acluinternships): part-time (commitment: Part-time Intern, National); 20 hrs/wk; term: Spring 2027; fully remote
 - **Anthropic** - [Anthropic Fellows Program, AI Safety & Security](https://job-boards.greenhouse.io/anthropic/jobs/5183044008) - London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA - Confirmed official posting (Official ATS Greenhouse:anthropic): part-time (part-time); 40 hrs/wk; fully remote
 
 ### Finance (0)
@@ -60,9 +59,7 @@ _None._
 
 ## Confirmed: Enumerated Source Reports No Open Postings
 
-- AllianceBernstein
 - Deel
-- Franklin Templeton
 - GTCR
 - Index Ventures
 - Visa
@@ -70,6 +67,7 @@ _None._
 ## Confirmed: Open Postings Exist, None Matched
 
 - 3Red Partners
+- ACLU
 - AQR Capital Management
 - Addepar
 - Affirm
@@ -83,13 +81,12 @@ _None._
 - Andreessen Horowitz
 - Anduril
 - Ariel Investments
-- Arrowstreet
 - Asana
 - Avant
 - B2C2
-- Bain Capital
 - Bain Capital Ventures
 - Basis Technologies
+- Battery Ventures
 - Belvedere Trading
 - Benchling
 - Benzinga
@@ -116,7 +113,6 @@ _None._
 - Databricks
 - Datadog
 - Decagon
-- Dimensional Fund Advisors
 - Discord
 - DoorDash
 - Dropbox
@@ -130,7 +126,6 @@ _None._
 - ExodusPoint
 - FactSet
 - Faire
-- Fifth Third Bank
 - Figma
 - Fivetran
 - Flexport
@@ -146,7 +141,6 @@ _None._
 - Glean
 - Grafana Labs
 - Groupon
-- Grubhub
 - GuidePoint Security
 - Handshake
 - Harris Associates (Oakmark)
@@ -157,15 +151,12 @@ _None._
 - Hugging Face
 - IMC Trading
 - Inmar Intelligence
-- Insight Partners
 - Instacart
 - Intel
 - Invisible Technologies
 - JPMorgan Chase
-- Jain Global
 - Jane Street
 - Jump Trading
-- KeyBank
 - Keyrock
 - Khan Academy
 - Khosla Ventures
@@ -178,7 +169,6 @@ _None._
 - Lucid Software
 - Lyft
 - Man Group
-- MassMutual
 - Menlo Ventures
 - Mercor
 - Mercury
@@ -188,16 +178,12 @@ _None._
 - Modal
 - MongoDB
 - Morgan Stanley
-- Morningstar
 - Mozilla
 - NVIDIA
 - Nasdaq
-- Nationwide
 - Netflix
-- Neuberger Berman
 - Notion
 - Nubank
-- Oaktree Capital Management
 - Old Mission Capital
 - OpenAI
 - Optiver
@@ -234,7 +220,6 @@ _None._
 - Stand Together
 - Stripe
 - Supabase
-- T. Rowe Price
 - TPG
 - Talos
 - The Athletic
@@ -242,23 +227,20 @@ _None._
 - Toast
 - Tower Research Capital
 - TransMarket Group
-- Travelers
 - Twilio
 - University of Chicago
 - Upstart
-- Vanguard
 - Vercel
 - Verition Fund Management
 - Verkada
 - Virtu Financial
+- Vista Equity Partners
 - Vivid Seats
 - Voleon Group
 - Walleye Capital
 - Warburg Pincus
 - Wealthfront
 - Wealthsimple
-- Wellington Management
-- Wells Fargo
 - Wikimedia Foundation
 - William Blair
 - Workday
@@ -273,18 +255,20 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 
 - Accel
 - Adobe
+- AllianceBernstein
 - Allstate
 - Anysphere (Cursor)
 - Apollo Global Management
 - Apple
 - Ares Management
 - Argonne National Laboratory
+- Arrowstreet
 - Automattic
 - BMO Capital Markets
 - Baillie Gifford
+- Bain Capital
 - Bank of America
 - Barclays
-- Battery Ventures
 - BlackRock
 - Blackstone
 - Bloomberg
@@ -306,16 +290,19 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Contrary
 - D. E. Shaw
 - Deutsche Bank
+- Dimensional Fund Advisors
 - Discover Financial Services
 - Doist
 - FIS
 - Federal Reserve System
 - Felicis
 - Fidelity Investments
+- Fifth Third Bank
 - First Round Capital (Dorm Room Fund)
 - Fiserv
 - Five Rings
 - Founders Fund
+- Franklin Templeton
 - GenZVC
 - General Catalyst
 - Global Payments
@@ -323,12 +310,16 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Google
 - Graham Capital Management
 - Greylock
+- Grubhub
 - Guardian Life
 - HashiCorp
 - Hyde Park Venture Partners
+- Insight Partners
 - Invesco
+- Jain Global
 - Jump Capital
 - KKR
+- KeyBank
 - LPL Financial
 - Lightbank
 - M&T Bank
@@ -336,16 +327,21 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - MFS Investment Management
 - Macquarie
 - Madison Dearborn Partners
+- MassMutual
 - Mastercard
 - Meta
 - Microsoft
+- Morningstar
 - Motorola Solutions
 - NEA
 - NORC at the University of Chicago
+- Nationwide
+- Neuberger Berman
 - Northern Trust Asset Management
 - Northwestern Mutual
 - Nuveen
 - OCA Ventures
+- Oaktree Capital Management
 - Origin Ventures
 - PGIM
 - PIMCO
@@ -363,13 +359,17 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Snowflake
 - State Street
 - Synchrony
+- T. Rowe Price
 - Tempus AI
 - The Hartford
 - Thoma Bravo
+- Travelers
 - Two Sigma
 - U.S. Bank
 - Uptake
+- Vanguard
 - Viking Global Investors
-- Vista Equity Partners
+- Wellington Management
+- Wells Fargo
 - Wind Point Partners
 - dbt Labs

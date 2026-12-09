@@ -1,16 +1,15 @@
 # Part-Time Internship Scan (v1: ATS boards)
 
-Scanned: 2026-12-08T02:52:21.317Z
+Scanned: 2026-12-08T23:58:26.704Z
 Employers in universe: 308
-Employers with at least one live ATS board: 208
-Part-time roles: 3
+Employers with at least one live ATS board: 187
+Part-time roles: 2
 Term-time roles, hours not stated: 0
 
 Criteria: open posting on an official ATS board; intern / student / co-op / fellow / scout / research-assistant role; software, data or finance (asset management, hedge funds, research, PE/VC, fintech) work; part-time signal (commitment field, title, <=30 hrs/week, academic-year or while-enrolled wording) or a fall/winter/spring term inside Oct 2026 - Jun 2027 with no full-time statement; remote in the US (UChicago roles may be on campus). Excludes summer-only, full-time off-cycle co-ops, senior, PhD/MBA-only, investment banking / corporate finance, and roles dated outside the window.
 
 ## Part-Time Roles
 
-- **ACLU** — [Spring 2027 Undergraduate Intern, Technology and Analytics Department- Educate Pod](https://job-boards.greenhouse.io/acluinternships/jobs/8919540002) — Remote/Hybrid- New York City (Data; part-time (commitment: Part-time Intern, National); 20 hrs/wk; term: Spring 2027; fully remote)
 - **Anthropic** — [Anthropic Fellows Program, AI Safety & Security](https://job-boards.greenhouse.io/anthropic/jobs/5183044008) — London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA (Data; part-time (part-time); 40 hrs/wk; fully remote)
 - **OneEthos** — [R&D Intern (Fall 2026/Spring-Summer 2027)](https://job-boards.greenhouse.io/oneethos/jobs/4459193009) — United States - Remote (Software; part-time (20 hrs/week max); term: Fall 2026, Spring 2027, Summer 2027; fully remote)
 
@@ -24,7 +23,6 @@ _None._
 - Meta
 - Apple
 - Microsoft
-- Bloomberg
 - Mistral AI
 - Anysphere (Cursor)
 - dbt Labs
@@ -34,26 +32,38 @@ _None._
 - Chainalysis
 - PayPal
 - Visa
+- Mastercard
 - Fiserv
+- FIS
 - Global Payments
 - BlackRock
+- Vanguard
 - Fidelity Investments
+- T. Rowe Price
 - Invesco
+- Franklin Templeton
 - PIMCO
 - PGIM
 - Nuveen
+- AllianceBernstein
 - Capital Group
+- Dimensional Fund Advisors
 - Wellington Management
+- Neuberger Berman
 - MFS Investment Management
 - Russell Investments
 - Northern Trust Asset Management
 - State Street
+- Morningstar
 - S&P Global
 - Baillie Gifford
+- Arrowstreet
 - CME Group
 - LPL Financial
 - Raymond James
+- Millennium
 - Brevan Howard
+- Jain Global
 - Peak6
 - Two Sigma
 - Citadel
@@ -62,6 +72,7 @@ _None._
 - Apollo Global Management
 - Ares Management
 - Blue Owl Capital
+- Oaktree Capital Management
 - KKR
 - Carlyle
 - Bain Capital
@@ -92,16 +103,25 @@ _None._
 - Lightbank
 - OCA Ventures
 - Sensiba
+- Bank of America
+- Wells Fargo
 - Barclays
 - Deutsche Bank
 - BMO Capital Markets
 - Macquarie
+- U.S. Bank
+- Fifth Third Bank
+- KeyBank
 - M&T Bank
 - Synchrony
 - Allstate
 - Northwestern Mutual
+- MassMutual
 - Guardian Life
+- Travelers
 - The Hartford
+- Nationwide
+- Pacific Life
 - Goldman Sachs
 - Citi
 - Federal Reserve System
