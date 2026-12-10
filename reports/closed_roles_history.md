@@ -1,11 +1,15 @@
 # Closed / Removed Roles History
 
-Total closures recorded: 10
-Last updated: 2026-12-08T23:59:26.320Z
+Total closures recorded: 11
+Last updated: 2026-12-10T04:01:24.499Z
 
 Each role below was present in an earlier scan and absent in a later one. "Detected closed" is the first scan that no longer saw the posting; it actually came down sometime between the previous scan and that one. Roles later seen open again are annotated as reopened.
 
 ## Closures By Date Detected
+
+### 2026-12-10 (1)
+
+- **ACLU** - [Spring 2027 Undergraduate Intern, Technology and Analytics Department- Educate Pod](https://job-boards.greenhouse.io/acluinternships/jobs/8919540002) - Remote/Hybrid- New York City
 
 ### 2026-12-03 (1)
 

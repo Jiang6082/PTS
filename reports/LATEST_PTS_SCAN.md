@@ -1,6 +1,6 @@
 # PTS Latest Part-Time Internship Scan
 
-Last updated: 2026-12-08T23:59:26.320Z
+Last updated: 2026-12-10T04:01:24.499Z
 
 ## Summary
 
@@ -8,11 +8,11 @@ Last updated: 2026-12-08T23:59:26.320Z
 - Career pages checked: 722
 - Current roles: 2 (2 part-time, 0 term-time with hours not stated)
 - New stable job URLs since previous scan: 0
-- No longer present since previous scan: 0
+- No longer present since previous scan: 1
 - Employers with matching roles: 2
-- Confirmed no open postings: 4
-- Openings but no matching role: 182
-- Could not fully verify: 120
+- Confirmed no open postings: 6
+- Openings but no matching role: 199
+- Could not fully verify: 101
 
 ## Roles By Employer Category
 
@@ -43,7 +43,7 @@ _None._
 
 ## No Longer Present
 
-_None._
+- **ACLU** - [Spring 2027 Undergraduate Intern, Technology and Analytics Department- Educate Pod](https://job-boards.greenhouse.io/acluinternships/jobs/8919540002) - Remote/Hybrid- New York City
 
 ## Full Reports
 
