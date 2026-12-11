@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-10T04:00:05.778Z",
+  "scannedAt": "2026-12-11T06:29:16.367Z",
   "companies": [
     "Google",
     "Meta",
@@ -341,13 +341,25 @@
     {
       "company": "Microsoft",
       "category": "Big Tech",
-      "resolvedBoards": [],
-      "failedSeededBoards": [
-        "eightfold:apply.careers.microsoft.com/microsoft.com"
+      "resolvedBoards": [
+        {
+          "source": "Eightfold:apply.careers.microsoft.com",
+          "origin": "seeded",
+          "count": 27
+        }
       ],
-      "jobsSeen": 0,
+      "failedSeededBoards": [],
+      "jobsSeen": 27,
       "relevantRoles": 0,
-      "rejectedByReason": {}
+      "rejectedByReason": {
+        "non-target function": 5,
+        "PhD-only (per description)": 4,
+        "outside software / data / finance": 6,
+        "not remote": 4,
+        "not a student / intern role": 3,
+        "senior role": 4,
+        "runs past June 2027": 1
+      }
     },
     {
       "company": "Amazon",
@@ -361,16 +373,16 @@
         {
           "source": "Amazon:student",
           "origin": "seeded",
-          "count": 46
+          "count": 48
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 90,
+      "jobsSeen": 92,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 33,
+        "non-target function": 34,
         "not remote": 22,
-        "senior role": 8,
+        "senior role": 9,
         "summer-only internship": 8,
         "outside software / data / finance": 15,
         "PhD/MBA/JD-only": 2,
@@ -401,26 +413,13 @@
     {
       "company": "NVIDIA",
       "category": "Big Tech",
-      "resolvedBoards": [
-        {
-          "source": "Workday:nvidia/NVIDIAExternalCareerSite",
-          "origin": "seeded",
-          "count": 98
-        }
+      "resolvedBoards": [],
+      "failedSeededBoards": [
+        "workday:nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite"
       ],
-      "failedSeededBoards": [],
-      "jobsSeen": 98,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "rejectedByReason": {
-        "outside software / data / finance": 31,
-        "not remote": 37,
-        "non-target function": 14,
-        "PhD/MBA/JD-only": 12,
-        "recruiting event / talent pool": 1,
-        "summer-only internship": 1,
-        "not a student / intern role": 1,
-        "senior role": 1
-      }
+      "rejectedByReason": {}
     },
     {
       "company": "Salesforce",
@@ -429,89 +428,57 @@
         {
           "source": "Workday:salesforce/External_Career_Site",
           "origin": "seeded",
-          "count": 1197
+          "count": 1176
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 1197,
+      "jobsSeen": 1176,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 577,
-        "senior role": 433,
-        "not a student / intern role": 173,
-        "outside software / data / finance": 3,
+        "non-target function": 576,
+        "senior role": 420,
+        "not a student / intern role": 164,
+        "summer-only internship": 5,
+        "outside software / data / finance": 4,
+        "empty title": 1,
         "starts after June 2027": 1,
-        "summer-only internship": 4,
         "hybrid (remote only)": 2,
         "recruiting event / talent pool": 2,
-        "empty title": 1,
         "PhD-only (per description)": 1
       }
     },
     {
       "company": "Adobe",
       "category": "Big Tech",
-      "resolvedBoards": [
-        {
-          "source": "Workday:adobe/external_experienced",
-          "origin": "seeded",
-          "count": 121
-        }
+      "resolvedBoards": [],
+      "failedSeededBoards": [
+        "workday:adobe.wd5.myworkdayjobs.com/external_experienced"
       ],
-      "failedSeededBoards": [],
-      "jobsSeen": 121,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "rejectedByReason": {
-        "PhD/MBA/JD-only": 5,
-        "non-target function": 47,
-        "not remote": 8,
-        "starts after June 2027 (per description)": 1,
-        "outside software / data / finance": 6,
-        "senior role": 47,
-        "not a student / intern role": 7
-      }
+      "rejectedByReason": {}
     },
     {
       "company": "Intel",
       "category": "Big Tech",
-      "resolvedBoards": [
-        {
-          "source": "Workday:intel/External",
-          "origin": "seeded",
-          "count": 182
-        }
+      "resolvedBoards": [],
+      "failedSeededBoards": [
+        "workday:intel.wd1.myworkdayjobs.com/External"
       ],
-      "failedSeededBoards": [],
-      "jobsSeen": 182,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "rejectedByReason": {
-        "not remote": 15,
-        "outside software / data / finance": 14,
-        "non-target function": 44,
-        "PhD/MBA/JD-only": 17,
-        "not a student / intern role": 66,
-        "senior role": 26
-      }
+      "rejectedByReason": {}
     },
     {
       "company": "Workday",
       "category": "Big Tech",
-      "resolvedBoards": [
-        {
-          "source": "Workday:workday/Workday",
-          "origin": "seeded",
-          "count": 47
-        }
+      "resolvedBoards": [],
+      "failedSeededBoards": [
+        "workday:workday.wd5.myworkdayjobs.com/Workday"
       ],
-      "failedSeededBoards": [],
-      "jobsSeen": 47,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "rejectedByReason": {
-        "non-target function": 18,
-        "outside software / data / finance": 3,
-        "senior role": 22,
-        "not a student / intern role": 4
-      }
+      "rejectedByReason": {}
     },
     {
       "company": "Airbnb",
@@ -520,16 +487,16 @@
         {
           "source": "Greenhouse:airbnb",
           "origin": "seeded",
-          "count": 183
+          "count": 178
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 183,
+      "jobsSeen": 178,
       "relevantRoles": 0,
       "rejectedByReason": {
         "non-target function": 31,
-        "not a student / intern role": 20,
-        "senior role": 132
+        "not a student / intern role": 19,
+        "senior role": 128
       }
     },
     {
@@ -539,16 +506,16 @@
         {
           "source": "Greenhouse:stripe",
           "origin": "seeded",
-          "count": 737
+          "count": 726
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 737,
+      "jobsSeen": 726,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 330,
-        "not a student / intern role": 184,
-        "senior role": 206,
+        "non-target function": 328,
+        "not a student / intern role": 183,
+        "senior role": 198,
         "not remote": 10,
         "summer-only internship": 1,
         "summer-only internship (per description)": 2,
@@ -562,17 +529,17 @@
         {
           "source": "Greenhouse:pinterest",
           "origin": "seeded",
-          "count": 132
+          "count": 131
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 132,
+      "jobsSeen": 131,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 29,
+        "non-target function": 27,
         "not a student / intern role": 5,
         "outside software / data / finance": 2,
-        "senior role": 84,
+        "senior role": 85,
         "not remote": 7,
         "PhD/MBA/JD-only": 2,
         "full-time / off-cycle co-op": 1,
@@ -586,16 +553,16 @@
         {
           "source": "Greenhouse:reddit",
           "origin": "seeded",
-          "count": 172
+          "count": 176
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 172,
+      "jobsSeen": 176,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "senior role": 116,
-        "not a student / intern role": 13,
-        "non-target function": 43
+        "senior role": 118,
+        "not a student / intern role": 14,
+        "non-target function": 44
       }
     },
     {
@@ -605,16 +572,16 @@
         {
           "source": "Greenhouse:lyft",
           "origin": "seeded",
-          "count": 141
+          "count": 145
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 141,
+      "jobsSeen": 145,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 24,
+        "non-target function": 27,
         "senior role": 56,
-        "not a student / intern role": 46,
+        "not a student / intern role": 47,
         "PhD/MBA/JD-only": 2,
         "summer-only internship": 10,
         "outside software / data / finance": 2,
@@ -628,15 +595,15 @@
         {
           "source": "Greenhouse:instacart",
           "origin": "seeded",
-          "count": 109
+          "count": 111
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 109,
+      "jobsSeen": 111,
       "relevantRoles": 0,
       "rejectedByReason": {
         "non-target function": 43,
-        "senior role": 58,
+        "senior role": 60,
         "not a student / intern role": 8
       }
     },
@@ -647,17 +614,17 @@
         {
           "source": "Greenhouse:doordashusa",
           "origin": "seeded",
-          "count": 400
+          "count": 406
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 400,
+      "jobsSeen": 406,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 103,
-        "not a student / intern role": 73,
+        "non-target function": 102,
+        "not a student / intern role": 74,
         "not remote": 1,
-        "senior role": 217,
+        "senior role": 223,
         "outside software / data / finance": 1,
         "summer-only internship": 3,
         "PhD/MBA/JD-only": 2
@@ -670,16 +637,17 @@
         {
           "source": "Greenhouse:dropbox",
           "origin": "seeded",
-          "count": 92
+          "count": 93
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 92,
+      "jobsSeen": 93,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 34,
+        "non-target function": 32,
         "not a student / intern role": 16,
-        "senior role": 42
+        "senior role": 44,
+        "outside software / data / finance": 1
       }
     },
     {
@@ -689,16 +657,16 @@
         {
           "source": "Greenhouse:discord",
           "origin": "seeded",
-          "count": 29
+          "count": 31
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 29,
+      "jobsSeen": 31,
       "relevantRoles": 0,
       "rejectedByReason": {
         "non-target function": 7,
-        "not a student / intern role": 4,
-        "senior role": 18
+        "senior role": 20,
+        "not a student / intern role": 4
       }
     },
     {
@@ -708,17 +676,17 @@
         {
           "source": "Greenhouse:roblox",
           "origin": "seeded",
-          "count": 259
+          "count": 257
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 259,
+      "jobsSeen": 257,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "PhD/MBA/JD-only": 3,
-        "senior role": 201,
+        "PhD/MBA/JD-only": 4,
+        "senior role": 197,
         "not a student / intern role": 36,
-        "non-target function": 15,
+        "non-target function": 16,
         "recruiting event / talent pool": 3,
         "summer-only internship": 1
       }
@@ -768,16 +736,16 @@
         {
           "source": "Greenhouse:cloudflare",
           "origin": "seeded",
-          "count": 545
+          "count": 547
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 545,
+      "jobsSeen": 547,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 225,
-        "not a student / intern role": 105,
-        "senior role": 209,
+        "non-target function": 226,
+        "not a student / intern role": 104,
+        "senior role": 211,
         "outside software / data / finance": 3,
         "not remote": 3
       }
@@ -789,17 +757,17 @@
         {
           "source": "Greenhouse:datadog",
           "origin": "seeded",
-          "count": 390
+          "count": 383
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 390,
+      "jobsSeen": 383,
       "relevantRoles": 0,
       "rejectedByReason": {
         "not a student / intern role": 20,
         "outside software / data / finance": 1,
-        "non-target function": 254,
-        "senior role": 110,
+        "non-target function": 250,
+        "senior role": 107,
         "recruiting event / talent pool": 1,
         "PhD/MBA/JD-only": 2,
         "not remote": 2
@@ -812,17 +780,17 @@
         {
           "source": "Greenhouse:mongodb",
           "origin": "seeded",
-          "count": 442
+          "count": 440
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 442,
+      "jobsSeen": 440,
       "relevantRoles": 0,
       "rejectedByReason": {
         "not remote": 5,
-        "non-target function": 147,
+        "non-target function": 149,
         "not a student / intern role": 41,
-        "senior role": 249
+        "senior role": 245
       }
     },
     {
@@ -832,16 +800,16 @@
         {
           "source": "Greenhouse:twilio",
           "origin": "seeded",
-          "count": 110
+          "count": 107
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 110,
+      "jobsSeen": 107,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 38,
-        "senior role": 50,
-        "not a student / intern role": 22
+        "non-target function": 36,
+        "senior role": 51,
+        "not a student / intern role": 20
       }
     },
     {
@@ -851,17 +819,17 @@
         {
           "source": "Greenhouse:samsara",
           "origin": "seeded",
-          "count": 313
+          "count": 309
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 313,
+      "jobsSeen": 309,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "not a student / intern role": 47,
+        "not a student / intern role": 45,
         "outside software / data / finance": 7,
         "non-target function": 162,
-        "senior role": 96,
+        "senior role": 94,
         "recruiting event / talent pool": 1
       }
     },
@@ -872,16 +840,17 @@
         {
           "source": "Greenhouse:asana",
           "origin": "seeded",
-          "count": 110
+          "count": 113
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 110,
+      "jobsSeen": 113,
       "relevantRoles": 0,
       "rejectedByReason": {
         "non-target function": 31,
-        "senior role": 60,
-        "not a student / intern role": 19
+        "senior role": 61,
+        "not a student / intern role": 18,
+        "summer-only internship (per description)": 3
       }
     },
     {
@@ -891,17 +860,17 @@
         {
           "source": "Greenhouse:figma",
           "origin": "seeded",
-          "count": 147
+          "count": 150
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 147,
+      "jobsSeen": 150,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 73,
-        "not a student / intern role": 36,
+        "non-target function": 75,
+        "not a student / intern role": 38,
         "senior role": 31,
-        "PhD/MBA/JD-only": 5,
+        "PhD/MBA/JD-only": 4,
         "summer-only internship": 2
       }
     },
@@ -912,16 +881,16 @@
         {
           "source": "Greenhouse:duolingo",
           "origin": "seeded",
-          "count": 63
+          "count": 64
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 63,
+      "jobsSeen": 64,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 16,
+        "non-target function": 15,
         "PhD/MBA/JD-only": 3,
-        "senior role": 35,
+        "senior role": 37,
         "not a student / intern role": 6,
         "outside software / data / finance": 3
       }
@@ -933,42 +902,32 @@
         {
           "source": "Greenhouse:andurilindustries",
           "origin": "seeded",
-          "count": 2631
+          "count": 2642
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 2631,
+      "jobsSeen": 2642,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 878,
+        "non-target function": 879,
         "summer-only internship (per description)": 15,
         "outside software / data / finance": 10,
         "not remote": 5,
-        "not a student / intern role": 657,
-        "senior role": 1059,
+        "not a student / intern role": 659,
+        "senior role": 1067,
         "recruiting event / talent pool": 7
       }
     },
     {
       "company": "Bloomberg",
       "category": "Big Tech",
-      "resolvedBoards": [
-        {
-          "source": "Workday:bloomberg/Bloombergindustrygroup_External_Career_Site",
-          "origin": "seeded",
-          "count": 31
-        }
+      "resolvedBoards": [],
+      "failedSeededBoards": [
+        "workday:bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site"
       ],
-      "failedSeededBoards": [],
-      "jobsSeen": 31,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "rejectedByReason": {
-        "not remote": 4,
-        "outside software / data / finance": 1,
-        "senior role": 11,
-        "non-target function": 8,
-        "not a student / intern role": 7
-      }
+      "rejectedByReason": {}
     },
     {
       "company": "Anthropic",
@@ -977,16 +936,16 @@
         {
           "source": "Greenhouse:anthropic",
           "origin": "seeded",
-          "count": 684
+          "count": 706
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 684,
+      "jobsSeen": 706,
       "relevantRoles": 1,
       "rejectedByReason": {
-        "non-target function": 209,
-        "not a student / intern role": 180,
-        "senior role": 290,
+        "non-target function": 220,
+        "not a student / intern role": 183,
+        "senior role": 298,
         "full-time / off-cycle co-op": 1,
         "outside software / data / finance": 1,
         "recruiting event / talent pool": 2
@@ -999,16 +958,16 @@
         {
           "source": "Ashby:openai",
           "origin": "seeded",
-          "count": 877
+          "count": 902
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 877,
+      "jobsSeen": 902,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "senior role": 312,
-        "not a student / intern role": 399,
-        "non-target function": 162,
+        "senior role": 324,
+        "not a student / intern role": 409,
+        "non-target function": 165,
         "recruiting event / talent pool": 4
       }
     },
@@ -1026,9 +985,9 @@
       "jobsSeen": 110,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "senior role": 51,
+        "senior role": 50,
         "not a student / intern role": 25,
-        "non-target function": 34
+        "non-target function": 35
       }
     },
     {
@@ -1059,18 +1018,18 @@
         {
           "source": "Greenhouse:databricks",
           "origin": "seeded",
-          "count": 818
+          "count": 820
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 818,
+      "jobsSeen": 820,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "not a student / intern role": 47,
-        "non-target function": 226,
-        "senior role": 529,
+        "not a student / intern role": 46,
+        "non-target function": 230,
+        "senior role": 526,
         "not remote": 6,
-        "recruiting event / talent pool": 5,
+        "recruiting event / talent pool": 7,
         "PhD/MBA/JD-only": 1,
         "outside software / data / finance": 3,
         "summer-only internship (per description)": 1
@@ -1083,16 +1042,16 @@
         {
           "source": "Ashby:snowflake",
           "origin": "seeded",
-          "count": 411
+          "count": 408
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 411,
+      "jobsSeen": 408,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "senior role": 212,
-        "non-target function": 121,
-        "not a student / intern role": 70,
+        "senior role": 207,
+        "non-target function": 124,
+        "not a student / intern role": 69,
         "not remote": 3,
         "outside software / data / finance": 2,
         "PhD/MBA/JD-only": 1,
@@ -1131,11 +1090,11 @@
       "jobsSeen": 146,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 42,
+        "non-target function": 43,
         "senior role": 94,
         "not remote": 3,
         "remote outside the US": 1,
-        "not a student / intern role": 6
+        "not a student / intern role": 5
       }
     },
     {
@@ -1156,16 +1115,16 @@
         {
           "source": "Ashby:elevenlabs",
           "origin": "seeded",
-          "count": 87
+          "count": 85
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 87,
+      "jobsSeen": 85,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "not a student / intern role": 44,
-        "non-target function": 30,
-        "senior role": 13
+        "not a student / intern role": 45,
+        "non-target function": 29,
+        "senior role": 11
       }
     },
     {
@@ -1175,15 +1134,15 @@
         {
           "source": "Greenhouse:gleanwork",
           "origin": "seeded",
-          "count": 112
+          "count": 109
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 112,
+      "jobsSeen": 109,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 39,
-        "not a student / intern role": 42,
+        "non-target function": 37,
+        "not a student / intern role": 41,
         "senior role": 31
       }
     },
@@ -1194,16 +1153,16 @@
         {
           "source": "Ashby:harvey",
           "origin": "seeded",
-          "count": 350
+          "count": 343
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 350,
+      "jobsSeen": 343,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 202,
-        "senior role": 117,
-        "not a student / intern role": 31
+        "non-target function": 198,
+        "senior role": 115,
+        "not a student / intern role": 30
       }
     },
     {
@@ -1220,8 +1179,8 @@
       "jobsSeen": 198,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 77,
-        "not a student / intern role": 93,
+        "non-target function": 76,
+        "not a student / intern role": 94,
         "senior role": 23,
         "summer-only internship": 2,
         "PhD-only (per description)": 1,
@@ -1255,17 +1214,17 @@
         {
           "source": "Ashby:cognition",
           "origin": "seeded",
-          "count": 132
+          "count": 136
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 132,
+      "jobsSeen": 136,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 35,
+        "non-target function": 37,
         "recruiting event / talent pool": 1,
-        "not a student / intern role": 68,
-        "senior role": 28
+        "not a student / intern role": 69,
+        "senior role": 29
       }
     },
     {
@@ -1293,10 +1252,10 @@
       "jobsSeen": 74,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 25,
+        "non-target function": 23,
         "not a student / intern role": 30,
-        "not remote": 1,
-        "senior role": 18
+        "dated for a past term (per description)": 1,
+        "senior role": 20
       }
     },
     {
@@ -1333,9 +1292,9 @@
       "jobsSeen": 330,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 91,
-        "senior role": 204,
-        "not a student / intern role": 29,
+        "non-target function": 92,
+        "senior role": 202,
+        "not a student / intern role": 30,
         "recruiting event / talent pool": 6
       }
     },
@@ -1346,16 +1305,16 @@
         {
           "source": "Greenhouse:snorkelai",
           "origin": "seeded",
-          "count": 38
+          "count": 40
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 38,
+      "jobsSeen": 40,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 8,
+        "non-target function": 9,
         "senior role": 20,
-        "not a student / intern role": 5,
+        "not a student / intern role": 6,
         "outside software / data / finance": 4,
         "hybrid (remote only)": 1
       }
@@ -1378,17 +1337,17 @@
         {
           "source": "Greenhouse:fivetran",
           "origin": "seeded",
-          "count": 178
+          "count": 177
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 178,
+      "jobsSeen": 177,
       "relevantRoles": 0,
       "rejectedByReason": {
         "non-target function": 54,
         "not a student / intern role": 4,
         "recruiting event / talent pool": 1,
-        "senior role": 119
+        "senior role": 118
       }
     },
     {
@@ -1398,16 +1357,16 @@
         {
           "source": "Ashby:hex",
           "origin": "seeded",
-          "count": 46
+          "count": 45
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 46,
+      "jobsSeen": 45,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "senior role": 11,
-        "non-target function": 17,
-        "not a student / intern role": 16,
+        "senior role": 10,
+        "non-target function": 18,
+        "not a student / intern role": 15,
         "full-time / off-cycle co-op": 2
       }
     },
@@ -1418,15 +1377,15 @@
         {
           "source": "Ashby:handshake",
           "origin": "seeded",
-          "count": 63
+          "count": 58
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 63,
+      "jobsSeen": 58,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "senior role": 32,
-        "non-target function": 18,
+        "senior role": 28,
+        "non-target function": 17,
         "not a student / intern role": 13
       }
     },
@@ -1437,18 +1396,19 @@
         {
           "source": "Ashby:mercor",
           "origin": "seeded",
-          "count": 99
+          "count": 100
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 99,
+      "jobsSeen": 100,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "senior role": 36,
-        "non-target function": 24,
+        "senior role": 37,
+        "non-target function": 23,
         "not a student / intern role": 34,
         "not remote": 4,
-        "outside software / data / finance": 1
+        "outside software / data / finance": 1,
+        "excluded program for this employer": 1
       }
     },
     {
@@ -1525,16 +1485,16 @@
         {
           "source": "Ashby:notion",
           "origin": "seeded",
-          "count": 170
+          "count": 172
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 170,
+      "jobsSeen": 172,
       "relevantRoles": 0,
       "rejectedByReason": {
         "senior role": 44,
         "not a student / intern role": 73,
-        "non-target function": 50,
+        "non-target function": 52,
         "summer-only internship": 3
       }
     },
@@ -1545,7 +1505,7 @@
         {
           "source": "Ashby:ramp",
           "origin": "seeded",
-          "count": 188
+          "count": 185
         },
         {
           "source": "Greenhouse:ramp",
@@ -1554,12 +1514,12 @@
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 189,
+      "jobsSeen": 186,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "not a student / intern role": 59,
+        "not a student / intern role": 58,
         "non-target function": 82,
-        "senior role": 42,
+        "senior role": 40,
         "no part-time or term-time signal": 3,
         "not remote": 2,
         "outside software / data / finance": 1
@@ -1572,14 +1532,14 @@
         {
           "source": "Ashby:replit",
           "origin": "seeded",
-          "count": 38
+          "count": 36
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 38,
+      "jobsSeen": 36,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "senior role": 24,
+        "senior role": 22,
         "not a student / intern role": 7,
         "non-target function": 6,
         "outside software / data / finance": 1
@@ -1611,15 +1571,15 @@
         {
           "source": "Greenhouse:vercel",
           "origin": "seeded",
-          "count": 79
+          "count": 78
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 79,
+      "jobsSeen": 78,
       "relevantRoles": 0,
       "rejectedByReason": {
         "non-target function": 33,
-        "senior role": 22,
+        "senior role": 21,
         "not a student / intern role": 23,
         "recruiting event / talent pool": 1
       }
@@ -1681,16 +1641,16 @@
         {
           "source": "Greenhouse:airtable",
           "origin": "seeded",
-          "count": 12
+          "count": 11
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 12,
+      "jobsSeen": 11,
       "relevantRoles": 0,
       "rejectedByReason": {
         "non-target function": 9,
         "not a student / intern role": 1,
-        "senior role": 2
+        "senior role": 1
       }
     },
     {
@@ -1720,17 +1680,17 @@
         {
           "source": "Greenhouse:verkada",
           "origin": "seeded",
-          "count": 349
+          "count": 350
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 349,
+      "jobsSeen": 350,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 164,
-        "not a student / intern role": 62,
+        "non-target function": 166,
+        "not a student / intern role": 63,
         "not remote": 6,
-        "senior role": 115,
+        "senior role": 113,
         "PhD/MBA/JD-only": 2
       }
     },
@@ -1741,16 +1701,16 @@
         {
           "source": "Greenhouse:flexport",
           "origin": "seeded",
-          "count": 220
+          "count": 225
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 220,
+      "jobsSeen": 225,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 82,
-        "not a student / intern role": 67,
-        "senior role": 68,
+        "non-target function": 84,
+        "not a student / intern role": 68,
+        "senior role": 70,
         "recruiting event / talent pool": 3
       }
     },
@@ -1761,16 +1721,16 @@
         {
           "source": "Greenhouse:faire",
           "origin": "seeded",
-          "count": 76
+          "count": 74
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 76,
+      "jobsSeen": 74,
       "relevantRoles": 0,
       "rejectedByReason": {
         "non-target function": 21,
-        "not a student / intern role": 6,
-        "senior role": 49
+        "not a student / intern role": 5,
+        "senior role": 48
       }
     },
     {
@@ -1849,16 +1809,16 @@
         {
           "source": "Greenhouse:lucidsoftware",
           "origin": "seeded",
-          "count": 18
+          "count": 19
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 18,
+      "jobsSeen": 19,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 7,
-        "senior role": 5,
-        "recruiting event / talent pool": 2,
+        "non-target function": 6,
+        "senior role": 6,
+        "recruiting event / talent pool": 3,
         "not a student / intern role": 4
       }
     },
@@ -1869,16 +1829,16 @@
         {
           "source": "Workday:workiva/careers",
           "origin": "seeded",
-          "count": 76
+          "count": 78
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 76,
+      "jobsSeen": 78,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 50,
-        "senior role": 25,
-        "not a student / intern role": 1
+        "non-target function": 52,
+        "senior role": 23,
+        "not a student / intern role": 3
       }
     },
     {
@@ -1905,15 +1865,15 @@
         {
           "source": "Greenhouse:guidepointsecurity",
           "origin": "seeded",
-          "count": 90
+          "count": 91
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 90,
+      "jobsSeen": 91,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 15,
-        "not a student / intern role": 41,
+        "non-target function": 19,
+        "not a student / intern role": 38,
         "senior role": 32,
         "outside software / data / finance": 2
       }
@@ -1953,15 +1913,15 @@
         {
           "source": "Workday:standoutforgood/StandOutForGood",
           "origin": "seeded",
-          "count": 441
+          "count": 445
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 441,
+      "jobsSeen": 445,
       "relevantRoles": 0,
       "rejectedByReason": {
         "outside software / data / finance": 5,
-        "non-target function": 314,
+        "non-target function": 318,
         "not a student / intern role": 102,
         "senior role": 20
       }
@@ -1973,18 +1933,18 @@
         {
           "source": "Greenhouse:robinhood",
           "origin": "seeded",
-          "count": 184
+          "count": 188
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 184,
+      "jobsSeen": 188,
       "relevantRoles": 0,
       "rejectedByReason": {
         "non-target function": 56,
-        "not a student / intern role": 36,
-        "senior role": 80,
+        "not a student / intern role": 37,
+        "senior role": 82,
         "summer-only internship": 6,
-        "outside software / data / finance": 5,
+        "outside software / data / finance": 6,
         "PhD/MBA/JD-only": 1
       }
     },
@@ -1995,16 +1955,16 @@
         {
           "source": "Greenhouse:affirm",
           "origin": "seeded",
-          "count": 225
+          "count": 219
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 225,
+      "jobsSeen": 219,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 26,
-        "senior role": 170,
-        "not a student / intern role": 26,
+        "non-target function": 24,
+        "senior role": 172,
+        "not a student / intern role": 20,
         "summer-only internship": 3
       }
     },
@@ -2015,16 +1975,16 @@
         {
           "source": "Ashby:plaid",
           "origin": "seeded",
-          "count": 138
+          "count": 142
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 138,
+      "jobsSeen": 142,
       "relevantRoles": 0,
       "rejectedByReason": {
         "not a student / intern role": 32,
-        "senior role": 52,
-        "non-target function": 54
+        "senior role": 53,
+        "non-target function": 57
       }
     },
     {
@@ -2034,16 +1994,16 @@
         {
           "source": "Greenhouse:brex",
           "origin": "seeded",
-          "count": 271
+          "count": 278
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 271,
+      "jobsSeen": 278,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 106,
-        "not a student / intern role": 49,
-        "senior role": 114,
+        "non-target function": 112,
+        "not a student / intern role": 47,
+        "senior role": 117,
         "outside software / data / finance": 1,
         "remote outside the US": 1
       }
@@ -2074,16 +2034,16 @@
         {
           "source": "Greenhouse:coinbase",
           "origin": "seeded",
-          "count": 254
+          "count": 251
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 254,
+      "jobsSeen": 251,
       "relevantRoles": 0,
       "rejectedByReason": {
         "outside software / data / finance": 6,
-        "non-target function": 64,
-        "senior role": 147,
+        "non-target function": 63,
+        "senior role": 145,
         "not a student / intern role": 32,
         "summer-only internship (per description)": 5
       }
@@ -2151,16 +2111,16 @@
         {
           "source": "Ashby:paxos",
           "origin": "seeded",
-          "count": 24
+          "count": 22
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 24,
+      "jobsSeen": 22,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 10,
         "senior role": 10,
-        "not a student / intern role": 4
+        "not a student / intern role": 4,
+        "non-target function": 8
       }
     },
     {
@@ -2205,15 +2165,15 @@
         {
           "source": "Lever:anchorage",
           "origin": "seeded",
-          "count": 13
+          "count": 10
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 13,
+      "jobsSeen": 10,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "senior role": 4,
-        "not a student / intern role": 7,
+        "senior role": 3,
+        "not a student / intern role": 5,
         "non-target function": 2
       }
     },
@@ -2224,17 +2184,17 @@
         {
           "source": "Greenhouse:addepar1",
           "origin": "seeded",
-          "count": 114
+          "count": 108
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 114,
+      "jobsSeen": 108,
       "relevantRoles": 0,
       "rejectedByReason": {
         "non-target function": 24,
-        "not a student / intern role": 25,
+        "not a student / intern role": 24,
         "summer-only internship": 6,
-        "senior role": 57,
+        "senior role": 52,
         "outside software / data / finance": 2
       }
     },
@@ -2283,17 +2243,17 @@
         {
           "source": "Greenhouse:upstart",
           "origin": "seeded",
-          "count": 75
+          "count": 72
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 75,
+      "jobsSeen": 72,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 16,
-        "not a student / intern role": 11,
+        "non-target function": 15,
+        "not a student / intern role": 10,
         "no part-time or term-time signal": 1,
-        "senior role": 46,
+        "senior role": 45,
         "recruiting event / talent pool": 1
       }
     },
@@ -2309,15 +2269,15 @@
         {
           "source": "Ashby:nubank",
           "origin": "guessed",
-          "count": 98
+          "count": 97
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 98,
+      "jobsSeen": 97,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 28,
-        "senior role": 54,
+        "non-target function": 29,
+        "senior role": 52,
         "not a student / intern role": 13,
         "recruiting event / talent pool": 2,
         "PhD/MBA/JD-only": 1
@@ -2330,16 +2290,16 @@
         {
           "source": "Greenhouse:toast",
           "origin": "seeded",
-          "count": 275
+          "count": 278
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 275,
+      "jobsSeen": 278,
       "relevantRoles": 0,
       "rejectedByReason": {
         "non-target function": 185,
         "not a student / intern role": 10,
-        "senior role": 79,
+        "senior role": 82,
         "recruiting event / talent pool": 1
       }
     },
@@ -2359,8 +2319,7 @@
       "rejectedByReason": {
         "not a student / intern role": 11,
         "non-target function": 3,
-        "senior role": 12,
-        "not remote": 1
+        "senior role": 13
       }
     },
     {
@@ -2395,16 +2354,16 @@
         {
           "source": "Greenhouse:alpaca",
           "origin": "seeded",
-          "count": 74
+          "count": 69
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 74,
+      "jobsSeen": 69,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "not a student / intern role": 16,
-        "non-target function": 9,
-        "senior role": 49
+        "not a student / intern role": 14,
+        "non-target function": 8,
+        "senior role": 47
       }
     },
     {
@@ -2414,17 +2373,17 @@
         {
           "source": "Ashby:wealthsimple",
           "origin": "seeded",
-          "count": 27
+          "count": 23
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 27,
+      "jobsSeen": 23,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "senior role": 17,
+        "senior role": 15,
         "recruiting event / talent pool": 1,
-        "non-target function": 7,
-        "not a student / intern role": 2
+        "non-target function": 6,
+        "not a student / intern role": 1
       }
     },
     {
@@ -2441,29 +2400,14 @@
     {
       "company": "Visa",
       "category": "Fintech & Crypto",
-      "resolvedBoards": [
-        {
-          "source": "Workday:visa/Visa",
-          "origin": "seeded",
-          "count": 2
-        },
-        {
-          "source": "Workday:visa/Visa_Early_Careers",
-          "origin": "seeded",
-          "count": 31
-        }
+      "resolvedBoards": [],
+      "failedSeededBoards": [
+        "workday:visa.wd5.myworkdayjobs.com/Visa",
+        "workday:visa.wd5.myworkdayjobs.com/Visa_Early_Careers"
       ],
-      "failedSeededBoards": [],
-      "jobsSeen": 33,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "rejectedByReason": {
-        "not a student / intern role": 6,
-        "outside software / data / finance": 15,
-        "non-target function": 8,
-        "summer-only internship": 1,
-        "not remote": 2,
-        "senior role": 1
-      }
+      "rejectedByReason": {}
     },
     {
       "company": "Mastercard",
@@ -2472,15 +2416,16 @@
         {
           "source": "Workday:mastercard/Campus",
           "origin": "seeded",
-          "count": 2
+          "count": 3
         }
       ],
       "failedSeededBoards": [
         "workday:mastercard.wd1.myworkdayjobs.com/CorporateCareers"
       ],
-      "jobsSeen": 2,
+      "jobsSeen": 3,
       "relevantRoles": 0,
       "rejectedByReason": {
+        "non-target function": 1,
         "not a student / intern role": 1,
         "outside software / data / finance": 1
       }
@@ -2510,22 +2455,13 @@
     {
       "company": "Global Payments",
       "category": "Fintech & Crypto",
-      "resolvedBoards": [
-        {
-          "source": "Workday:tsys/TSYS",
-          "origin": "seeded",
-          "count": 21
-        }
+      "resolvedBoards": [],
+      "failedSeededBoards": [
+        "workday:tsys.wd1.myworkdayjobs.com/TSYS"
       ],
-      "failedSeededBoards": [],
-      "jobsSeen": 21,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "rejectedByReason": {
-        "senior role": 7,
-        "non-target function": 11,
-        "not a student / intern role": 2,
-        "outside software / data / finance": 1
-      }
+      "rejectedByReason": {}
     },
     {
       "company": "Talos",
@@ -2608,127 +2544,77 @@
     {
       "company": "BlackRock",
       "category": "Asset Management & Research",
-      "resolvedBoards": [
-        {
-          "source": "Workday:blackrock/BlackRock_Professional",
-          "origin": "seeded",
-          "count": 154
-        }
+      "resolvedBoards": [],
+      "failedSeededBoards": [
+        "workday:blackrock.wd1.myworkdayjobs.com/BlackRock_Professional"
       ],
-      "failedSeededBoards": [],
-      "jobsSeen": 154,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "rejectedByReason": {
-        "non-target function": 34,
-        "senior role": 65,
-        "not a student / intern role": 50,
-        "not remote": 4,
-        "PhD/MBA/JD-only": 1
-      }
+      "rejectedByReason": {}
     },
     {
       "company": "Vanguard",
       "category": "Asset Management & Research",
-      "resolvedBoards": [
-        {
-          "source": "Workday:vanguard/vanguard_external",
-          "origin": "seeded",
-          "count": 140
-        }
+      "resolvedBoards": [],
+      "failedSeededBoards": [
+        "workday:vanguard.wd5.myworkdayjobs.com/vanguard_external"
       ],
-      "failedSeededBoards": [],
-      "jobsSeen": 140,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "rejectedByReason": {
-        "non-target function": 16,
-        "not remote": 4,
-        "PhD/MBA/JD-only": 2,
-        "outside software / data / finance": 9,
-        "not a student / intern role": 56,
-        "senior role": 53
-      }
+      "rejectedByReason": {}
     },
     {
       "company": "Fidelity Investments",
       "category": "Asset Management & Research",
       "resolvedBoards": [
         {
-          "source": "Workday:fmr/fidelitycareers",
+          "source": "Workday:fil/001",
           "origin": "seeded",
-          "count": 33
+          "count": 38
         }
       ],
       "failedSeededBoards": [
-        "workday:fil.wd3.myworkdayjobs.com/001"
+        "workday:fmr.wd1.myworkdayjobs.com/fidelitycareers"
       ],
-      "jobsSeen": 33,
+      "jobsSeen": 38,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "senior role": 20,
-        "not a student / intern role": 8,
-        "non-target function": 5
+        "non-target function": 13,
+        "not a student / intern role": 7,
+        "senior role": 18
       }
     },
     {
       "company": "T. Rowe Price",
       "category": "Asset Management & Research",
-      "resolvedBoards": [
-        {
-          "source": "Workday:troweprice/TRowePrice",
-          "origin": "seeded",
-          "count": 21
-        }
-      ],
+      "resolvedBoards": [],
       "failedSeededBoards": [
+        "workday:troweprice.wd5.myworkdayjobs.com/TRowePrice",
         "workday:troweprice.wd5.myworkdayjobs.com/TRowePriceInternational"
       ],
-      "jobsSeen": 21,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "rejectedByReason": {
-        "not a student / intern role": 7,
-        "senior role": 9,
-        "non-target function": 4,
-        "PhD/MBA/JD-only": 1
-      }
+      "rejectedByReason": {}
     },
     {
       "company": "Invesco",
       "category": "Asset Management & Research",
-      "resolvedBoards": [
-        {
-          "source": "Workday:invesco/IVZ",
-          "origin": "seeded",
-          "count": 23
-        }
+      "resolvedBoards": [],
+      "failedSeededBoards": [
+        "workday:invesco.wd1.myworkdayjobs.com/IVZ"
       ],
-      "failedSeededBoards": [],
-      "jobsSeen": 23,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "rejectedByReason": {
-        "senior role": 14,
-        "PhD/MBA/JD-only": 2,
-        "non-target function": 3,
-        "not a student / intern role": 2,
-        "not remote": 1,
-        "outside software / data / finance": 1
-      }
+      "rejectedByReason": {}
     },
     {
       "company": "Franklin Templeton",
       "category": "Asset Management & Research",
-      "resolvedBoards": [
-        {
-          "source": "Workday:franklintempleton/Primary-External-1",
-          "origin": "seeded",
-          "count": 0
-        },
-        {
-          "source": "Workday:franklintempleton/Jobs-WAM",
-          "origin": "seeded",
-          "count": 0
-        }
+      "resolvedBoards": [],
+      "failedSeededBoards": [
+        "workday:franklintempleton.wd5.myworkdayjobs.com/Primary-External-1",
+        "workday:franklintempleton.wd5.myworkdayjobs.com/Jobs-WAM"
       ],
-      "failedSeededBoards": [],
       "jobsSeen": 0,
       "relevantRoles": 0,
       "rejectedByReason": {}
@@ -2770,21 +2656,13 @@
     {
       "company": "AllianceBernstein",
       "category": "Asset Management & Research",
-      "resolvedBoards": [
-        {
-          "source": "Workday:abglobal/alliancebernsteincareers",
-          "origin": "seeded",
-          "count": 20
-        }
+      "resolvedBoards": [],
+      "failedSeededBoards": [
+        "workday:abglobal.wd1.myworkdayjobs.com/alliancebernsteincareers"
       ],
-      "failedSeededBoards": [],
-      "jobsSeen": 20,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "rejectedByReason": {
-        "senior role": 10,
-        "non-target function": 6,
-        "not a student / intern role": 4
-      }
+      "rejectedByReason": {}
     },
     {
       "company": "Capital Group",
@@ -2800,13 +2678,24 @@
     {
       "company": "Dimensional Fund Advisors",
       "category": "Asset Management & Research",
-      "resolvedBoards": [],
-      "failedSeededBoards": [
-        "workday:dimensional.wd5.myworkdayjobs.com/DFA_Careers"
+      "resolvedBoards": [
+        {
+          "source": "Workday:dimensional/DFA_Careers",
+          "origin": "seeded",
+          "count": 30
+        }
       ],
-      "jobsSeen": 0,
+      "failedSeededBoards": [],
+      "jobsSeen": 30,
       "relevantRoles": 0,
-      "rejectedByReason": {}
+      "rejectedByReason": {
+        "senior role": 9,
+        "non-target function": 5,
+        "not a student / intern role": 10,
+        "PhD/MBA/JD-only": 1,
+        "outside software / data / finance": 3,
+        "not remote": 2
+      }
     },
     {
       "company": "Wellington Management",
@@ -2815,14 +2704,17 @@
         {
           "source": "Workday:wellington/External",
           "origin": "seeded",
-          "count": 1
+          "count": 60
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 1,
+      "jobsSeen": 60,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "senior role": 1
+        "non-target function": 14,
+        "senior role": 28,
+        "not a student / intern role": 17,
+        "outside software / data / finance": 1
       }
     },
     {
@@ -2851,13 +2743,21 @@
     {
       "company": "Russell Investments",
       "category": "Asset Management & Research",
-      "resolvedBoards": [],
-      "failedSeededBoards": [
-        "workday:russell.wd5.myworkdayjobs.com/russellinvestments"
+      "resolvedBoards": [
+        {
+          "source": "Workday:russell/russellinvestments",
+          "origin": "seeded",
+          "count": 30
+        }
       ],
-      "jobsSeen": 0,
+      "failedSeededBoards": [],
+      "jobsSeen": 30,
       "relevantRoles": 0,
-      "rejectedByReason": {}
+      "rejectedByReason": {
+        "senior role": 10,
+        "non-target function": 9,
+        "not a student / intern role": 11
+      }
     },
     {
       "company": "Northern Trust Asset Management",
@@ -2866,41 +2766,47 @@
         {
           "source": "Workday:ntrs/northerntrust",
           "origin": "seeded",
-          "count": 20
+          "count": 80
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 20,
+      "jobsSeen": 80,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 6,
-        "not a student / intern role": 4,
-        "senior role": 10
+        "not a student / intern role": 29,
+        "non-target function": 13,
+        "senior role": 38
       }
     },
     {
       "company": "State Street",
       "category": "Asset Management & Research",
-      "resolvedBoards": [],
-      "failedSeededBoards": [
-        "workday:statestreet.wd1.myworkdayjobs.com/Global"
+      "resolvedBoards": [
+        {
+          "source": "Workday:statestreet/Global",
+          "origin": "seeded",
+          "count": 60
+        }
       ],
-      "jobsSeen": 0,
+      "failedSeededBoards": [],
+      "jobsSeen": 60,
       "relevantRoles": 0,
-      "rejectedByReason": {}
+      "rejectedByReason": {
+        "outside software / data / finance": 26,
+        "non-target function": 17,
+        "not remote": 5,
+        "summer-only internship": 2,
+        "not a student / intern role": 3,
+        "senior role": 7
+      }
     },
     {
       "company": "Morningstar",
       "category": "Asset Management & Research",
-      "resolvedBoards": [
-        {
-          "source": "Workday:morningstar/Americas",
-          "origin": "seeded",
-          "count": 0
-        }
-      ],
+      "resolvedBoards": [],
       "failedSeededBoards": [
         "workday:morningstar.wd5.myworkdayjobs.com/morningstar",
+        "workday:morningstar.wd5.myworkdayjobs.com/Americas",
         "workday:morningstar.wd5.myworkdayjobs.com/MorningstarDBRS"
       ],
       "jobsSeen": 0,
@@ -2932,11 +2838,10 @@
       "jobsSeen": 115,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "not a student / intern role": 46,
+        "not a student / intern role": 48,
+        "senior role": 47,
         "non-target function": 15,
-        "senior role": 48,
-        "outside software / data / finance": 5,
-        "recruiting event / talent pool": 1
+        "outside software / data / finance": 5
       }
     },
     {
@@ -2989,16 +2894,16 @@
         {
           "source": "Greenhouse:aqr",
           "origin": "seeded",
-          "count": 53
+          "count": 55
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 53,
+      "jobsSeen": 55,
       "relevantRoles": 0,
       "rejectedByReason": {
         "non-target function": 19,
         "PhD/MBA/JD-only": 1,
-        "not a student / intern role": 26,
+        "not a student / intern role": 28,
         "senior role": 7
       }
     },
@@ -3009,7 +2914,7 @@
         {
           "source": "Greenhouse:cclfg",
           "origin": "seeded",
-          "count": 63
+          "count": 64
         },
         {
           "source": "Greenhouse:cclim",
@@ -3018,13 +2923,13 @@
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 69,
+      "jobsSeen": 70,
       "relevantRoles": 0,
       "rejectedByReason": {
         "not a student / intern role": 33,
-        "non-target function": 12,
+        "non-target function": 11,
         "outside software / data / finance": 1,
-        "senior role": 23
+        "senior role": 25
       }
     },
     {
@@ -3032,23 +2937,20 @@
       "category": "Asset Management & Research",
       "resolvedBoards": [
         {
-          "source": "Workday:nasdaq/Global_External_Site",
-          "origin": "seeded",
-          "count": 0
-        },
-        {
           "source": "Greenhouse:nasdaq",
           "origin": "guessed",
-          "count": 124
+          "count": 127
         }
       ],
-      "failedSeededBoards": [],
-      "jobsSeen": 124,
+      "failedSeededBoards": [
+        "workday:nasdaq.wd1.myworkdayjobs.com/Global_External_Site"
+      ],
+      "jobsSeen": 127,
       "relevantRoles": 0,
       "rejectedByReason": {
         "not a student / intern role": 58,
         "non-target function": 20,
-        "senior role": 43,
+        "senior role": 46,
         "outside software / data / finance": 2,
         "not remote": 1
       }
@@ -3078,24 +2980,14 @@
     {
       "company": "Raymond James",
       "category": "Asset Management & Research",
-      "resolvedBoards": [
-        {
-          "source": "Workday:raymondjames/RaymondJamesCareers",
-          "origin": "seeded",
-          "count": 200
-        }
-      ],
+      "resolvedBoards": [],
       "failedSeededBoards": [
+        "workday:raymondjames.wd1.myworkdayjobs.com/RaymondJamesCareers",
         "workday:raymondjames.wd1.myworkdayjobs.com/RaymondJamesEarlyCareers"
       ],
-      "jobsSeen": 200,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "rejectedByReason": {
-        "senior role": 56,
-        "non-target function": 26,
-        "not a student / intern role": 95,
-        "outside software / data / finance": 23
-      }
+      "rejectedByReason": {}
     },
     {
       "company": "Bridgewater Associates",
@@ -3104,15 +2996,15 @@
         {
           "source": "Greenhouse:bridgewater89",
           "origin": "seeded",
-          "count": 16
+          "count": 18
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 16,
+      "jobsSeen": 18,
       "relevantRoles": 0,
       "rejectedByReason": {
         "not remote": 1,
-        "not a student / intern role": 10,
+        "not a student / intern role": 12,
         "senior role": 3,
         "non-target function": 2
       }
@@ -3124,11 +3016,11 @@
         {
           "source": "Greenhouse:point72",
           "origin": "seeded",
-          "count": 200
+          "count": 199
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 200,
+      "jobsSeen": 199,
       "relevantRoles": 0,
       "rejectedByReason": {
         "non-target function": 22,
@@ -3136,7 +3028,7 @@
         "outside software / data / finance": 3,
         "summer-only internship": 5,
         "not a student / intern role": 133,
-        "senior role": 21,
+        "senior role": 20,
         "recruiting event / talent pool": 2,
         "summer-only internship (per description)": 1
       }
@@ -3148,17 +3040,17 @@
         {
           "source": "Greenhouse:mangroup",
           "origin": "seeded",
-          "count": 58
+          "count": 55
         }
       ],
       "failedSeededBoards": [
         "workday:mangroupplc.wd3.myworkdayjobs.com/Man_Group_Careers"
       ],
-      "jobsSeen": 58,
+      "jobsSeen": 55,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "not a student / intern role": 23,
-        "senior role": 24,
+        "not a student / intern role": 22,
+        "senior role": 22,
         "non-target function": 8,
         "recruiting event / talent pool": 1,
         "dated for a past term (per description)": 2
@@ -3179,10 +3071,10 @@
       "relevantRoles": 0,
       "rejectedByReason": {
         "not remote": 6,
-        "non-target function": 10,
+        "non-target function": 9,
         "outside software / data / finance": 5,
         "PhD/MBA/JD-only": 1,
-        "not a student / intern role": 28,
+        "not a student / intern role": 29,
         "senior role": 14
       }
     },
@@ -3213,15 +3105,15 @@
         {
           "source": "Greenhouse:worldquant",
           "origin": "seeded",
-          "count": 81
+          "count": 80
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 81,
+      "jobsSeen": 80,
       "relevantRoles": 0,
       "rejectedByReason": {
         "not a student / intern role": 48,
-        "senior role": 29,
+        "senior role": 28,
         "not remote": 2,
         "non-target function": 1,
         "recruiting event / talent pool": 1
@@ -3230,14 +3122,10 @@
     {
       "company": "Millennium",
       "category": "Hedge Funds & Trading",
-      "resolvedBoards": [
-        {
-          "source": "Workday:mlp/mlpcareers",
-          "origin": "seeded",
-          "count": 0
-        }
+      "resolvedBoards": [],
+      "failedSeededBoards": [
+        "workday:mlp.wd5.myworkdayjobs.com/mlpcareers"
       ],
-      "failedSeededBoards": [],
       "jobsSeen": 0,
       "relevantRoles": 0,
       "rejectedByReason": {}
@@ -3245,13 +3133,24 @@
     {
       "company": "Brevan Howard",
       "category": "Hedge Funds & Trading",
-      "resolvedBoards": [],
-      "failedSeededBoards": [
-        "workday:brevanhoward.wd3.myworkdayjobs.com/BH_ExternalCareers"
+      "resolvedBoards": [
+        {
+          "source": "Workday:brevanhoward/BH_ExternalCareers",
+          "origin": "seeded",
+          "count": 23
+        }
       ],
-      "jobsSeen": 0,
+      "failedSeededBoards": [],
+      "jobsSeen": 23,
       "relevantRoles": 0,
-      "rejectedByReason": {}
+      "rejectedByReason": {
+        "summer-only internship": 11,
+        "not remote": 1,
+        "not a student / intern role": 4,
+        "non-target function": 3,
+        "senior role": 1,
+        "outside software / data / finance": 3
+      }
     },
     {
       "company": "Graham Capital Management",
@@ -3280,14 +3179,14 @@
         {
           "source": "Greenhouse:veritiongroupllc",
           "origin": "seeded",
-          "count": 10
+          "count": 11
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 10,
+      "jobsSeen": 11,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "not a student / intern role": 7,
+        "not a student / intern role": 8,
         "senior role": 3
       }
     },
@@ -3372,16 +3271,16 @@
         {
           "source": "Ashby:jane",
           "origin": "seeded",
-          "count": 12
+          "count": 13
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 234,
+      "jobsSeen": 235,
       "relevantRoles": 0,
       "rejectedByReason": {
         "non-target function": 46,
         "not a student / intern role": 165,
-        "senior role": 22,
+        "senior role": 23,
         "not remote": 1
       }
     },
@@ -3428,10 +3327,10 @@
       "relevantRoles": 0,
       "rejectedByReason": {
         "not remote": 17,
-        "not a student / intern role": 43,
+        "not a student / intern role": 42,
         "outside software / data / finance": 1,
         "PhD/MBA/JD-only": 1,
-        "non-target function": 8,
+        "non-target function": 9,
         "senior role": 4,
         "recruiting event / talent pool": 3
       }
@@ -3448,16 +3347,16 @@
         {
           "source": "Greenhouse:drwfr",
           "origin": "seeded",
-          "count": 5
+          "count": 6
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 148,
+      "jobsSeen": 149,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "not a student / intern role": 93,
-        "non-target function": 6,
-        "senior role": 43,
+        "not a student / intern role": 92,
+        "non-target function": 7,
+        "senior role": 44,
         "not remote": 6
       }
     },
@@ -3473,7 +3372,7 @@
         {
           "source": "Greenhouse:optiverus",
           "origin": "seeded",
-          "count": 137
+          "count": 135
         },
         {
           "source": "Greenhouse:optiver",
@@ -3482,14 +3381,14 @@
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 144,
+      "jobsSeen": 142,
       "relevantRoles": 0,
       "rejectedByReason": {
         "not a student / intern role": 75,
-        "senior role": 32,
+        "senior role": 31,
         "recruiting event / talent pool": 1,
         "not remote": 8,
-        "non-target function": 18,
+        "non-target function": 17,
         "summer-only internship": 5,
         "PhD/MBA/JD-only": 4,
         "outside software / data / finance": 1
@@ -3502,17 +3401,17 @@
         {
           "source": "Greenhouse:imc",
           "origin": "seeded",
-          "count": 139
+          "count": 138
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 139,
+      "jobsSeen": 138,
       "relevantRoles": 0,
       "rejectedByReason": {
         "not a student / intern role": 90,
         "recruiting event / talent pool": 3,
         "PhD/MBA/JD-only": 3,
-        "non-target function": 23,
+        "non-target function": 22,
         "not remote": 3,
         "summer-only internship": 5,
         "senior role": 12
@@ -3551,14 +3450,14 @@
         {
           "source": "Greenhouse:chicagotrading",
           "origin": "seeded",
-          "count": 20
+          "count": 21
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 22,
+      "jobsSeen": 23,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "not a student / intern role": 9,
+        "not a student / intern role": 10,
         "summer-only internship": 1,
         "non-target function": 1,
         "senior role": 11
@@ -3567,21 +3466,13 @@
     {
       "company": "Peak6",
       "category": "Hedge Funds & Trading",
-      "resolvedBoards": [
-        {
-          "source": "Workday:peak6group/PEAK6",
-          "origin": "seeded",
-          "count": 4
-        }
+      "resolvedBoards": [],
+      "failedSeededBoards": [
+        "workday:peak6group.wd1.myworkdayjobs.com/PEAK6"
       ],
-      "failedSeededBoards": [],
-      "jobsSeen": 4,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "rejectedByReason": {
-        "summer-only internship": 2,
-        "senior role": 1,
-        "not a student / intern role": 1
-      }
+      "rejectedByReason": {}
     },
     {
       "company": "Belvedere Trading",
@@ -3629,18 +3520,18 @@
         {
           "source": "Greenhouse:virtu",
           "origin": "seeded",
-          "count": 43
+          "count": 40
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 43,
+      "jobsSeen": 40,
       "relevantRoles": 0,
       "rejectedByReason": {
         "outside software / data / finance": 1,
-        "starts after June 2027 (per description)": 4,
-        "non-target function": 8,
         "PhD/MBA/JD-only": 4,
+        "starts after June 2027 (per description)": 2,
         "not remote": 2,
+        "non-target function": 7,
         "not a student / intern role": 24
       }
     },
@@ -3651,14 +3542,14 @@
         {
           "source": "Greenhouse:towerresearchcapital",
           "origin": "seeded",
-          "count": 90
+          "count": 89
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 90,
+      "jobsSeen": 89,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "not a student / intern role": 53,
+        "not a student / intern role": 52,
         "senior role": 21,
         "non-target function": 4,
         "not remote": 7,
@@ -3695,15 +3586,15 @@
         {
           "source": "Ashby:voleon",
           "origin": "seeded",
-          "count": 62
+          "count": 63
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 62,
+      "jobsSeen": 63,
       "relevantRoles": 0,
       "rejectedByReason": {
         "senior role": 35,
-        "not a student / intern role": 15,
+        "not a student / intern role": 16,
         "non-target function": 9,
         "summer-only internship": 1,
         "starts after June 2027 (per description)": 2
@@ -3838,14 +3729,14 @@
         {
           "source": "Greenhouse:flowtraders",
           "origin": "seeded",
-          "count": 45
+          "count": 41
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 45,
+      "jobsSeen": 41,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "senior role": 21,
+        "senior role": 17,
         "not a student / intern role": 10,
         "non-target function": 7,
         "PhD/MBA/JD-only": 3,
@@ -3884,33 +3775,32 @@
     {
       "company": "Blackstone",
       "category": "Private Equity & Venture Capital",
-      "resolvedBoards": [],
+      "resolvedBoards": [
+        {
+          "source": "Workday:blackstone/Blackstone_Careers",
+          "origin": "seeded",
+          "count": 1
+        }
+      ],
       "failedSeededBoards": [
-        "workday:blackstone.wd1.myworkdayjobs.com/Blackstone_Careers",
         "workday:blackstone.wd1.myworkdayjobs.com/BX_External_Site"
       ],
-      "jobsSeen": 0,
+      "jobsSeen": 1,
       "relevantRoles": 0,
-      "rejectedByReason": {}
+      "rejectedByReason": {
+        "not a student / intern role": 1
+      }
     },
     {
       "company": "Apollo Global Management",
       "category": "Private Equity & Venture Capital",
-      "resolvedBoards": [
-        {
-          "source": "Workday:athene/Apollo_Careers",
-          "origin": "seeded",
-          "count": 22
-        }
+      "resolvedBoards": [],
+      "failedSeededBoards": [
+        "workday:athene.wd5.myworkdayjobs.com/Apollo_Careers"
       ],
-      "failedSeededBoards": [],
-      "jobsSeen": 22,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "rejectedByReason": {
-        "senior role": 7,
-        "non-target function": 7,
-        "not a student / intern role": 8
-      }
+      "rejectedByReason": {}
     },
     {
       "company": "Ares Management",
@@ -3919,14 +3809,16 @@
         {
           "source": "Workday:aresmgmt/External",
           "origin": "seeded",
-          "count": 1
+          "count": 20
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 1,
+      "jobsSeen": 20,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "outside software / data / finance": 1
+        "not a student / intern role": 5,
+        "senior role": 8,
+        "non-target function": 7
       }
     },
     {
@@ -4103,17 +3995,15 @@
         {
           "source": "Greenhouse:gcmgrosvenor",
           "origin": "guessed",
-          "count": 17
+          "count": 9
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 17,
+      "jobsSeen": 9,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "outside software / data / finance": 5,
-        "non-target function": 3,
-        "not remote": 3,
-        "not a student / intern role": 3,
+        "not a student / intern role": 4,
+        "non-target function": 2,
         "senior role": 3
       }
     },
@@ -4306,15 +4196,13 @@
         {
           "source": "Greenhouse:batteryventures",
           "origin": "guessed",
-          "count": 1
+          "count": 0
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 1,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "rejectedByReason": {
-        "non-target function": 1
-      }
+      "rejectedByReason": {}
     },
     {
       "company": "Felicis",
@@ -4363,11 +4251,19 @@
     {
       "company": "First Round Capital (Dorm Room Fund)",
       "category": "Private Equity & Venture Capital",
-      "resolvedBoards": [],
+      "resolvedBoards": [
+        {
+          "source": "Ashby:firstround",
+          "origin": "guessed",
+          "count": 1
+        }
+      ],
       "failedSeededBoards": [],
-      "jobsSeen": 0,
+      "jobsSeen": 1,
       "relevantRoles": 0,
-      "rejectedByReason": {}
+      "rejectedByReason": {
+        "non-target function": 1
+      }
     },
     {
       "company": "Contrary",
@@ -4385,15 +4281,15 @@
         {
           "source": "Ashby:pear-vc",
           "origin": "guessed",
-          "count": 110
+          "count": 111
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 110,
+      "jobsSeen": 111,
       "relevantRoles": 0,
       "rejectedByReason": {
         "non-target function": 23,
-        "not a student / intern role": 54,
+        "not a student / intern role": 55,
         "senior role": 29,
         "recruiting event / talent pool": 3,
         "not remote": 1
@@ -4501,24 +4397,38 @@
     {
       "company": "Bank of America",
       "category": "Banks & Financial Services",
-      "resolvedBoards": [],
-      "failedSeededBoards": [
-        "workday:ghr.wd1.myworkdayjobs.com/Lateral-US"
+      "resolvedBoards": [
+        {
+          "source": "Workday:ghr/Lateral-US",
+          "origin": "seeded",
+          "count": 20
+        }
       ],
-      "jobsSeen": 0,
+      "failedSeededBoards": [],
+      "jobsSeen": 20,
       "relevantRoles": 0,
-      "rejectedByReason": {}
+      "rejectedByReason": {
+        "not a student / intern role": 14,
+        "senior role": 4,
+        "non-target function": 2
+      }
     },
     {
       "company": "Wells Fargo",
       "category": "Banks & Financial Services",
-      "resolvedBoards": [],
-      "failedSeededBoards": [
-        "workday:wf.wd1.myworkdayjobs.com/wellsfargojobs"
+      "resolvedBoards": [
+        {
+          "source": "Workday:wf/wellsfargojobs",
+          "origin": "seeded",
+          "count": 60
+        }
       ],
-      "jobsSeen": 0,
+      "failedSeededBoards": [],
+      "jobsSeen": 60,
       "relevantRoles": 0,
-      "rejectedByReason": {}
+      "rejectedByReason": {
+        "not a student / intern role": 60
+      }
     },
     {
       "company": "Capital One",
@@ -4534,11 +4444,11 @@
       "jobsSeen": 2040,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "senior role": 1437,
-        "non-target function": 319,
-        "not a student / intern role": 272,
+        "senior role": 1441,
+        "non-target function": 311,
+        "not a student / intern role": 274,
+        "summer-only internship": 5,
         "recruiting event / talent pool": 1,
-        "summer-only internship": 3,
         "outside software / data / finance": 4,
         "PhD/MBA/JD-only": 3,
         "starts after June 2027 (per description)": 1
@@ -4547,24 +4457,43 @@
     {
       "company": "Barclays",
       "category": "Banks & Financial Services",
-      "resolvedBoards": [],
-      "failedSeededBoards": [
-        "workday:barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays"
+      "resolvedBoards": [
+        {
+          "source": "Workday:barclays/External_Career_Site_Barclays",
+          "origin": "seeded",
+          "count": 19
+        }
       ],
-      "jobsSeen": 0,
+      "failedSeededBoards": [],
+      "jobsSeen": 19,
       "relevantRoles": 0,
-      "rejectedByReason": {}
+      "rejectedByReason": {
+        "not a student / intern role": 3,
+        "not remote": 5,
+        "non-target function": 1,
+        "outside software / data / finance": 10
+      }
     },
     {
       "company": "Deutsche Bank",
       "category": "Banks & Financial Services",
-      "resolvedBoards": [],
-      "failedSeededBoards": [
-        "workday:db.wd3.myworkdayjobs.com/DBWebsite"
+      "resolvedBoards": [
+        {
+          "source": "Workday:db/DBWebsite",
+          "origin": "seeded",
+          "count": 40
+        }
       ],
-      "jobsSeen": 0,
+      "failedSeededBoards": [],
+      "jobsSeen": 40,
       "relevantRoles": 0,
-      "rejectedByReason": {}
+      "rejectedByReason": {
+        "outside software / data / finance": 10,
+        "not remote": 5,
+        "non-target function": 4,
+        "senior role": 1,
+        "not a student / intern role": 20
+      }
     },
     {
       "company": "BMO Capital Markets",
@@ -4595,53 +4524,38 @@
         {
           "source": "Workday:usbank/US_Bank_Careers",
           "origin": "seeded",
-          "count": 3
+          "count": 2
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 3,
+      "jobsSeen": 2,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "not a student / intern role": 3
+        "not a student / intern role": 2
       }
     },
     {
       "company": "Fifth Third Bank",
       "category": "Banks & Financial Services",
-      "resolvedBoards": [
-        {
-          "source": "Workday:fifththird/53careers",
-          "origin": "seeded",
-          "count": 80
-        }
+      "resolvedBoards": [],
+      "failedSeededBoards": [
+        "workday:fifththird.wd5.myworkdayjobs.com/53careers"
       ],
-      "failedSeededBoards": [],
-      "jobsSeen": 80,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "rejectedByReason": {
-        "not a student / intern role": 55,
-        "non-target function": 7,
-        "senior role": 18
-      }
+      "rejectedByReason": {}
     },
     {
       "company": "KeyBank",
       "category": "Banks & Financial Services",
-      "resolvedBoards": [
-        {
-          "source": "Workday:keybank/Scout",
-          "origin": "seeded",
-          "count": 1
-        }
-      ],
+      "resolvedBoards": [],
       "failedSeededBoards": [
-        "workday:keybank.wd5.myworkdayjobs.com/External_Career_Site"
+        "workday:keybank.wd5.myworkdayjobs.com/External_Career_Site",
+        "workday:keybank.wd5.myworkdayjobs.com/Scout"
       ],
-      "jobsSeen": 1,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "rejectedByReason": {
-        "senior role": 1
-      }
+      "rejectedByReason": {}
     },
     {
       "company": "M&T Bank",
@@ -4692,14 +4606,21 @@
     {
       "company": "MassMutual",
       "category": "Banks & Financial Services",
-      "resolvedBoards": [],
-      "failedSeededBoards": [
-        "workday:massmutual.wd1.myworkdayjobs.com/MMINDCareersite",
-        "workday:massmutual.wd1.myworkdayjobs.com/MMAscendCareers"
+      "resolvedBoards": [
+        {
+          "source": "Workday:massmutual/MMAscendCareers",
+          "origin": "seeded",
+          "count": 1
+        }
       ],
-      "jobsSeen": 0,
+      "failedSeededBoards": [
+        "workday:massmutual.wd1.myworkdayjobs.com/MMINDCareersite"
+      ],
+      "jobsSeen": 1,
       "relevantRoles": 0,
-      "rejectedByReason": {}
+      "rejectedByReason": {
+        "outside software / data / finance": 1
+      }
     },
     {
       "company": "Guardian Life",
@@ -4737,24 +4658,40 @@
     {
       "company": "Nationwide",
       "category": "Banks & Financial Services",
-      "resolvedBoards": [],
-      "failedSeededBoards": [
-        "workday:nationwide.wd1.myworkdayjobs.com/Nationwide_Career"
+      "resolvedBoards": [
+        {
+          "source": "Workday:nationwide/Nationwide_Career",
+          "origin": "seeded",
+          "count": 6
+        }
       ],
-      "jobsSeen": 0,
+      "failedSeededBoards": [],
+      "jobsSeen": 6,
       "relevantRoles": 0,
-      "rejectedByReason": {}
+      "rejectedByReason": {
+        "summer-only internship": 1,
+        "senior role": 2,
+        "not a student / intern role": 3
+      }
     },
     {
       "company": "Pacific Life",
       "category": "Banks & Financial Services",
-      "resolvedBoards": [],
-      "failedSeededBoards": [
-        "workday:pacificlife.wd1.myworkdayjobs.com/PacificLifeCareers"
+      "resolvedBoards": [
+        {
+          "source": "Workday:pacificlife/PacificLifeCareers",
+          "origin": "seeded",
+          "count": 20
+        }
       ],
-      "jobsSeen": 0,
+      "failedSeededBoards": [],
+      "jobsSeen": 20,
       "relevantRoles": 0,
-      "rejectedByReason": {}
+      "rejectedByReason": {
+        "senior role": 15,
+        "not a student / intern role": 3,
+        "non-target function": 2
+      }
     },
     {
       "company": "JPMorgan Chase",
@@ -4770,12 +4707,12 @@
       "jobsSeen": 2000,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "not a student / intern role": 787,
+        "not a student / intern role": 786,
         "senior role": 952,
-        "non-target function": 246,
+        "non-target function": 248,
         "not remote": 7,
         "recruiting event / talent pool": 1,
-        "outside software / data / finance": 7
+        "outside software / data / finance": 6
       }
     },
     {
@@ -4785,16 +4722,16 @@
         {
           "source": "Eightfold:morganstanley.eightfold.ai",
           "origin": "seeded",
-          "count": 30
+          "count": 27
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 30,
+      "jobsSeen": 27,
       "relevantRoles": 0,
       "rejectedByReason": {
         "outside software / data / finance": 4,
-        "senior role": 6,
-        "not a student / intern role": 19,
+        "senior role": 5,
+        "not a student / intern role": 17,
         "non-target function": 1
       }
     },
@@ -4834,14 +4771,14 @@
         {
           "source": "Greenhouse:sproutsocial",
           "origin": "seeded",
-          "count": 26
+          "count": 27
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 26,
+      "jobsSeen": 27,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 14,
+        "non-target function": 15,
         "not a student / intern role": 1,
         "senior role": 11
       }
@@ -4892,15 +4829,15 @@
         {
           "source": "Ashby:kin",
           "origin": "seeded",
-          "count": 20
+          "count": 19
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 20,
+      "jobsSeen": 19,
       "relevantRoles": 0,
       "rejectedByReason": {
         "not a student / intern role": 1,
-        "senior role": 12,
+        "senior role": 11,
         "non-target function": 7
       }
     },
@@ -4918,21 +4855,13 @@
     {
       "company": "Avant",
       "category": "Chicago-Area Employers",
-      "resolvedBoards": [
-        {
-          "source": "Workday:avant/External_Careers",
-          "origin": "seeded",
-          "count": 11
-        }
+      "resolvedBoards": [],
+      "failedSeededBoards": [
+        "workday:avant.wd503.myworkdayjobs.com/External_Careers"
       ],
-      "failedSeededBoards": [],
-      "jobsSeen": 11,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "rejectedByReason": {
-        "non-target function": 3,
-        "senior role": 3,
-        "not a student / intern role": 5
-      }
+      "rejectedByReason": {}
     },
     {
       "company": "Motorola Solutions",
@@ -4970,16 +4899,16 @@
         {
           "source": "Greenhouse:williamblair",
           "origin": "guessed",
-          "count": 54
+          "count": 56
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 54,
+      "jobsSeen": 56,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 33,
+        "non-target function": 34,
         "not a student / intern role": 15,
-        "senior role": 6
+        "senior role": 7
       }
     },
     {
@@ -5035,17 +4964,17 @@
         {
           "source": "Greenhouse:enova",
           "origin": "guessed",
-          "count": 30
+          "count": 31
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 30,
+      "jobsSeen": 31,
       "relevantRoles": 0,
       "rejectedByReason": {
         "summer-only internship": 1,
         "not a student / intern role": 10,
         "non-target function": 8,
-        "senior role": 11
+        "senior role": 12
       }
     },
     {
@@ -5055,16 +4984,16 @@
         {
           "source": "Greenhouse:relativity",
           "origin": "guessed",
-          "count": 408
+          "count": 404
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 408,
+      "jobsSeen": 404,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 173,
-        "not a student / intern role": 70,
-        "senior role": 164,
+        "non-target function": 174,
+        "not a student / intern role": 66,
+        "senior role": 163,
         "outside software / data / finance": 1
       }
     },
@@ -5129,8 +5058,7 @@
       "jobsSeen": 12,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 6,
-        "not a student / intern role": 1,
+        "non-target function": 7,
         "senior role": 5
       }
     },
@@ -5141,15 +5069,14 @@
         {
           "source": "Lever:basis",
           "origin": "guessed",
-          "count": 8
+          "count": 6
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 8,
+      "jobsSeen": 6,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "not a student / intern role": 2,
-        "non-target function": 1,
+        "not a student / intern role": 1,
         "senior role": 5
       }
     },
@@ -5194,9 +5121,9 @@
       "jobsSeen": 233,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "not a student / intern role": 35,
-        "non-target function": 90,
-        "senior role": 108
+        "not a student / intern role": 31,
+        "non-target function": 91,
+        "senior role": 111
       }
     },
     {
@@ -5245,14 +5172,14 @@
         {
           "source": "Greenhouse:mozilla",
           "origin": "seeded",
-          "count": 135
+          "count": 139
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 135,
+      "jobsSeen": 139,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "senior role": 106,
+        "senior role": 110,
         "not a student / intern role": 11,
         "non-target function": 18
       }
@@ -5264,15 +5191,15 @@
         {
           "source": "Greenhouse:grafanalabs",
           "origin": "seeded",
-          "count": 127
+          "count": 126
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 127,
+      "jobsSeen": 126,
       "relevantRoles": 0,
       "rejectedByReason": {
         "senior role": 78,
-        "non-target function": 43,
+        "non-target function": 42,
         "not a student / intern role": 6
       }
     },
@@ -5312,16 +5239,16 @@
         {
           "source": "Greenhouse:coursera",
           "origin": "seeded",
-          "count": 45
+          "count": 46
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 45,
+      "jobsSeen": 46,
       "relevantRoles": 0,
       "rejectedByReason": {
         "not a student / intern role": 6,
-        "senior role": 21,
-        "non-target function": 18
+        "senior role": 25,
+        "non-target function": 15
       }
     },
     {
@@ -5349,14 +5276,14 @@
         {
           "source": "Ashby:duck-duck-go",
           "origin": "seeded",
-          "count": 8
+          "count": 7
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 8,
+      "jobsSeen": 7,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "senior role": 4,
+        "senior role": 3,
         "non-target function": 4
       }
     },
@@ -5438,18 +5365,18 @@
         {
           "source": "Lever:standtogether",
           "origin": "seeded",
-          "count": 106
+          "count": 103
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 106,
+      "jobsSeen": 103,
       "relevantRoles": 0,
       "rejectedByReason": {
-        "non-target function": 28,
+        "non-target function": 27,
         "recruiting event / talent pool": 2,
         "senior role": 38,
         "not a student / intern role": 13,
-        "outside software / data / finance": 24,
+        "outside software / data / finance": 22,
         "hybrid (remote only)": 1
       }
     },

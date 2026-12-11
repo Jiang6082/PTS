@@ -1,8 +1,8 @@
 # Part-Time Internship Scan (v1: ATS boards)
 
-Scanned: 2026-12-10T04:00:05.778Z
+Scanned: 2026-12-11T06:29:16.367Z
 Employers in universe: 308
-Employers with at least one live ATS board: 208
+Employers with at least one live ATS board: 201
 Part-time roles: 2
 Term-time roles, hours not stated: 0
 
@@ -22,7 +22,11 @@ _None._
 - Google
 - Meta
 - Apple
-- Microsoft
+- NVIDIA
+- Adobe
+- Intel
+- Workday
+- Bloomberg
 - Mistral AI
 - Anysphere (Cursor)
 - dbt Labs
@@ -31,28 +35,36 @@ _None._
 - Inmar Intelligence
 - Chainalysis
 - PayPal
+- Visa
 - Fiserv
 - FIS
+- Global Payments
+- BlackRock
+- Vanguard
+- T. Rowe Price
+- Invesco
+- Franklin Templeton
 - PIMCO
 - PGIM
 - Nuveen
+- AllianceBernstein
 - Capital Group
-- Dimensional Fund Advisors
 - Neuberger Berman
 - MFS Investment Management
-- Russell Investments
-- State Street
+- Morningstar
 - S&P Global
 - Baillie Gifford
 - Arrowstreet
 - CME Group
 - LPL Financial
-- Brevan Howard
+- Raymond James
+- Millennium
 - Jain Global
+- Peak6
 - Two Sigma
 - Citadel
 - D. E. Shaw
-- Blackstone
+- Apollo Global Management
 - Blue Owl Capital
 - Oaktree Capital Management
 - KKR
@@ -72,7 +84,6 @@ _None._
 - Founders Fund
 - NEA
 - Felicis
-- First Round Capital (Dorm Room Fund)
 - Contrary
 - Collide Capital
 - GenZVC
@@ -85,26 +96,22 @@ _None._
 - Lightbank
 - OCA Ventures
 - Sensiba
-- Bank of America
-- Wells Fargo
-- Barclays
-- Deutsche Bank
 - BMO Capital Markets
 - Macquarie
+- Fifth Third Bank
+- KeyBank
 - M&T Bank
 - Synchrony
 - Allstate
 - Northwestern Mutual
-- MassMutual
 - Guardian Life
 - Travelers
 - The Hartford
-- Nationwide
-- Pacific Life
 - Goldman Sachs
 - Citi
 - Federal Reserve System
 - ShipBob
+- Avant
 - Motorola Solutions
 - Discover Financial Services
 - Cboe Global Markets

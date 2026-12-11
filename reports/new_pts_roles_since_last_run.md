@@ -1,11 +1,11 @@
 # New Part-Time Roles Since Last Run
 
-Previous scan: 2026-12-08T23:59:26.320Z
-Current scan: 2026-12-10T04:01:24.499Z
+Previous scan: 2026-12-10T04:01:24.499Z
+Current scan: 2026-12-11T06:30:34.522Z
 Previous rows: 2
 Current rows: 2
 New stable job URLs: 0
-No longer present: 1
+No longer present: 0
 
 ## New Roles By Track
 
@@ -31,4 +31,4 @@ _None._
 
 ## No Longer Present
 
-- **ACLU** - [Spring 2027 Undergraduate Intern, Technology and Analytics Department- Educate Pod](https://job-boards.greenhouse.io/acluinternships/jobs/8919540002)
+_None._

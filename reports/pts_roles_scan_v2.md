@@ -1,6 +1,6 @@
 # Part-Time Internship Scan v2
 
-Scanned: 2026-12-10T04:01:24.499Z
+Scanned: 2026-12-11T06:30:34.522Z
 Employers searched: 308
 Career pages checked: 722
 Part-time roles: 2
@@ -59,12 +59,13 @@ _None._
 
 ## Confirmed: Enumerated Source Reports No Open Postings
 
+- Avant
+- Battery Ventures
 - Deel
-- Franklin Templeton
 - GTCR
 - Index Ventures
-- Morningstar
 - Spotify
+- Visa
 
 ## Confirmed: Open Postings Exist, None Matched
 
@@ -77,26 +78,24 @@ _None._
 - Airbnb
 - Airtable
 - Akuna Capital
-- AllianceBernstein
 - Alpaca
 - Amazon
 - Anchorage Digital
+- Andreessen Horowitz
 - Anduril
-- Apollo Global Management
 - Ares Management
 - Ariel Investments
 - Asana
-- Avant
 - B2C2
 - Bain Capital
 - Bain Capital Ventures
 - Basis Technologies
-- Battery Ventures
 - Belvedere Trading
 - Benchling
 - Benzinga
 - Bessemer Venture Partners
 - Betterment
+- Blackstone
 - Blockhouse
 - Braviant Holdings
 - Brex
@@ -110,6 +109,7 @@ _None._
 - Cleo
 - Cloudflare
 - Cohere
+- Coinbase
 - Connor Clark & Lunn
 - Consensys
 - CoreWeave
@@ -118,6 +118,8 @@ _None._
 - Databricks
 - Datadog
 - Decagon
+- Deutsche Bank
+- Dimensional Fund Advisors
 - Discord
 - DoorDash
 - Dropbox
@@ -132,8 +134,8 @@ _None._
 - FactSet
 - Faire
 - Fidelity Investments
-- Fifth Third Bank
 - Figma
+- First Round Capital (Dorm Room Fund)
 - Fivetran
 - Flexport
 - Flow Traders
@@ -146,10 +148,8 @@ _None._
 - Geneva Trading
 - GitLab
 - Glean
-- Global Payments
 - Grafana Labs
 - Groupon
-- Grubhub
 - GuidePoint Security
 - Handshake
 - Harris Associates (Oakmark)
@@ -162,14 +162,10 @@ _None._
 - Inmar Intelligence
 - Insight Partners
 - Instacart
-- Intel
-- Invesco
 - Invisible Technologies
 - JPMorgan Chase
-- Jain Global
 - Jane Street
 - Jump Trading
-- KeyBank
 - Keyrock
 - Khan Academy
 - Khosla Ventures
@@ -182,18 +178,20 @@ _None._
 - Lucid Software
 - Lyft
 - Man Group
+- MassMutual
 - Menlo Ventures
 - Mercor
 - Mercury
 - Merkle Science
+- Microsoft
 - Millennium
 - Mistral AI
 - Modal
 - MongoDB
 - Morgan Stanley
 - Mozilla
-- NVIDIA
 - Nasdaq
+- Nationwide
 - Netflix
 - Northern Trust Asset Management
 - Notion
@@ -203,7 +201,6 @@ _None._
 - Optiver
 - Palantir
 - Paxos
-- Peak6
 - Pear VC
 - Perplexity
 - Pinterest
@@ -212,13 +209,13 @@ _None._
 - PostHog
 - Qube Research & Technologies
 - Ramp
-- Raymond James
 - Reddit
 - Relativity
 - Replit
 - Ripple
 - Robinhood
 - Roblox
+- Russell Investments
 - Salesforce
 - Samsara
 - Scale AI
@@ -235,7 +232,6 @@ _None._
 - Stand Together
 - Stripe
 - Supabase
-- T. Rowe Price
 - TPG
 - Talos
 - The Athletic
@@ -246,12 +242,10 @@ _None._
 - Twilio
 - University of Chicago
 - Upstart
-- Vanguard
 - Vercel
 - Verition Fund Management
 - Verkada
 - Virtu Financial
-- Visa
 - Vista Equity Partners
 - Vivid Seats
 - Voleon Group
@@ -260,9 +254,9 @@ _None._
 - Wealthfront
 - Wealthsimple
 - Wellington Management
+- Wells Fargo
 - Wikimedia Foundation
 - William Blair
-- Workday
 - Workiva
 - WorldQuant
 - Zapier
@@ -274,9 +268,10 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 
 - Accel
 - Adobe
+- AllianceBernstein
 - Allstate
-- Andreessen Horowitz
 - Anysphere (Cursor)
+- Apollo Global Management
 - Apple
 - Argonne National Laboratory
 - Arrowstreet
@@ -286,7 +281,6 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Bank of America
 - Barclays
 - BlackRock
-- Blackstone
 - Bloomberg
 - Blue Owl Capital
 - Brevan Howard
@@ -301,32 +295,36 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Citadel
 - Citi
 - Cognition
-- Coinbase
 - Collide Capital
 - Contrary
 - D. E. Shaw
-- Deutsche Bank
-- Dimensional Fund Advisors
 - Discover Financial Services
 - Doist
 - FIS
 - Federal Reserve System
 - Felicis
-- First Round Capital (Dorm Room Fund)
+- Fifth Third Bank
 - Fiserv
 - Five Rings
 - Founders Fund
+- Franklin Templeton
 - GenZVC
 - General Catalyst
+- Global Payments
 - Goldman Sachs
 - Google
 - Graham Capital Management
 - Greylock
+- Grubhub
 - Guardian Life
 - HashiCorp
 - Hyde Park Venture Partners
+- Intel
+- Invesco
+- Jain Global
 - Jump Capital
 - KKR
+- KeyBank
 - LPL Financial
 - Lightbank
 - M&T Bank
@@ -334,14 +332,13 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - MFS Investment Management
 - Macquarie
 - Madison Dearborn Partners
-- MassMutual
 - Mastercard
 - Meta
-- Microsoft
+- Morningstar
 - Motorola Solutions
 - NEA
 - NORC at the University of Chicago
-- Nationwide
+- NVIDIA
 - Neuberger Berman
 - Northwestern Mutual
 - Nuveen
@@ -353,15 +350,17 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Pacific Life
 - Packback
 - PayPal
+- Peak6
 - Pritzker Group Venture Capital
 - Pritzker Private Capital
+- Raymond James
 - Retool
-- Russell Investments
 - S&P Global
 - ShipBob
 - Snowflake
 - State Street
 - Synchrony
+- T. Rowe Price
 - Tempus AI
 - The Hartford
 - Thoma Bravo
@@ -369,7 +368,8 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Two Sigma
 - U.S. Bank
 - Uptake
+- Vanguard
 - Viking Global Investors
-- Wells Fargo
 - Wind Point Partners
+- Workday
 - dbt Labs
