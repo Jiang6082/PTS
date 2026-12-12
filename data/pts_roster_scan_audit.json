@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-11T06:33:20.120Z",
-  "scanStartedAt": "2026-12-11T06:30:34.522Z",
+  "generatedAt": "2026-12-12T06:30:28.427Z",
+  "scanStartedAt": "2026-12-12T06:27:53.709Z",
   "sourceRosterEntries": 308,
   "canonicalCompanies": 308,
   "counts": {
     "matching-role-found": 2,
     "confirmed-no-open-postings": 7,
-    "confirmed-openings-no-matching-role": 192,
-    "could-not-fully-verify": 107
+    "confirmed-openings-no-matching-role": 183,
+    "could-not-fully-verify": 116
   },
   "companies": [
     {
@@ -73,20 +73,20 @@
         "Microsoft"
       ],
       "category": "Big Tech",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://careers.microsoft.com/",
         "https://careers.microsoft.com/v2/global/en/professions.html",
         "https://apply.careers.microsoft.com/candidate/login"
       ],
-      "livePages": 2,
+      "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 27,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "liveBoards": [
-        "Eightfold:apply.careers.microsoft.com (27)"
-      ],
-      "failedSeededBoards": []
+      "liveBoards": [],
+      "failedSeededBoards": [
+        "eightfold:apply.careers.microsoft.com/microsoft.com"
+      ]
     },
     {
       "company": "Amazon",
@@ -106,7 +106,7 @@
       "relevantRoles": 0,
       "liveBoards": [
         "Amazon:part time intern (46)",
-        "Amazon:student (48)"
+        "Amazon:student (49)"
       ],
       "failedSeededBoards": []
     },
@@ -116,7 +116,7 @@
         "Netflix"
       ],
       "category": "Big Tech",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://jobs.netflix.com/",
         "https://explore.jobs.netflix.net/careers",
@@ -124,12 +124,12 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 15,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "liveBoards": [
-        "Eightfold:explore.jobs.netflix.net (15)"
-      ],
-      "failedSeededBoards": []
+      "liveBoards": [],
+      "failedSeededBoards": [
+        "eightfold:explore.jobs.netflix.net/netflix.com"
+      ]
     },
     {
       "company": "NVIDIA",
@@ -137,7 +137,7 @@
         "NVIDIA"
       ],
       "category": "Big Tech",
-      "status": "could-not-fully-verify",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://www.nvidia.com/en-us/about-nvidia/careers/",
         "https://jobs.nvidia.com/careers",
@@ -145,12 +145,12 @@
       ],
       "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 0,
+      "jobsSeen": 80,
       "relevantRoles": 0,
-      "liveBoards": [],
-      "failedSeededBoards": [
-        "workday:nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite"
-      ]
+      "liveBoards": [
+        "Workday:nvidia/NVIDIAExternalCareerSite (80)"
+      ],
+      "failedSeededBoards": []
     },
     {
       "company": "Salesforce",
@@ -166,10 +166,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 1176,
+      "jobsSeen": 1179,
       "relevantRoles": 0,
       "liveBoards": [
-        "Workday:salesforce/External_Career_Site (1176)"
+        "Workday:salesforce/External_Career_Site (1179)"
       ],
       "failedSeededBoards": []
     },
@@ -187,12 +187,12 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 0,
+      "jobsSeen": 100,
       "relevantRoles": 0,
-      "liveBoards": [],
-      "failedSeededBoards": [
-        "workday:adobe.wd5.myworkdayjobs.com/external_experienced"
-      ]
+      "liveBoards": [
+        "Workday:adobe/external_experienced (100)"
+      ],
+      "failedSeededBoards": []
     },
     {
       "company": "Intel",
@@ -200,7 +200,7 @@
         "Intel"
       ],
       "category": "Big Tech",
-      "status": "could-not-fully-verify",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://intel.wd1.myworkdayjobs.com/External/page/6042070b79e01001f04fa9b468070000",
         "https://www.intel.com/content/www/us/en/jobs/life-at-intel.html",
@@ -208,12 +208,12 @@
       ],
       "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 0,
+      "jobsSeen": 65,
       "relevantRoles": 0,
-      "liveBoards": [],
-      "failedSeededBoards": [
-        "workday:intel.wd1.myworkdayjobs.com/External"
-      ]
+      "liveBoards": [
+        "Workday:intel/External (65)"
+      ],
+      "failedSeededBoards": []
     },
     {
       "company": "Workday",
@@ -221,7 +221,7 @@
         "Workday"
       ],
       "category": "Big Tech",
-      "status": "could-not-fully-verify",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://www.workday.com/en-us/company/careers/overview.html",
         "https://workday.wd5.myworkdayjobs.com/Workday/",
@@ -229,12 +229,12 @@
       ],
       "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 0,
+      "jobsSeen": 40,
       "relevantRoles": 0,
-      "liveBoards": [],
-      "failedSeededBoards": [
-        "workday:workday.wd5.myworkdayjobs.com/Workday"
-      ]
+      "liveBoards": [
+        "Workday:workday/Workday (40)"
+      ],
+      "failedSeededBoards": []
     },
     {
       "company": "Airbnb",
@@ -250,10 +250,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 178,
+      "jobsSeen": 179,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:airbnb (178)"
+        "Greenhouse:airbnb (179)"
       ],
       "failedSeededBoards": []
     },
@@ -271,10 +271,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 726,
+      "jobsSeen": 734,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:stripe (726)"
+        "Greenhouse:stripe (734)"
       ],
       "failedSeededBoards": []
     },
@@ -312,10 +312,10 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 176,
+      "jobsSeen": 183,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:reddit (176)"
+        "Greenhouse:reddit (183)"
       ],
       "failedSeededBoards": []
     },
@@ -333,10 +333,10 @@
       ],
       "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 145,
+      "jobsSeen": 147,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:lyft (145)"
+        "Greenhouse:lyft (147)"
       ],
       "failedSeededBoards": []
     },
@@ -354,10 +354,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 111,
+      "jobsSeen": 109,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:instacart (111)"
+        "Greenhouse:instacart (109)"
       ],
       "failedSeededBoards": []
     },
@@ -375,10 +375,10 @@
       ],
       "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 406,
+      "jobsSeen": 401,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:doordashusa (406)"
+        "Greenhouse:doordashusa (401)"
       ],
       "failedSeededBoards": []
     },
@@ -396,10 +396,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 93,
+      "jobsSeen": 91,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:dropbox (93)"
+        "Greenhouse:dropbox (91)"
       ],
       "failedSeededBoards": []
     },
@@ -417,10 +417,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 31,
+      "jobsSeen": 28,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:discord (31)"
+        "Greenhouse:discord (28)"
       ],
       "failedSeededBoards": []
     },
@@ -436,10 +436,10 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 257,
+      "jobsSeen": 259,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:roblox (257)"
+        "Greenhouse:roblox (259)"
       ],
       "failedSeededBoards": []
     },
@@ -499,10 +499,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 547,
+      "jobsSeen": 553,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:cloudflare (547)"
+        "Greenhouse:cloudflare (553)"
       ],
       "failedSeededBoards": []
     },
@@ -520,10 +520,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 383,
+      "jobsSeen": 405,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:datadog (383)"
+        "Greenhouse:datadog (405)"
       ],
       "failedSeededBoards": []
     },
@@ -541,10 +541,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 440,
+      "jobsSeen": 450,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:mongodb (440)"
+        "Greenhouse:mongodb (450)"
       ],
       "failedSeededBoards": []
     },
@@ -562,10 +562,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 107,
+      "jobsSeen": 109,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:twilio (107)"
+        "Greenhouse:twilio (109)"
       ],
       "failedSeededBoards": []
     },
@@ -582,10 +582,10 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 309,
+      "jobsSeen": 314,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:samsara (309)"
+        "Greenhouse:samsara (314)"
       ],
       "failedSeededBoards": []
     },
@@ -603,10 +603,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 113,
+      "jobsSeen": 116,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:asana (113)"
+        "Greenhouse:asana (116)"
       ],
       "failedSeededBoards": []
     },
@@ -624,10 +624,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 150,
+      "jobsSeen": 147,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:figma (150)"
+        "Greenhouse:figma (147)"
       ],
       "failedSeededBoards": []
     },
@@ -644,10 +644,10 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 64,
+      "jobsSeen": 62,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:duolingo (64)"
+        "Greenhouse:duolingo (62)"
       ],
       "failedSeededBoards": []
     },
@@ -665,10 +665,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 2642,
+      "jobsSeen": 2635,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:andurilindustries (2642)"
+        "Greenhouse:andurilindustries (2635)"
       ],
       "failedSeededBoards": []
     },
@@ -686,12 +686,12 @@
       ],
       "livePages": 1,
       "attemptedPages": 3,
-      "jobsSeen": 0,
+      "jobsSeen": 33,
       "relevantRoles": 0,
-      "liveBoards": [],
-      "failedSeededBoards": [
-        "workday:bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site"
-      ]
+      "liveBoards": [
+        "Workday:bloomberg/Bloombergindustrygroup_External_Career_Site (33)"
+      ],
+      "failedSeededBoards": []
     },
     {
       "company": "Anthropic",
@@ -707,10 +707,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 706,
+      "jobsSeen": 718,
       "relevantRoles": 1,
       "liveBoards": [
-        "Greenhouse:anthropic (706)"
+        "Greenhouse:anthropic (718)"
       ],
       "failedSeededBoards": []
     },
@@ -728,10 +728,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 902,
+      "jobsSeen": 905,
       "relevantRoles": 0,
       "liveBoards": [
-        "Ashby:openai (902)"
+        "Ashby:openai (905)"
       ],
       "failedSeededBoards": []
     },
@@ -749,10 +749,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 110,
+      "jobsSeen": 114,
       "relevantRoles": 0,
       "liveBoards": [
-        "Ashby:cohere (110)"
+        "Ashby:cohere (114)"
       ],
       "failedSeededBoards": []
     },
@@ -770,10 +770,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 161,
+      "jobsSeen": 162,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:scaleai (161)"
+        "Greenhouse:scaleai (162)"
       ],
       "failedSeededBoards": []
     },
@@ -791,10 +791,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 820,
+      "jobsSeen": 802,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:databricks (820)"
+        "Greenhouse:databricks (802)"
       ],
       "failedSeededBoards": []
     },
@@ -812,10 +812,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 408,
+      "jobsSeen": 410,
       "relevantRoles": 0,
       "liveBoards": [
-        "Ashby:snowflake (408)"
+        "Ashby:snowflake (410)"
       ],
       "failedSeededBoards": []
     },
@@ -831,10 +831,10 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 9,
+      "jobsSeen": 7,
       "relevantRoles": 0,
       "liveBoards": [
-        "Workable:huggingface (9)"
+        "Workable:huggingface (7)"
       ],
       "failedSeededBoards": []
     },
@@ -892,10 +892,10 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 85,
+      "jobsSeen": 84,
       "relevantRoles": 0,
       "liveBoards": [
-        "Ashby:elevenlabs (85)"
+        "Ashby:elevenlabs (84)"
       ],
       "failedSeededBoards": []
     },
@@ -913,10 +913,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 109,
+      "jobsSeen": 108,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:gleanwork (109)"
+        "Greenhouse:gleanwork (108)"
       ],
       "failedSeededBoards": []
     },
@@ -934,10 +934,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 343,
+      "jobsSeen": 337,
       "relevantRoles": 0,
       "liveBoards": [
-        "Ashby:harvey (343)"
+        "Ashby:harvey (337)"
       ],
       "failedSeededBoards": []
     },
@@ -955,10 +955,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 198,
+      "jobsSeen": 201,
       "relevantRoles": 0,
       "liveBoards": [
-        "Ashby:sierra (198)"
+        "Ashby:sierra (201)"
       ],
       "failedSeededBoards": []
     },
@@ -974,10 +974,10 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 89,
+      "jobsSeen": 88,
       "relevantRoles": 0,
       "liveBoards": [
-        "Ashby:decagon (89)"
+        "Ashby:decagon (88)"
       ],
       "failedSeededBoards": []
     },
@@ -995,10 +995,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 136,
+      "jobsSeen": 147,
       "relevantRoles": 0,
       "liveBoards": [
-        "Ashby:cognition (136)"
+        "Ashby:cognition (147)"
       ],
       "failedSeededBoards": []
     },
@@ -1033,10 +1033,10 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 74,
+      "jobsSeen": 73,
       "relevantRoles": 0,
       "liveBoards": [
-        "Ashby:exa (74)"
+        "Ashby:exa (73)"
       ],
       "failedSeededBoards": []
     },
@@ -1073,10 +1073,10 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 330,
+      "jobsSeen": 331,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:coreweave (330)"
+        "Greenhouse:coreweave (331)"
       ],
       "failedSeededBoards": []
     },
@@ -1132,10 +1132,10 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 177,
+      "jobsSeen": 176,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:fivetran (177)"
+        "Greenhouse:fivetran (176)"
       ],
       "failedSeededBoards": []
     },
@@ -1172,10 +1172,10 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 58,
+      "jobsSeen": 63,
       "relevantRoles": 0,
       "liveBoards": [
-        "Ashby:handshake (58)"
+        "Ashby:handshake (63)"
       ],
       "failedSeededBoards": []
     },
@@ -1275,10 +1275,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 18,
+      "jobsSeen": 20,
       "relevantRoles": 0,
       "liveBoards": [
-        "Lever:economicmodeling (18)"
+        "Lever:economicmodeling (20)"
       ],
       "failedSeededBoards": []
     },
@@ -1360,10 +1360,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 31,
+      "jobsSeen": 30,
       "relevantRoles": 0,
       "liveBoards": [
-        "Ashby:linear (31)"
+        "Ashby:linear (30)"
       ],
       "failedSeededBoards": []
     },
@@ -1380,10 +1380,10 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 78,
+      "jobsSeen": 77,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:vercel (78)"
+        "Greenhouse:vercel (77)"
       ],
       "failedSeededBoards": []
     },
@@ -1485,10 +1485,10 @@
       ],
       "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 56,
+      "jobsSeen": 55,
       "relevantRoles": 0,
       "liveBoards": [
-        "Ashby:benchling (56)"
+        "Ashby:benchling (55)"
       ],
       "failedSeededBoards": []
     },
@@ -1527,10 +1527,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 225,
+      "jobsSeen": 227,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:flexport (225)"
+        "Greenhouse:flexport (227)"
       ],
       "failedSeededBoards": []
     },
@@ -1547,10 +1547,10 @@
       ],
       "livePages": 1,
       "attemptedPages": 2,
-      "jobsSeen": 74,
+      "jobsSeen": 71,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:faire (74)"
+        "Greenhouse:faire (71)"
       ],
       "failedSeededBoards": []
     },
@@ -1704,10 +1704,10 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 109,
+      "jobsSeen": 110,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:guidepointsecurity (91)"
+        "Greenhouse:guidepointsecurity (94)"
       ],
       "failedSeededBoards": []
     },
@@ -1723,10 +1723,10 @@
       ],
       "livePages": 0,
       "attemptedPages": 1,
-      "jobsSeen": 6,
+      "jobsSeen": 7,
       "relevantRoles": 0,
       "liveBoards": [
-        "Breezy:benzinga (6)"
+        "Breezy:benzinga (7)"
       ],
       "failedSeededBoards": []
     },
@@ -1736,14 +1736,14 @@
         "Inmar Intelligence"
       ],
       "category": "High-Growth Startups & Dev Tools",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://www.inmar.com/about/careers",
         "https://inmar.wd1.myworkdayjobs.com/inmarcareers"
       ],
       "livePages": 1,
       "attemptedPages": 2,
-      "jobsSeen": 43,
+      "jobsSeen": 0,
       "relevantRoles": 0,
       "liveBoards": [],
       "failedSeededBoards": []
@@ -1802,10 +1802,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 219,
+      "jobsSeen": 222,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:affirm (219)"
+        "Greenhouse:affirm (222)"
       ],
       "failedSeededBoards": []
     },
@@ -1823,10 +1823,10 @@
       ],
       "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 142,
+      "jobsSeen": 139,
       "relevantRoles": 0,
       "liveBoards": [
-        "Ashby:plaid (142)"
+        "Ashby:plaid (139)"
       ],
       "failedSeededBoards": []
     },
@@ -1843,10 +1843,10 @@
       ],
       "livePages": 1,
       "attemptedPages": 2,
-      "jobsSeen": 278,
+      "jobsSeen": 285,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:brex (278)"
+        "Greenhouse:brex (285)"
       ],
       "failedSeededBoards": []
     },
@@ -1864,10 +1864,10 @@
       ],
       "livePages": 1,
       "attemptedPages": 3,
-      "jobsSeen": 75,
+      "jobsSeen": 74,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:chime (75)"
+        "Greenhouse:chime (74)"
       ],
       "failedSeededBoards": []
     },
@@ -1885,10 +1885,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 251,
+      "jobsSeen": 243,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:coinbase (251)"
+        "Greenhouse:coinbase (243)"
       ],
       "failedSeededBoards": []
     },
@@ -1906,7 +1906,7 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 67,
+      "jobsSeen": 68,
       "relevantRoles": 0,
       "liveBoards": [
         "Ashby:kraken.com (46)"
@@ -1927,10 +1927,10 @@
       ],
       "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 6,
+      "jobsSeen": 5,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:gemini (6)"
+        "Greenhouse:gemini (5)"
       ],
       "failedSeededBoards": []
     },
@@ -1969,7 +1969,7 @@
       "jobsSeen": 111,
       "relevantRoles": 0,
       "liveBoards": [
-        "Ashby:paxos (22)"
+        "Ashby:paxos (23)"
       ],
       "failedSeededBoards": []
     },
@@ -2049,10 +2049,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 108,
+      "jobsSeen": 110,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:addepar1 (108)"
+        "Greenhouse:addepar1 (110)"
       ],
       "failedSeededBoards": []
     },
@@ -2090,10 +2090,10 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 16,
+      "jobsSeen": 14,
       "relevantRoles": 0,
       "liveBoards": [
-        "Lever:wealthfront (16)"
+        "Lever:wealthfront (14)"
       ],
       "failedSeededBoards": []
     },
@@ -2131,11 +2131,11 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 97,
+      "jobsSeen": 98,
       "relevantRoles": 0,
       "liveBoards": [
         "Greenhouse:nubank (0)",
-        "Ashby:nubank (97)"
+        "Ashby:nubank (98)"
       ],
       "failedSeededBoards": []
     },
@@ -2153,10 +2153,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 278,
+      "jobsSeen": 268,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:toast (278)"
+        "Greenhouse:toast (268)"
       ],
       "failedSeededBoards": []
     },
@@ -2195,11 +2195,11 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 64,
+      "jobsSeen": 65,
       "relevantRoles": 0,
       "liveBoards": [
         "Ashby:mercury (0)",
-        "Greenhouse:mercury (64)"
+        "Greenhouse:mercury (65)"
       ],
       "failedSeededBoards": []
     },
@@ -2217,10 +2217,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 415,
+      "jobsSeen": 418,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:alpaca (69)"
+        "Greenhouse:alpaca (68)"
       ],
       "failedSeededBoards": []
     },
@@ -2238,10 +2238,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 23,
+      "jobsSeen": 21,
       "relevantRoles": 0,
       "liveBoards": [
-        "Ashby:wealthsimple (23)"
+        "Ashby:wealthsimple (21)"
       ],
       "failedSeededBoards": []
     },
@@ -2300,13 +2300,12 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 3,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "liveBoards": [
-        "Workday:mastercard/Campus (3)"
-      ],
+      "liveBoards": [],
       "failedSeededBoards": [
-        "workday:mastercard.wd1.myworkdayjobs.com/CorporateCareers"
+        "workday:mastercard.wd1.myworkdayjobs.com/CorporateCareers",
+        "workday:mastercard.wd1.myworkdayjobs.com/Campus"
       ]
     },
     {
@@ -2499,7 +2498,7 @@
         "Fidelity Investments"
       ],
       "category": "Asset Management & Research",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://jobs.fidelity.com/",
         "https://jobs.fidelity.com/en/jobs/",
@@ -2507,12 +2506,11 @@
       ],
       "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 38,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "liveBoards": [
-        "Workday:fil/001 (38)"
-      ],
+      "liveBoards": [],
       "failedSeededBoards": [
+        "workday:fil.wd3.myworkdayjobs.com/001",
         "workday:fmr.wd1.myworkdayjobs.com/fidelitycareers"
       ]
     },
@@ -2610,7 +2608,7 @@
         "https://jobs.pgim.com/us-en/early-talent/programs/internships",
         "https://jobs.pgim.com/us-en/early-talent"
       ],
-      "livePages": 0,
+      "livePages": 3,
       "attemptedPages": 3,
       "jobsSeen": 0,
       "relevantRoles": 0,
@@ -2687,18 +2685,18 @@
         "Dimensional Fund Advisors"
       ],
       "category": "Asset Management & Research",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://careers.dimensional.com/internships"
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 30,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "liveBoards": [
-        "Workday:dimensional/DFA_Careers (30)"
-      ],
-      "failedSeededBoards": []
+      "liveBoards": [],
+      "failedSeededBoards": [
+        "workday:dimensional.wd5.myworkdayjobs.com/DFA_Careers"
+      ]
     },
     {
       "company": "Wellington Management",
@@ -2706,7 +2704,7 @@
         "Wellington Management"
       ],
       "category": "Asset Management & Research",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://www.wellington.com/en/about-us/careers",
         "https://www.wellington.com/en/careers",
@@ -2714,12 +2712,12 @@
       ],
       "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 60,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "liveBoards": [
-        "Workday:wellington/External (60)"
-      ],
-      "failedSeededBoards": []
+      "liveBoards": [],
+      "failedSeededBoards": [
+        "workday:wellington.wd5.myworkdayjobs.com/External"
+      ]
     },
     {
       "company": "Neuberger Berman",
@@ -2753,7 +2751,7 @@
         "https://mfs.wd1.myworkdayjobs.com/MFS-Careers",
         "https://www.mfs.com/ja-jp/individual-investor/about-mfs/careers.html"
       ],
-      "livePages": 2,
+      "livePages": 3,
       "attemptedPages": 3,
       "jobsSeen": 0,
       "relevantRoles": 0,
@@ -2768,7 +2766,7 @@
         "Russell Investments"
       ],
       "category": "Asset Management & Research",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://russellinvestments.com/content/ri/us/en/about-us/careers.html",
         "https://russellinvestments.com/content/ri/in/en-gb/about-us/careers.html",
@@ -2776,12 +2774,12 @@
       ],
       "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 30,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "liveBoards": [
-        "Workday:russell/russellinvestments (30)"
-      ],
-      "failedSeededBoards": []
+      "liveBoards": [],
+      "failedSeededBoards": [
+        "workday:russell.wd5.myworkdayjobs.com/russellinvestments"
+      ]
     },
     {
       "company": "Northern Trust Asset Management",
@@ -2789,18 +2787,18 @@
         "Northern Trust Asset Management"
       ],
       "category": "Asset Management & Research",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://northern.edu/"
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 80,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "liveBoards": [
-        "Workday:ntrs/northerntrust (80)"
-      ],
-      "failedSeededBoards": []
+      "liveBoards": [],
+      "failedSeededBoards": [
+        "workday:ntrs.wd1.myworkdayjobs.com/northerntrust"
+      ]
     },
     {
       "company": "State Street",
@@ -2814,14 +2812,14 @@
         "https://careers.statestreet.com/global/en/experienced-professionals",
         "https://statestreet.wd1.myworkdayjobs.com/Global"
       ],
-      "livePages": 2,
+      "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 60,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "liveBoards": [
-        "Workday:statestreet/Global (60)"
-      ],
-      "failedSeededBoards": []
+      "liveBoards": [],
+      "failedSeededBoards": [
+        "workday:statestreet.wd1.myworkdayjobs.com/Global"
+      ]
     },
     {
       "company": "Morningstar",
@@ -2829,7 +2827,7 @@
         "Morningstar"
       ],
       "category": "Asset Management & Research",
-      "status": "could-not-fully-verify",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://www.morningstar.com/company/careers",
         "https://morningstar.wd5.myworkdayjobs.com/Morningstar",
@@ -2837,14 +2835,14 @@
       ],
       "livePages": 1,
       "attemptedPages": 3,
-      "jobsSeen": 0,
+      "jobsSeen": 93,
       "relevantRoles": 0,
-      "liveBoards": [],
-      "failedSeededBoards": [
-        "workday:morningstar.wd5.myworkdayjobs.com/morningstar",
-        "workday:morningstar.wd5.myworkdayjobs.com/Americas",
-        "workday:morningstar.wd5.myworkdayjobs.com/MorningstarDBRS"
-      ]
+      "liveBoards": [
+        "Workday:morningstar/morningstar (60)",
+        "Workday:morningstar/Americas (1)",
+        "Workday:morningstar/MorningstarDBRS (32)"
+      ],
+      "failedSeededBoards": []
     },
     {
       "company": "S&P Global",
@@ -2852,7 +2850,7 @@
         "S&P Global"
       ],
       "category": "Asset Management & Research",
-      "status": "could-not-fully-verify",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://www.spglobal.com/en/explore-s-p-global/careers",
         "https://careers.spglobal.com/jobs/locations",
@@ -2860,12 +2858,12 @@
       ],
       "livePages": 1,
       "attemptedPages": 3,
-      "jobsSeen": 0,
+      "jobsSeen": 60,
       "relevantRoles": 0,
-      "liveBoards": [],
-      "failedSeededBoards": [
-        "workday:spgi.wd5.myworkdayjobs.com/SPGI_Careers"
-      ]
+      "liveBoards": [
+        "Workday:spgi/SPGI_Careers (60)"
+      ],
+      "failedSeededBoards": []
     },
     {
       "company": "FactSet",
@@ -2881,10 +2879,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 115,
+      "jobsSeen": 81,
       "relevantRoles": 0,
       "liveBoards": [
-        "Workday:factset/FactSetCareers (115)"
+        "Workday:factset/FactSetCareers (81)"
       ],
       "failedSeededBoards": []
     },
@@ -2894,7 +2892,7 @@
         "Baillie Gifford"
       ],
       "category": "Asset Management & Research",
-      "status": "could-not-fully-verify",
+      "status": "confirmed-no-open-postings",
       "careerPages": [
         "https://www.bailliegifford.com/en/uk/individual-investors/careers/",
         "https://www.bailliegifford.com/en/uk/individual-investors/careers/working-at-baillie-gifford/continue-to-workday/",
@@ -2904,10 +2902,11 @@
       "attemptedPages": 3,
       "jobsSeen": 0,
       "relevantRoles": 0,
-      "liveBoards": [],
+      "liveBoards": [
+        "Workday:bailliegifford/BaillieGiffordEarlyCareers (0)"
+      ],
       "failedSeededBoards": [
-        "workday:bailliegifford.wd3.myworkdayjobs.com/BaillieGiffordCareers",
-        "workday:bailliegifford.wd3.myworkdayjobs.com/BaillieGiffordEarlyCareers"
+        "workday:bailliegifford.wd3.myworkdayjobs.com/BaillieGiffordCareers"
       ]
     },
     {
@@ -2944,10 +2943,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 6,
+      "jobsSeen": 5,
       "relevantRoles": 0,
       "liveBoards": [
-        "Lever:gmo (6)"
+        "Lever:gmo (5)"
       ],
       "failedSeededBoards": []
     },
@@ -2965,10 +2964,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 55,
+      "jobsSeen": 49,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:aqr (55)"
+        "Greenhouse:aqr (49)"
       ],
       "failedSeededBoards": []
     },
@@ -2984,10 +2983,10 @@
       ],
       "livePages": 0,
       "attemptedPages": 1,
-      "jobsSeen": 70,
+      "jobsSeen": 69,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:cclfg (64)",
+        "Greenhouse:cclfg (63)",
         "Greenhouse:cclim (6)"
       ],
       "failedSeededBoards": []
@@ -3004,12 +3003,12 @@
         "https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site",
         "https://www.nasdaq.com/topic/careers"
       ],
-      "livePages": 2,
+      "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 127,
+      "jobsSeen": 132,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:nasdaq (127)"
+        "Greenhouse:nasdaq (132)"
       ],
       "failedSeededBoards": [
         "workday:nasdaq.wd1.myworkdayjobs.com/Global_External_Site"
@@ -3027,7 +3026,7 @@
         "https://cmegroup.wd1.myworkdayjobs.com/cme_careers/",
         "https://www.cmegroup.com/careers/early-careers.html"
       ],
-      "livePages": 2,
+      "livePages": 3,
       "attemptedPages": 3,
       "jobsSeen": 0,
       "relevantRoles": 0,
@@ -3091,10 +3090,10 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 18,
+      "jobsSeen": 17,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:bridgewater89 (18)"
+        "Greenhouse:bridgewater89 (17)"
       ],
       "failedSeededBoards": []
     },
@@ -3194,10 +3193,10 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 80,
+      "jobsSeen": 81,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:worldquant (80)"
+        "Greenhouse:worldquant (81)"
       ],
       "failedSeededBoards": []
     },
@@ -3215,7 +3214,7 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 22,
+      "jobsSeen": 20,
       "relevantRoles": 0,
       "liveBoards": [],
       "failedSeededBoards": [
@@ -3234,12 +3233,12 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 23,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "liveBoards": [
-        "Workday:brevanhoward/BH_ExternalCareers (23)"
-      ],
-      "failedSeededBoards": []
+      "liveBoards": [],
+      "failedSeededBoards": [
+        "workday:brevanhoward.wd3.myworkdayjobs.com/BH_ExternalCareers"
+      ]
     },
     {
       "company": "Graham Capital Management",
@@ -3272,10 +3271,10 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 11,
+      "jobsSeen": 12,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:veritiongroupllc (11)"
+        "Greenhouse:veritiongroupllc (12)"
       ],
       "failedSeededBoards": []
     },
@@ -3355,10 +3354,10 @@
       ],
       "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 214,
+      "jobsSeen": 211,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:quberesearchandtechnologies (214)"
+        "Greenhouse:quberesearchandtechnologies (211)"
       ],
       "failedSeededBoards": []
     },
@@ -3376,11 +3375,11 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 235,
+      "jobsSeen": 232,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:janestreet (222)",
-        "Ashby:jane (13)"
+        "Greenhouse:janestreet (220)",
+        "Ashby:jane (12)"
       ],
       "failedSeededBoards": []
     },
@@ -3396,10 +3395,10 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 83,
+      "jobsSeen": 84,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:wehrtyou (83)"
+        "Greenhouse:wehrtyou (84)"
       ],
       "failedSeededBoards": []
     },
@@ -3416,10 +3415,10 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 77,
+      "jobsSeen": 74,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:jumptrading (74)",
+        "Greenhouse:jumptrading (71)",
         "Ashby:jump (3)"
       ],
       "failedSeededBoards": []
@@ -3438,10 +3437,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 149,
+      "jobsSeen": 150,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:drweng (143)",
+        "Greenhouse:drweng (144)",
         "Greenhouse:drwfr (6)"
       ],
       "failedSeededBoards": []
@@ -3460,11 +3459,11 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 142,
+      "jobsSeen": 145,
       "relevantRoles": 0,
       "liveBoards": [
         "Greenhouse:optiverprivate (7)",
-        "Greenhouse:optiverus (135)",
+        "Greenhouse:optiverus (138)",
         "Greenhouse:optiver (0)"
       ],
       "failedSeededBoards": []
@@ -3523,11 +3522,11 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 23,
+      "jobsSeen": 22,
       "relevantRoles": 0,
       "liveBoards": [
         "Greenhouse:ctccampusboard (2)",
-        "Greenhouse:chicagotrading (21)"
+        "Greenhouse:chicagotrading (20)"
       ],
       "failedSeededBoards": []
     },
@@ -3605,10 +3604,10 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 40,
+      "jobsSeen": 39,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:virtu (40)"
+        "Greenhouse:virtu (39)"
       ],
       "failedSeededBoards": []
     },
@@ -3626,10 +3625,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 89,
+      "jobsSeen": 90,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:towerresearchcapital (89)"
+        "Greenhouse:towerresearchcapital (90)"
       ],
       "failedSeededBoards": []
     },
@@ -3666,10 +3665,10 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 63,
+      "jobsSeen": 61,
       "relevantRoles": 0,
       "liveBoards": [
-        "Ashby:voleon (63)"
+        "Ashby:voleon (61)"
       ],
       "failedSeededBoards": []
     },
@@ -3807,10 +3806,10 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 41,
+      "jobsSeen": 43,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:flowtraders (41)"
+        "Greenhouse:flowtraders (43)"
       ],
       "failedSeededBoards": []
     },
@@ -3866,7 +3865,7 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 30,
+      "jobsSeen": 0,
       "relevantRoles": 0,
       "liveBoards": [],
       "failedSeededBoards": []
@@ -3877,7 +3876,7 @@
         "Blackstone"
       ],
       "category": "Private Equity & Venture Capital",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://www.blackstone.com/careers/careers-blackstone/",
         "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers",
@@ -3885,12 +3884,11 @@
       ],
       "livePages": 0,
       "attemptedPages": 3,
-      "jobsSeen": 1,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "liveBoards": [
-        "Workday:blackstone/Blackstone_Careers (1)"
-      ],
+      "liveBoards": [],
       "failedSeededBoards": [
+        "workday:blackstone.wd1.myworkdayjobs.com/Blackstone_Careers",
         "workday:blackstone.wd1.myworkdayjobs.com/BX_External_Site"
       ]
     },
@@ -3921,7 +3919,7 @@
         "Ares Management"
       ],
       "category": "Private Equity & Venture Capital",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://ares.com/us/careers",
         "https://aresmgmt.wd1.myworkdayjobs.com/External",
@@ -3929,12 +3927,12 @@
       ],
       "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 20,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "liveBoards": [
-        "Workday:aresmgmt/External (20)"
-      ],
-      "failedSeededBoards": []
+      "liveBoards": [],
+      "failedSeededBoards": [
+        "workday:aresmgmt.wd1.myworkdayjobs.com/External"
+      ]
     },
     {
       "company": "Blue Owl Capital",
@@ -4010,10 +4008,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 12,
+      "jobsSeen": 14,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:generalatlantic (12)"
+        "Greenhouse:generalatlantic (14)"
       ],
       "failedSeededBoards": []
     },
@@ -4067,7 +4065,7 @@
         "https://www.carlyle.com/careers",
         "https://www.carlyle-vip.com/ja/careers.html"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 2,
       "jobsSeen": 0,
       "relevantRoles": 0,
@@ -4080,15 +4078,15 @@
         "Bain Capital"
       ],
       "category": "Private Equity & Venture Capital",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://www.baincapital.com/careers",
         "https://www.bain.com/careers",
         "https://baincapital.wd1.myworkdayjobs.com/external_public"
       ],
-      "livePages": 3,
+      "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 23,
+      "jobsSeen": 0,
       "relevantRoles": 0,
       "liveBoards": [],
       "failedSeededBoards": []
@@ -4125,7 +4123,7 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 17,
+      "jobsSeen": 16,
       "relevantRoles": 0,
       "liveBoards": [],
       "failedSeededBoards": []
@@ -4212,10 +4210,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 9,
+      "jobsSeen": 7,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:gcmgrosvenor (9)"
+        "Greenhouse:gcmgrosvenor (7)"
       ],
       "failedSeededBoards": []
     },
@@ -4309,10 +4307,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 8,
+      "jobsSeen": 22,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:insight (8)"
+        "Greenhouse:insight (7)"
       ],
       "failedSeededBoards": []
     },
@@ -4495,7 +4493,7 @@
         "https://job-boards.greenhouse.io/batteryventures",
         "https://jobs.battery.com/jobs?trk=public_post-text"
       ],
-      "livePages": 3,
+      "livePages": 2,
       "attemptedPages": 3,
       "jobsSeen": 0,
       "relevantRoles": 0,
@@ -4789,7 +4787,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 15,
+      "jobsSeen": 16,
       "relevantRoles": 0,
       "liveBoards": [],
       "failedSeededBoards": []
@@ -4808,12 +4806,12 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 20,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "liveBoards": [
-        "Workday:ghr/Lateral-US (20)"
-      ],
-      "failedSeededBoards": []
+      "liveBoards": [],
+      "failedSeededBoards": [
+        "workday:ghr.wd1.myworkdayjobs.com/Lateral-US"
+      ]
     },
     {
       "company": "Wells Fargo",
@@ -4821,7 +4819,7 @@
         "Wells Fargo"
       ],
       "category": "Banks & Financial Services",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://www.wellsfargojobs.com/",
         "https://www.wellsfargojobs.com/en/jobs/",
@@ -4829,12 +4827,12 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 60,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "liveBoards": [
-        "Workday:wf/wellsfargojobs (60)"
-      ],
-      "failedSeededBoards": []
+      "liveBoards": [],
+      "failedSeededBoards": [
+        "workday:wf.wd1.myworkdayjobs.com/wellsfargojobs"
+      ]
     },
     {
       "company": "Capital One",
@@ -4850,10 +4848,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 2040,
+      "jobsSeen": 2041,
       "relevantRoles": 0,
       "liveBoards": [
-        "Workday:capitalone/Capital_One (2040)"
+        "Workday:capitalone/Capital_One (2041)"
       ],
       "failedSeededBoards": []
     },
@@ -4871,10 +4869,10 @@
       ],
       "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 19,
+      "jobsSeen": 40,
       "relevantRoles": 0,
       "liveBoards": [
-        "Workday:barclays/External_Career_Site_Barclays (19)"
+        "Workday:barclays/External_Career_Site_Barclays (40)"
       ],
       "failedSeededBoards": []
     },
@@ -4884,7 +4882,7 @@
         "Deutsche Bank"
       ],
       "category": "Banks & Financial Services",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://careers.db.com/",
         "https://careers.db.com/professionals/search-roles/",
@@ -4892,12 +4890,12 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 40,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "liveBoards": [
-        "Workday:db/DBWebsite (40)"
-      ],
-      "failedSeededBoards": []
+      "liveBoards": [],
+      "failedSeededBoards": [
+        "workday:db.wd3.myworkdayjobs.com/DBWebsite"
+      ]
     },
     {
       "company": "BMO Capital Markets",
@@ -4934,12 +4932,12 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 0,
+      "jobsSeen": 12,
       "relevantRoles": 0,
-      "liveBoards": [],
-      "failedSeededBoards": [
-        "workday:mq.wd3.myworkdayjobs.com/CareersatMQ"
-      ]
+      "liveBoards": [
+        "Workday:mq/CareersatMQ (12)"
+      ],
+      "failedSeededBoards": []
     },
     {
       "company": "U.S. Bank",
@@ -4955,12 +4953,12 @@
       ],
       "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 2,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "liveBoards": [
-        "Workday:usbank/US_Bank_Careers (2)"
-      ],
-      "failedSeededBoards": []
+      "liveBoards": [],
+      "failedSeededBoards": [
+        "workday:usbank.wd1.myworkdayjobs.com/US_Bank_Careers"
+      ]
     },
     {
       "company": "Fifth Third Bank",
@@ -5097,19 +5095,18 @@
         "MassMutual"
       ],
       "category": "Banks & Financial Services",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://www.massmutualtrust.com/"
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 1,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "liveBoards": [
-        "Workday:massmutual/MMAscendCareers (1)"
-      ],
+      "liveBoards": [],
       "failedSeededBoards": [
-        "workday:massmutual.wd1.myworkdayjobs.com/MMINDCareersite"
+        "workday:massmutual.wd1.myworkdayjobs.com/MMINDCareersite",
+        "workday:massmutual.wd1.myworkdayjobs.com/MMAscendCareers"
       ]
     },
     {
@@ -5181,7 +5178,7 @@
         "Nationwide"
       ],
       "category": "Banks & Financial Services",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://www.nationwide.com/personal/about-us/careers/",
         "https://careers.nationwide.com/",
@@ -5189,12 +5186,12 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 6,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "liveBoards": [
-        "Workday:nationwide/Nationwide_Career (6)"
-      ],
-      "failedSeededBoards": []
+      "liveBoards": [],
+      "failedSeededBoards": [
+        "workday:nationwide.wd1.myworkdayjobs.com/Nationwide_Career"
+      ]
     },
     {
       "company": "Pacific Life",
@@ -5210,12 +5207,12 @@
       ],
       "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 20,
+      "jobsSeen": 0,
       "relevantRoles": 0,
-      "liveBoards": [
-        "Workday:pacificlife/PacificLifeCareers (20)"
-      ],
-      "failedSeededBoards": []
+      "liveBoards": [],
+      "failedSeededBoards": [
+        "workday:pacificlife.wd1.myworkdayjobs.com/PacificLifeCareers"
+      ]
     },
     {
       "company": "JPMorgan Chase",
@@ -5251,10 +5248,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 27,
+      "jobsSeen": 29,
       "relevantRoles": 0,
       "liveBoards": [
-        "Eightfold:morganstanley.eightfold.ai (27)"
+        "Eightfold:morganstanley.eightfold.ai (29)"
       ],
       "failedSeededBoards": []
     },
@@ -5291,7 +5288,7 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 0,
+      "jobsSeen": 20,
       "relevantRoles": 0,
       "liveBoards": [],
       "failedSeededBoards": []
@@ -5331,10 +5328,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 27,
+      "jobsSeen": 26,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:sproutsocial (27)"
+        "Greenhouse:sproutsocial (26)"
       ],
       "failedSeededBoards": []
     },
@@ -5390,10 +5387,10 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 19,
+      "jobsSeen": 21,
       "relevantRoles": 0,
       "liveBoards": [
-        "Ashby:kin (19)"
+        "Ashby:kin (21)"
       ],
       "failedSeededBoards": []
     },
@@ -5422,7 +5419,7 @@
         "Avant"
       ],
       "category": "Chicago-Area Employers",
-      "status": "confirmed-no-open-postings",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://www.avant.com/jobs/",
         "https://goavant.net/careers/",
@@ -5430,12 +5427,12 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 0,
+      "jobsSeen": 11,
       "relevantRoles": 0,
-      "liveBoards": [],
-      "failedSeededBoards": [
-        "workday:avant.wd503.myworkdayjobs.com/External_Careers"
-      ]
+      "liveBoards": [
+        "Workday:avant/External_Careers (11)"
+      ],
+      "failedSeededBoards": []
     },
     {
       "company": "Motorola Solutions",
@@ -5581,10 +5578,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 31,
+      "jobsSeen": 30,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:enova (31)"
+        "Greenhouse:enova (30)"
       ],
       "failedSeededBoards": []
     },
@@ -5602,10 +5599,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 404,
+      "jobsSeen": 401,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:relativity (404)"
+        "Greenhouse:relativity (401)"
       ],
       "failedSeededBoards": []
     },
@@ -5703,7 +5700,7 @@
       "jobsSeen": 22,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:cleo (12)"
+        "Greenhouse:cleo (13)"
       ],
       "failedSeededBoards": []
     },
@@ -5779,10 +5776,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 233,
+      "jobsSeen": 229,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:gitlab (233)"
+        "Greenhouse:gitlab (229)"
       ],
       "failedSeededBoards": []
     },
@@ -5800,10 +5797,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 319,
+      "jobsSeen": 320,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:canonical (319)"
+        "Greenhouse:canonical (320)"
       ],
       "failedSeededBoards": []
     },
@@ -5821,10 +5818,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 14,
+      "jobsSeen": 16,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:wikimedia (14)"
+        "Greenhouse:wikimedia (16)"
       ],
       "failedSeededBoards": []
     },
@@ -5842,10 +5839,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 139,
+      "jobsSeen": 135,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:mozilla (139)"
+        "Greenhouse:mozilla (135)"
       ],
       "failedSeededBoards": []
     },
@@ -5863,10 +5860,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 126,
+      "jobsSeen": 123,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:grafanalabs (126)"
+        "Greenhouse:grafanalabs (123)"
       ],
       "failedSeededBoards": []
     },
@@ -5924,10 +5921,10 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 46,
+      "jobsSeen": 44,
       "relevantRoles": 0,
       "liveBoards": [
-        "Greenhouse:coursera (46)"
+        "Greenhouse:coursera (44)"
       ],
       "failedSeededBoards": []
     },
@@ -6083,10 +6080,10 @@
       ],
       "livePages": 1,
       "attemptedPages": 3,
-      "jobsSeen": 103,
+      "jobsSeen": 90,
       "relevantRoles": 0,
       "liveBoards": [
-        "Lever:standtogether (103)"
+        "Lever:standtogether (90)"
       ],
       "failedSeededBoards": []
     },
@@ -6124,10 +6121,10 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 7,
+      "jobsSeen": 6,
       "relevantRoles": 0,
       "liveBoards": [
-        "Lever:theathletic (7)"
+        "Lever:theathletic (6)"
       ],
       "failedSeededBoards": []
     },
@@ -6164,7 +6161,7 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 566,
+      "jobsSeen": 570,
       "relevantRoles": 0,
       "liveBoards": [],
       "failedSeededBoards": [

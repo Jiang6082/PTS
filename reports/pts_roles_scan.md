@@ -1,8 +1,8 @@
 # Part-Time Internship Scan (v1: ATS boards)
 
-Scanned: 2026-12-11T06:29:16.367Z
+Scanned: 2026-12-12T06:26:44.843Z
 Employers in universe: 308
-Employers with at least one live ATS board: 201
+Employers with at least one live ATS board: 192
 Part-time roles: 2
 Term-time roles, hours not stated: 0
 
@@ -22,11 +22,8 @@ _None._
 - Google
 - Meta
 - Apple
-- NVIDIA
-- Adobe
-- Intel
-- Workday
-- Bloomberg
+- Microsoft
+- Netflix
 - Mistral AI
 - Anysphere (Cursor)
 - dbt Labs
@@ -36,11 +33,13 @@ _None._
 - Chainalysis
 - PayPal
 - Visa
+- Mastercard
 - Fiserv
 - FIS
 - Global Payments
 - BlackRock
 - Vanguard
+- Fidelity Investments
 - T. Rowe Price
 - Invesco
 - Franklin Templeton
@@ -49,22 +48,27 @@ _None._
 - Nuveen
 - AllianceBernstein
 - Capital Group
+- Dimensional Fund Advisors
+- Wellington Management
 - Neuberger Berman
 - MFS Investment Management
-- Morningstar
-- S&P Global
-- Baillie Gifford
+- Russell Investments
+- Northern Trust Asset Management
+- State Street
 - Arrowstreet
 - CME Group
 - LPL Financial
 - Raymond James
 - Millennium
+- Brevan Howard
 - Jain Global
 - Peak6
 - Two Sigma
 - Citadel
 - D. E. Shaw
+- Blackstone
 - Apollo Global Management
+- Ares Management
 - Blue Owl Capital
 - Oaktree Capital Management
 - KKR
@@ -96,22 +100,27 @@ _None._
 - Lightbank
 - OCA Ventures
 - Sensiba
+- Bank of America
+- Wells Fargo
+- Deutsche Bank
 - BMO Capital Markets
-- Macquarie
+- U.S. Bank
 - Fifth Third Bank
 - KeyBank
 - M&T Bank
 - Synchrony
 - Allstate
 - Northwestern Mutual
+- MassMutual
 - Guardian Life
 - Travelers
 - The Hartford
+- Nationwide
+- Pacific Life
 - Goldman Sachs
 - Citi
 - Federal Reserve System
 - ShipBob
-- Avant
 - Motorola Solutions
 - Discover Financial Services
 - Cboe Global Markets

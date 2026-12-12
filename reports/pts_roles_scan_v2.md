@@ -1,6 +1,6 @@
 # Part-Time Internship Scan v2
 
-Scanned: 2026-12-11T06:30:34.522Z
+Scanned: 2026-12-12T06:27:53.709Z
 Employers searched: 308
 Career pages checked: 722
 Part-time roles: 2
@@ -59,7 +59,7 @@ _None._
 
 ## Confirmed: Enumerated Source Reports No Open Postings
 
-- Avant
+- Baillie Gifford
 - Battery Ventures
 - Deel
 - GTCR
@@ -83,11 +83,10 @@ _None._
 - Anchorage Digital
 - Andreessen Horowitz
 - Anduril
-- Ares Management
 - Ariel Investments
 - Asana
+- Avant
 - B2C2
-- Bain Capital
 - Bain Capital Ventures
 - Basis Technologies
 - Belvedere Trading
@@ -95,7 +94,6 @@ _None._
 - Benzinga
 - Bessemer Venture Partners
 - Betterment
-- Blackstone
 - Blockhouse
 - Braviant Holdings
 - Brex
@@ -118,8 +116,6 @@ _None._
 - Databricks
 - Datadog
 - Decagon
-- Deutsche Bank
-- Dimensional Fund Advisors
 - Discord
 - DoorDash
 - Dropbox
@@ -133,7 +129,6 @@ _None._
 - ExodusPoint
 - FactSet
 - Faire
-- Fidelity Investments
 - Figma
 - First Round Capital (Dorm Room Fund)
 - Fivetran
@@ -159,9 +154,9 @@ _None._
 - Hudson River Trading
 - Hugging Face
 - IMC Trading
-- Inmar Intelligence
 - Insight Partners
 - Instacart
+- Intel
 - Invisible Technologies
 - JPMorgan Chase
 - Jane Street
@@ -178,22 +173,19 @@ _None._
 - Lucid Software
 - Lyft
 - Man Group
-- MassMutual
 - Menlo Ventures
 - Mercor
 - Mercury
 - Merkle Science
-- Microsoft
 - Millennium
 - Mistral AI
 - Modal
 - MongoDB
 - Morgan Stanley
+- Morningstar
 - Mozilla
+- NVIDIA
 - Nasdaq
-- Nationwide
-- Netflix
-- Northern Trust Asset Management
 - Notion
 - Nubank
 - Old Mission Capital
@@ -215,7 +207,7 @@ _None._
 - Ripple
 - Robinhood
 - Roblox
-- Russell Investments
+- S&P Global
 - Salesforce
 - Samsara
 - Scale AI
@@ -253,10 +245,9 @@ _None._
 - Warburg Pincus
 - Wealthfront
 - Wealthsimple
-- Wellington Management
-- Wells Fargo
 - Wikimedia Foundation
 - William Blair
+- Workday
 - Workiva
 - WorldQuant
 - Zapier
@@ -273,14 +264,16 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Anysphere (Cursor)
 - Apollo Global Management
 - Apple
+- Ares Management
 - Argonne National Laboratory
 - Arrowstreet
 - Automattic
 - BMO Capital Markets
-- Baillie Gifford
+- Bain Capital
 - Bank of America
 - Barclays
 - BlackRock
+- Blackstone
 - Bloomberg
 - Blue Owl Capital
 - Brevan Howard
@@ -298,11 +291,14 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Collide Capital
 - Contrary
 - D. E. Shaw
+- Deutsche Bank
+- Dimensional Fund Advisors
 - Discover Financial Services
 - Doist
 - FIS
 - Federal Reserve System
 - Felicis
+- Fidelity Investments
 - Fifth Third Bank
 - Fiserv
 - Five Rings
@@ -319,7 +315,7 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Guardian Life
 - HashiCorp
 - Hyde Park Venture Partners
-- Intel
+- Inmar Intelligence
 - Invesco
 - Jain Global
 - Jump Capital
@@ -332,14 +328,17 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - MFS Investment Management
 - Macquarie
 - Madison Dearborn Partners
+- MassMutual
 - Mastercard
 - Meta
-- Morningstar
+- Microsoft
 - Motorola Solutions
 - NEA
 - NORC at the University of Chicago
-- NVIDIA
+- Nationwide
+- Netflix
 - Neuberger Berman
+- Northern Trust Asset Management
 - Northwestern Mutual
 - Nuveen
 - OCA Ventures
@@ -355,7 +354,7 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Pritzker Private Capital
 - Raymond James
 - Retool
-- S&P Global
+- Russell Investments
 - ShipBob
 - Snowflake
 - State Street
@@ -370,6 +369,7 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Uptake
 - Vanguard
 - Viking Global Investors
+- Wellington Management
+- Wells Fargo
 - Wind Point Partners
-- Workday
 - dbt Labs
