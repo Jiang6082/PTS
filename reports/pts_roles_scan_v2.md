@@ -1,6 +1,6 @@
 # Part-Time Internship Scan v2
 
-Scanned: 2026-12-12T06:27:53.709Z
+Scanned: 2026-12-13T05:09:39.413Z
 Employers searched: 308
 Career pages checked: 722
 Part-time roles: 2
@@ -59,7 +59,6 @@ _None._
 
 ## Confirmed: Enumerated Source Reports No Open Postings
 
-- Baillie Gifford
 - Battery Ventures
 - Deel
 - GTCR
@@ -145,6 +144,7 @@ _None._
 - Glean
 - Grafana Labs
 - Groupon
+- Grubhub
 - GuidePoint Security
 - Handshake
 - Harris Associates (Oakmark)
@@ -154,6 +154,7 @@ _None._
 - Hudson River Trading
 - Hugging Face
 - IMC Trading
+- Inmar Intelligence
 - Insight Partners
 - Instacart
 - Intel
@@ -182,10 +183,10 @@ _None._
 - Modal
 - MongoDB
 - Morgan Stanley
-- Morningstar
 - Mozilla
 - NVIDIA
 - Nasdaq
+- Netflix
 - Notion
 - Nubank
 - Old Mission Capital
@@ -207,7 +208,6 @@ _None._
 - Ripple
 - Robinhood
 - Roblox
-- S&P Global
 - Salesforce
 - Samsara
 - Scale AI
@@ -238,7 +238,6 @@ _None._
 - Verition Fund Management
 - Verkada
 - Virtu Financial
-- Vista Equity Partners
 - Vivid Seats
 - Voleon Group
 - Walleye Capital
@@ -269,6 +268,7 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Arrowstreet
 - Automattic
 - BMO Capital Markets
+- Baillie Gifford
 - Bain Capital
 - Bank of America
 - Barclays
@@ -311,11 +311,9 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Google
 - Graham Capital Management
 - Greylock
-- Grubhub
 - Guardian Life
 - HashiCorp
 - Hyde Park Venture Partners
-- Inmar Intelligence
 - Invesco
 - Jain Global
 - Jump Capital
@@ -332,11 +330,11 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Mastercard
 - Meta
 - Microsoft
+- Morningstar
 - Motorola Solutions
 - NEA
 - NORC at the University of Chicago
 - Nationwide
-- Netflix
 - Neuberger Berman
 - Northern Trust Asset Management
 - Northwestern Mutual
@@ -355,6 +353,7 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Raymond James
 - Retool
 - Russell Investments
+- S&P Global
 - ShipBob
 - Snowflake
 - State Street
@@ -369,6 +368,7 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Uptake
 - Vanguard
 - Viking Global Investors
+- Vista Equity Partners
 - Wellington Management
 - Wells Fargo
 - Wind Point Partners
