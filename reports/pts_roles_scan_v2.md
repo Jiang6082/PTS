@@ -1,6 +1,6 @@
 # Part-Time Internship Scan v2
 
-Scanned: 2026-12-13T05:09:39.413Z
+Scanned: 2026-12-14T04:18:33.168Z
 Employers searched: 308
 Career pages checked: 722
 Part-time roles: 2
@@ -77,11 +77,13 @@ _None._
 - Airbnb
 - Airtable
 - Akuna Capital
+- Allstate
 - Alpaca
 - Amazon
 - Anchorage Digital
 - Andreessen Horowitz
 - Anduril
+- Apollo Global Management
 - Ariel Investments
 - Asana
 - Avant
@@ -93,6 +95,7 @@ _None._
 - Benzinga
 - Bessemer Venture Partners
 - Betterment
+- Blackstone
 - Blockhouse
 - Braviant Holdings
 - Brex
@@ -128,6 +131,7 @@ _None._
 - ExodusPoint
 - FactSet
 - Faire
+- Fifth Third Bank
 - Figma
 - First Round Capital (Dorm Room Fund)
 - Fivetran
@@ -154,7 +158,6 @@ _None._
 - Hudson River Trading
 - Hugging Face
 - IMC Trading
-- Inmar Intelligence
 - Insight Partners
 - Instacart
 - Intel
@@ -162,9 +165,9 @@ _None._
 - JPMorgan Chase
 - Jane Street
 - Jump Trading
+- KeyBank
 - Keyrock
 - Khan Academy
-- Khosla Ventures
 - Kin Insurance
 - Kleiner Perkins
 - Kraken
@@ -173,6 +176,7 @@ _None._
 - Linear
 - Lucid Software
 - Lyft
+- M&T Bank
 - Man Group
 - Menlo Ventures
 - Mercor
@@ -183,15 +187,18 @@ _None._
 - Modal
 - MongoDB
 - Morgan Stanley
+- Morningstar
 - Mozilla
-- NVIDIA
 - Nasdaq
+- Nationwide
 - Netflix
+- Northwestern Mutual
 - Notion
 - Nubank
 - Old Mission Capital
 - OpenAI
 - Optiver
+- PGIM
 - Palantir
 - Paxos
 - Pear VC
@@ -208,6 +215,8 @@ _None._
 - Ripple
 - Robinhood
 - Roblox
+- Russell Investments
+- S&P Global
 - Salesforce
 - Samsara
 - Scale AI
@@ -238,15 +247,16 @@ _None._
 - Verition Fund Management
 - Verkada
 - Virtu Financial
+- Vista Equity Partners
 - Vivid Seats
 - Voleon Group
 - Walleye Capital
 - Warburg Pincus
 - Wealthfront
 - Wealthsimple
+- Wellington Management
 - Wikimedia Foundation
 - William Blair
-- Workday
 - Workiva
 - WorldQuant
 - Zapier
@@ -259,9 +269,7 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Accel
 - Adobe
 - AllianceBernstein
-- Allstate
 - Anysphere (Cursor)
-- Apollo Global Management
 - Apple
 - Ares Management
 - Argonne National Laboratory
@@ -273,7 +281,6 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Bank of America
 - Barclays
 - BlackRock
-- Blackstone
 - Bloomberg
 - Blue Owl Capital
 - Brevan Howard
@@ -299,7 +306,6 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Federal Reserve System
 - Felicis
 - Fidelity Investments
-- Fifth Third Bank
 - Fiserv
 - Five Rings
 - Founders Fund
@@ -314,14 +320,14 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Guardian Life
 - HashiCorp
 - Hyde Park Venture Partners
+- Inmar Intelligence
 - Invesco
 - Jain Global
 - Jump Capital
 - KKR
-- KeyBank
+- Khosla Ventures
 - LPL Financial
 - Lightbank
-- M&T Bank
 - M25
 - MFS Investment Management
 - Macquarie
@@ -330,19 +336,16 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Mastercard
 - Meta
 - Microsoft
-- Morningstar
 - Motorola Solutions
 - NEA
 - NORC at the University of Chicago
-- Nationwide
+- NVIDIA
 - Neuberger Berman
 - Northern Trust Asset Management
-- Northwestern Mutual
 - Nuveen
 - OCA Ventures
 - Oaktree Capital Management
 - Origin Ventures
-- PGIM
 - PIMCO
 - Pacific Life
 - Packback
@@ -352,8 +355,6 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Pritzker Private Capital
 - Raymond James
 - Retool
-- Russell Investments
-- S&P Global
 - ShipBob
 - Snowflake
 - State Street
@@ -368,8 +369,7 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Uptake
 - Vanguard
 - Viking Global Investors
-- Vista Equity Partners
-- Wellington Management
 - Wells Fargo
 - Wind Point Partners
+- Workday
 - dbt Labs
