@@ -1,8 +1,8 @@
 # Part-Time Internship Scan (v1: ATS boards)
 
-Scanned: 2026-12-14T04:17:28.484Z
+Scanned: 2026-12-15T10:41:15.972Z
 Employers in universe: 308
-Employers with at least one live ATS board: 198
+Employers with at least one live ATS board: 194
 Part-time roles: 2
 Term-time roles, hours not stated: 0
 
@@ -22,11 +22,7 @@ _None._
 - Google
 - Meta
 - Apple
-- Microsoft
 - NVIDIA
-- Adobe
-- Workday
-- Bloomberg
 - Mistral AI
 - Anysphere (Cursor)
 - dbt Labs
@@ -38,14 +34,15 @@ _None._
 - Visa
 - Mastercard
 - Fiserv
+- FIS
 - Global Payments
 - BlackRock
 - Vanguard
 - Fidelity Investments
 - T. Rowe Price
-- Invesco
 - Franklin Templeton
 - PIMCO
+- PGIM
 - Nuveen
 - AllianceBernstein
 - Capital Group
@@ -53,8 +50,11 @@ _None._
 - Wellington Management
 - Neuberger Berman
 - MFS Investment Management
+- Russell Investments
 - Northern Trust Asset Management
 - State Street
+- Morningstar
+- S&P Global
 - Baillie Gifford
 - Arrowstreet
 - CME Group
@@ -67,6 +67,8 @@ _None._
 - Two Sigma
 - Citadel
 - D. E. Shaw
+- Blackstone
+- Apollo Global Management
 - Ares Management
 - Blue Owl Capital
 - Oaktree Capital Management
@@ -101,15 +103,18 @@ _None._
 - Sensiba
 - Bank of America
 - Wells Fargo
-- Barclays
-- Deutsche Bank
-- BMO Capital Markets
-- Macquarie
 - U.S. Bank
+- Fifth Third Bank
+- KeyBank
+- M&T Bank
+- Synchrony
+- Allstate
+- Northwestern Mutual
 - MassMutual
 - Guardian Life
 - Travelers
 - The Hartford
+- Nationwide
 - Pacific Life
 - Goldman Sachs
 - Citi
@@ -126,6 +131,5 @@ _None._
 - HashiCorp
 - Automattic
 - Doist
-- University of Chicago
 - NORC at the University of Chicago
 - Argonne National Laboratory
