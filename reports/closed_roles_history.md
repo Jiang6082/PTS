@@ -1,7 +1,7 @@
 # Closed / Removed Roles History
 
 Total closures recorded: 11
-Last updated: 2026-12-16T06:26:18.683Z
+Last updated: 2026-12-16T21:37:26.093Z
 
 Each role below was present in an earlier scan and absent in a later one. "Detected closed" is the first scan that no longer saw the posting; it actually came down sometime between the previous scan and that one. Roles later seen open again are annotated as reopened.
 
