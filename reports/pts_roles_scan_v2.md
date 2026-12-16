@@ -1,8 +1,8 @@
 # Part-Time Internship Scan v2
 
-Scanned: 2026-12-15T10:42:44.103Z
+Scanned: 2026-12-16T06:26:18.683Z
 Employers searched: 308
-Career pages checked: 722
+Career pages checked: 723
 Part-time roles: 2
 Term-time roles, hours not stated: 0
 
@@ -59,8 +59,8 @@ _None._
 
 ## Confirmed: Enumerated Source Reports No Open Postings
 
-- Battery Ventures
 - Deel
+- Fidelity Investments
 - GTCR
 - Index Ventures
 - Spotify
@@ -82,11 +82,12 @@ _None._
 - Anchorage Digital
 - Andreessen Horowitz
 - Anduril
+- Ares Management
 - Ariel Investments
 - Asana
 - Avant
 - B2C2
-- Bain Capital
+- Baillie Gifford
 - Bain Capital Ventures
 - Basis Technologies
 - Belvedere Trading
@@ -116,7 +117,6 @@ _None._
 - Databricks
 - Datadog
 - Decagon
-- Deutsche Bank
 - Discord
 - DoorDash
 - Dropbox
@@ -155,11 +155,7 @@ _None._
 - Hudson River Trading
 - Hugging Face
 - IMC Trading
-- Inmar Intelligence
-- Insight Partners
 - Instacart
-- Intel
-- Invesco
 - Invisible Technologies
 - JPMorgan Chase
 - Jain Global
@@ -187,6 +183,7 @@ _None._
 - Modal
 - MongoDB
 - Morgan Stanley
+- Morningstar
 - Mozilla
 - Nasdaq
 - Netflix
@@ -205,6 +202,7 @@ _None._
 - PostHog
 - Qube Research & Technologies
 - Ramp
+- Raymond James
 - Reddit
 - Relativity
 - Replit
@@ -268,14 +266,14 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Anysphere (Cursor)
 - Apollo Global Management
 - Apple
-- Ares Management
 - Argonne National Laboratory
 - Arrowstreet
 - Automattic
 - BMO Capital Markets
-- Baillie Gifford
+- Bain Capital
 - Bank of America
 - Barclays
+- Battery Ventures
 - BlackRock
 - Blackstone
 - Bloomberg
@@ -295,13 +293,13 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Collide Capital
 - Contrary
 - D. E. Shaw
+- Deutsche Bank
 - Dimensional Fund Advisors
 - Discover Financial Services
 - Doist
 - FIS
 - Federal Reserve System
 - Felicis
-- Fidelity Investments
 - Fifth Third Bank
 - Fiserv
 - Five Rings
@@ -318,6 +316,10 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Guardian Life
 - HashiCorp
 - Hyde Park Venture Partners
+- Inmar Intelligence
+- Insight Partners
+- Intel
+- Invesco
 - Jump Capital
 - KKR
 - KeyBank
@@ -331,7 +333,6 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - MassMutual
 - Mastercard
 - Meta
-- Morningstar
 - Motorola Solutions
 - NEA
 - NORC at the University of Chicago
@@ -352,7 +353,6 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Peak6
 - Pritzker Group Venture Capital
 - Pritzker Private Capital
-- Raymond James
 - Retool
 - Russell Investments
 - S&P Global
