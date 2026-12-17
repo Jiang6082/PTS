@@ -1,8 +1,8 @@
 # Part-Time Internship Scan (v1: ATS boards)
 
-Scanned: 2026-12-16T21:35:57.807Z
+Scanned: 2026-12-17T18:16:22.911Z
 Employers in universe: 308
-Employers with at least one live ATS board: 211
+Employers with at least one live ATS board: 195
 Part-time roles: 2
 Term-time roles, hours not stated: 0
 
@@ -22,8 +22,12 @@ _None._
 - Google
 - Meta
 - Apple
-- Microsoft
+- Netflix
+- NVIDIA
+- Adobe
 - Intel
+- Workday
+- Palantir
 - Bloomberg
 - Mistral AI
 - Anysphere (Cursor)
@@ -32,9 +36,15 @@ _None._
 - Retool
 - Inmar Intelligence
 - Chainalysis
-- Fiserv
 - Global Payments
+- BlackRock
+- Fidelity Investments
+- T. Rowe Price
 - Invesco
+- Franklin Templeton
+- PIMCO
+- PGIM
+- Nuveen
 - AllianceBernstein
 - Capital Group
 - Dimensional Fund Advisors
@@ -42,17 +52,21 @@ _None._
 - MFS Investment Management
 - Russell Investments
 - Northern Trust Asset Management
+- State Street
 - Morningstar
-- S&P Global
 - Baillie Gifford
 - Arrowstreet
+- CME Group
 - LPL Financial
+- Raymond James
 - Millennium
 - Jain Global
+- Peak6
 - Two Sigma
 - Citadel
 - D. E. Shaw
 - Blackstone
+- Ares Management
 - Blue Owl Capital
 - Oaktree Capital Management
 - KKR
@@ -85,13 +99,15 @@ _None._
 - OCA Ventures
 - Sensiba
 - Bank of America
+- Wells Fargo
 - Barclays
 - Deutsche Bank
 - BMO Capital Markets
 - Macquarie
-- Fifth Third Bank
-- M&T Bank
-- Allstate
+- U.S. Bank
+- Northwestern Mutual
+- MassMutual
+- Guardian Life
 - The Hartford
 - Nationwide
 - Pacific Life
@@ -107,12 +123,12 @@ _None._
 - Vivid Seats
 - Grubhub
 - Uptake
+- Basis Technologies
 - Packback
+- Canonical
 - HashiCorp
 - Automattic
 - Doist
-- Invisible Technologies
-- ACLU
-- University of Chicago
+- Stand Together
 - NORC at the University of Chicago
 - Argonne National Laboratory
