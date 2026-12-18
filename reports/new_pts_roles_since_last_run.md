@@ -1,7 +1,7 @@
 # New Part-Time Roles Since Last Run
 
-Previous scan: 2026-12-16T21:37:26.093Z
-Current scan: 2026-12-17T18:17:45.084Z
+Previous scan: 2026-12-17T18:17:45.084Z
+Current scan: 2026-12-18T18:02:15.602Z
 Previous rows: 2
 Current rows: 2
 New stable job URLs: 0

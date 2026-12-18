@@ -1,5 +1,5 @@
 {
-  "searchedAt": "2026-12-17T18:17:45.084Z",
+  "searchedAt": "2026-12-18T18:02:15.602Z",
   "companies": [
     "Google",
     "Meta",
@@ -311,7 +311,7 @@
     "Argonne National Laboratory"
   ],
   "careerPageDb": {
-    "generatedAt": "2026-12-17T18:17:45.085Z",
+    "generatedAt": "2026-12-18T18:02:15.603Z",
     "companies": {
       "Google": {
         "careerPages": [
@@ -5732,7 +5732,7 @@
     {
       "company": "Salesforce",
       "pageUrl": "https://www.salesforce.com/company/careers/jobs/",
-      "resolvedUrl": "https://www.salesforce.com/company/careers/jobs/",
+      "resolvedUrl": "https://www.salesforce.com/company/careers/jobs/?bc=OTH",
       "pageOk": true,
       "pageStatus": 200,
       "atsTokens": {},
@@ -5744,7 +5744,7 @@
     {
       "company": "Salesforce",
       "pageUrl": "https://www.salesforce.com/company/careers/",
-      "resolvedUrl": "https://www.salesforce.com/company/careers/",
+      "resolvedUrl": "https://www.salesforce.com/company/careers/?bc=OTH",
       "pageOk": true,
       "pageStatus": 200,
       "atsTokens": {},
@@ -5797,8 +5797,8 @@
       "company": "Adobe",
       "pageUrl": "https://www.adobe.com/careers.html?msockid=33b35aca68826da93bf342cb69b86c0e",
       "resolvedUrl": "https://www.adobe.com/careers.html?msockid=33b35aca68826da93bf342cb69b86c0e",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 403,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -5849,16 +5849,9 @@
       "company": "Intel",
       "pageUrl": "https://www.intel.com/content/www/us/en/jobs/life-at-intel.html",
       "resolvedUrl": "https://www.intel.com/content/www/us/en/jobs/life-at-intel.html",
-      "pageOk": true,
-      "pageStatus": 200,
-      "atsTokens": {
-        "workday": [
-          {
-            "host": "intel.wd1.myworkdayjobs.com",
-            "site": "External"
-          }
-        ]
-      },
+      "pageOk": false,
+      "pageStatus": 403,
+      "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,
@@ -5868,8 +5861,8 @@
       "company": "Intel",
       "pageUrl": "https://www.intel.com/content/www/us/en/jobs/locations/united-states.html",
       "resolvedUrl": "https://www.intel.com/content/www/us/en/jobs/locations/united-states.html",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 403,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -6101,8 +6094,8 @@
       "company": "Lyft",
       "pageUrl": "https://www.lyft.com/careers/early-talent",
       "resolvedUrl": "https://www.lyft.com/careers/early-talent",
-      "pageOk": false,
-      "pageStatus": 429,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -6341,11 +6334,12 @@
       "company": "Palantir",
       "pageUrl": "https://jobs.lever.co/palantir",
       "resolvedUrl": "https://jobs.lever.co/palantir",
-      "pageOk": false,
-      "pageStatus": 0,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {
         "lever": [
-          "palantir"
+          "palantir",
+          "js"
         ]
       },
       "unsupportedAts": [],
@@ -6866,10 +6860,10 @@
       "boards": [
         {
           "source": "Greenhouse:coherehealth",
-          "jobsSeen": 62
+          "jobsSeen": 61
         }
       ],
-      "jobsSeen": 62,
+      "jobsSeen": 61,
       "relevantRoles": 0
     },
     {
@@ -7085,10 +7079,10 @@
       "boards": [
         {
           "source": "Ashby:mistral.ai",
-          "jobsSeen": 291
+          "jobsSeen": 293
         }
       ],
-      "jobsSeen": 291,
+      "jobsSeen": 293,
       "relevantRoles": 0
     },
     {
@@ -7106,10 +7100,10 @@
       "boards": [
         {
           "source": "Ashby:mistral.ai",
-          "jobsSeen": 291
+          "jobsSeen": 293
         }
       ],
-      "jobsSeen": 291,
+      "jobsSeen": 293,
       "relevantRoles": 0
     },
     {
@@ -7127,10 +7121,10 @@
       "boards": [
         {
           "source": "Ashby:mistral.ai",
-          "jobsSeen": 291
+          "jobsSeen": 293
         }
       ],
-      "jobsSeen": 291,
+      "jobsSeen": 293,
       "relevantRoles": 0
     },
     {
@@ -7590,7 +7584,7 @@
     {
       "company": "Mercor",
       "pageUrl": "https://work.mercor.com/login",
-      "resolvedUrl": "https://access.mercor.com/?client_id=client_01M61Q04M7PDDPK9TM6DQ6501J&redirect_uri=https%3A%2F%2Fwork.mercor.com%2Fauth%2Fcallback&state=Fe26.2*1*60f3f9e479be77567cf08e573eb50050033f8815fc802f0194b429d3001195ef*3mV_de28uY8q-nIyEQheBQ*4mIEmwCYgmngC981X5-gCVYcdYspE-u3p-CFW2mu9uHahw_KmI07J5fvxhoeVLBrLVXLYN0jOUt1V2CJWRMeLkAVYuJStrPDEnIZCbKZBDAdN77kA-jDM4e_cIdFUa596VDoCJCrymmmwO25VgZinuLjo2ZRJQUOdpsBVRkswtBDj8BM5PzpCW3UJY5w7_Jx*1797532105837*dbe5062c45001a556ff9c1a012bb7abff8e7e9d67f2589e95e1fdfaaa67516b4*5PQBBm0U40IQkmL0PTxc_K0t6cOcpLV48cDHVA0Xz8s%7E2&authorization_session_id=01MA2KM5740XBWRET04ZBHRD8Y",
+      "resolvedUrl": "https://access.mercor.com/?client_id=client_01M61Q04M7PDDPK9TM6DQ6501J&redirect_uri=https%3A%2F%2Fwork.mercor.com%2Fauth%2Fcallback&state=Fe26.2*1*99f0eea51d8660ecbba3d2b79bbed1361d66830c81b224e7a8ca94c630cd0800*vEfvJmtSUepH9S0DTi0aBA*WDUMl_0OgZTv94w-tc-whyjGH-cZU8n-J40Vl3UFjB-I_UV6RTrkBZ3TdibO1CSgdNsT598sgnIhU2dQtBaKg1G-uTs8yGBXWPoI7kxfFzDaHeu-BYSXQaL0ZRijOHbth7nruE8Sou1204qXROQFlFzPqilTvp1A4GZ3kJtr7GsFEZFjzhzIE2QGT0Z0qff3*1797617575395*483be6e076619a596ebfcb8196ef7a82a192d2f232dc143b8bf4f7438d6b8dbf*unvFbxm4JET1UQbK_SUjZe0TkxGsoXHvxFDO3LFuZGo%7E2&authorization_session_id=01MA554FMYE4AZKXMJG3SAEJ6D",
       "pageOk": true,
       "pageStatus": 200,
       "atsTokens": {},
@@ -8365,8 +8359,8 @@
       "company": "Lucid Software",
       "pageUrl": "https://lucid.co/careers/internships",
       "resolvedUrl": "https://lucid.co/careers/internships",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 403,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -8377,13 +8371,9 @@
       "company": "Lucid Software",
       "pageUrl": "https://lucid.co/careers",
       "resolvedUrl": "https://lucid.co/careers",
-      "pageOk": true,
-      "pageStatus": 200,
-      "atsTokens": {
-        "greenhouse": [
-          "lucidsoftware"
-        ]
-      },
+      "pageOk": false,
+      "pageStatus": 403,
+      "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,
@@ -8540,8 +8530,8 @@
       "company": "Inmar Intelligence",
       "pageUrl": "https://inmar.wd1.myworkdayjobs.com/inmarcareers",
       "resolvedUrl": "https://inmar.wd1.myworkdayjobs.com/inmarcareers",
-      "pageOk": false,
-      "pageStatus": 429,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {
         "workday": [
           {
@@ -8786,8 +8776,8 @@
       "pageStatus": 200,
       "atsTokens": {
         "greenhouse": [
-          "bvnk",
           "wavemm1",
+          "bvnk",
           "startale"
         ],
         "lever": [
@@ -8804,12 +8794,12 @@
       "unsupportedAts": [],
       "boards": [
         {
-          "source": "Greenhouse:bvnk",
-          "jobsSeen": 38
+          "source": "Greenhouse:wavemm1",
+          "jobsSeen": 75
         },
         {
-          "source": "Greenhouse:wavemm1",
-          "jobsSeen": 73
+          "source": "Greenhouse:bvnk",
+          "jobsSeen": 38
         },
         {
           "source": "Greenhouse:startale",
@@ -8832,7 +8822,7 @@
           "jobsSeen": 5
         }
       ],
-      "jobsSeen": 187,
+      "jobsSeen": 189,
       "relevantRoles": 0
     },
     {
@@ -9302,7 +9292,7 @@
       "pageUrl": "https://careers.toasttab.com/early-career",
       "resolvedUrl": "https://careers.toasttab.com/early-career",
       "pageOk": true,
-      "pageStatus": 202,
+      "pageStatus": 200,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -9364,10 +9354,10 @@
       "boards": [
         {
           "source": "Greenhouse:mercury",
-          "jobsSeen": 64
+          "jobsSeen": 62
         }
       ],
-      "jobsSeen": 64,
+      "jobsSeen": 62,
       "relevantRoles": 0
     },
     {
@@ -9385,10 +9375,10 @@
       "boards": [
         {
           "source": "Greenhouse:mercury",
-          "jobsSeen": 64
+          "jobsSeen": 62
         }
       ],
-      "jobsSeen": 64,
+      "jobsSeen": 62,
       "relevantRoles": 0
     },
     {
@@ -9434,10 +9424,10 @@
       "boards": [
         {
           "source": "Ashby:alpacahealth",
-          "jobsSeen": 430
+          "jobsSeen": 429
         }
       ],
-      "jobsSeen": 430,
+      "jobsSeen": 429,
       "relevantRoles": 0
     },
     {
@@ -9900,9 +9890,9 @@
     {
       "company": "GSR",
       "pageUrl": "https://gsr-inc.com/category/careers",
-      "resolvedUrl": "https://gsr-inc.com/careers",
-      "pageOk": true,
-      "pageStatus": 200,
+      "resolvedUrl": "https://gsr-inc.com/category/careers",
+      "pageOk": false,
+      "pageStatus": 0,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -9984,8 +9974,8 @@
       "company": "Vanguard",
       "pageUrl": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external",
       "resolvedUrl": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external",
-      "pageOk": false,
-      "pageStatus": 429,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {
         "workday": [
           {
@@ -10130,8 +10120,8 @@
       "company": "Franklin Templeton",
       "pageUrl": "https://www.franklin.edu/",
       "resolvedUrl": "https://www.franklin.edu/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 0,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -10142,8 +10132,8 @@
       "company": "Franklin Templeton",
       "pageUrl": "https://www.franklin.edu/myfranklin",
       "resolvedUrl": "https://www.franklin.edu/myfranklin",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 0,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -10154,8 +10144,8 @@
       "company": "PIMCO",
       "pageUrl": "https://www.pimco.com/au/en",
       "resolvedUrl": "https://www.pimco.com/au/en",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 403,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -10166,16 +10156,9 @@
       "company": "PIMCO",
       "pageUrl": "https://www.pimco.com/us/en/about-us/careers",
       "resolvedUrl": "https://www.pimco.com/us/en/about-us/careers",
-      "pageOk": true,
-      "pageStatus": 200,
-      "atsTokens": {
-        "workday": [
-          {
-            "host": "pimco.wd1.myworkdayjobs.com",
-            "site": "pimco-careers"
-          }
-        ]
-      },
+      "pageOk": false,
+      "pageStatus": 403,
+      "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,
@@ -10242,8 +10225,8 @@
       "company": "Nuveen",
       "pageUrl": "https://www.nuveen.com/en-us/about-us/careers-and-job-search",
       "resolvedUrl": "https://www.nuveen.com/en-us/about-us/careers-and-job-search",
-      "pageOk": false,
-      "pageStatus": 0,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -10388,13 +10371,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:wellington/Campus",
-          "jobsSeen": 3
-        }
-      ],
-      "jobsSeen": 3,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -10416,8 +10394,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:wellington/Campus",
+          "jobsSeen": 2
+        }
+      ],
+      "jobsSeen": 2,
       "relevantRoles": 0
     },
     {
@@ -10920,21 +10903,12 @@
       "company": "Nasdaq",
       "pageUrl": "https://www.nasdaq.com/about/careers",
       "resolvedUrl": "https://www.nasdaq.com/about/careers",
-      "pageOk": true,
-      "pageStatus": 200,
-      "atsTokens": {
-        "greenhouse": [
-          "nasdaq"
-        ]
-      },
+      "pageOk": false,
+      "pageStatus": 0,
+      "atsTokens": {},
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Greenhouse:nasdaq",
-          "jobsSeen": 133
-        }
-      ],
-      "jobsSeen": 133,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -10960,8 +10934,8 @@
       "company": "Nasdaq",
       "pageUrl": "https://www.nasdaq.com/topic/careers",
       "resolvedUrl": "https://www.nasdaq.com/topic/careers",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 0,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -10972,16 +10946,9 @@
       "company": "CME Group",
       "pageUrl": "https://www.cmegroup.com/careers.html",
       "resolvedUrl": "https://www.cmegroup.com/careers.html",
-      "pageOk": true,
-      "pageStatus": 200,
-      "atsTokens": {
-        "workday": [
-          {
-            "host": "cmegroup.wd1.myworkdayjobs.com",
-            "site": "cme_careers"
-          }
-        ]
-      },
+      "pageOk": false,
+      "pageStatus": 403,
+      "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,
@@ -11010,16 +10977,9 @@
       "company": "CME Group",
       "pageUrl": "https://www.cmegroup.com/careers/early-careers.html",
       "resolvedUrl": "https://www.cmegroup.com/careers/early-careers.html",
-      "pageOk": true,
-      "pageStatus": 200,
-      "atsTokens": {
-        "workday": [
-          {
-            "host": "cmegroup.wd1.myworkdayjobs.com",
-            "site": "cme_careers"
-          }
-        ]
-      },
+      "pageOk": false,
+      "pageStatus": 403,
+      "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,
@@ -11099,7 +11059,7 @@
       "pageUrl": "https://www.raymondjames.com/careers/",
       "resolvedUrl": "https://www.raymondjames.com/careers/",
       "pageOk": false,
-      "pageStatus": 403,
+      "pageStatus": 0,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -11130,7 +11090,7 @@
       "pageUrl": "https://www.raymondjames.com/corporations-and-institutions/global-equities-and-investment-banking/career-opportunities",
       "resolvedUrl": "https://www.raymondjames.com/corporations-and-institutions/global-equities-and-investment-banking/career-opportunities",
       "pageOk": false,
-      "pageStatus": 403,
+      "pageStatus": 0,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -11520,8 +11480,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:jainglobal/LinkedInCareerSite",
+          "jobsSeen": 9
+        }
+      ],
+      "jobsSeen": 9,
       "relevantRoles": 0
     },
     {
@@ -11625,10 +11590,19 @@
       "resolvedUrl": "https://www.wallstreetcareers.com/companies/jane-street-3430894",
       "pageOk": true,
       "pageStatus": 200,
-      "atsTokens": {},
+      "atsTokens": {
+        "lever": [
+          "belvederetrading"
+        ]
+      },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Lever:belvederetrading",
+          "jobsSeen": 9
+        }
+      ],
+      "jobsSeen": 9,
       "relevantRoles": 0
     },
     {
@@ -11889,8 +11863,8 @@
       "company": "Peak6",
       "pageUrl": "https://peak6group.wd1.myworkdayjobs.com/PEAK6",
       "resolvedUrl": "https://peak6group.wd1.myworkdayjobs.com/PEAK6",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 429,
       "atsTokens": {
         "workday": [
           {
@@ -12189,13 +12163,9 @@
       "company": "Gelber Group",
       "pageUrl": "https://www.gelbergroup.com/careers/",
       "resolvedUrl": "https://www.gelbergroup.com/careers/",
-      "pageOk": true,
-      "pageStatus": 200,
-      "atsTokens": {
-        "greenhouse": [
-          "gelbergroup"
-        ]
-      },
+      "pageOk": false,
+      "pageStatus": 0,
+      "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,
@@ -12443,8 +12413,13 @@
       "unsupportedAts": [
         "phenom"
       ],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:shawinc/External",
+          "jobsSeen": 45
+        }
+      ],
+      "jobsSeen": 45,
       "relevantRoles": 0
     },
     {
@@ -12563,8 +12538,8 @@
       "company": "Ares Management",
       "pageUrl": "https://aresmgmt.wd1.myworkdayjobs.com/External",
       "resolvedUrl": "https://aresmgmt.wd1.myworkdayjobs.com/External",
-      "pageOk": false,
-      "pageStatus": 429,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {
         "workday": [
           {
@@ -12950,16 +12925,27 @@
       "pageStatus": 200,
       "atsTokens": {
         "greenhouse": [
-          "smartsheet",
           "knowbe4",
-          "logicmonitor",
-          "energyexemplarllc"
+          "logicmonitor"
         ],
-        "lever": [
-          "sonatype"
+        "smartrecruiters": [
+          "Nexthink",
+          "Assent"
         ],
-        "ashby": [
-          "gainsight"
+        "breezy": [
+          "quantios"
+        ],
+        "workday": [
+          {
+            "host": "solera.wd5.myworkdayjobs.com",
+            "site": "Global_Career_Site"
+          }
+        ],
+        "oracle": [
+          {
+            "host": "efpv.fa.us6.oraclecloud.com",
+            "site": "CX_1"
+          }
         ]
       },
       "unsupportedAts": [],
@@ -13086,22 +13072,26 @@
       "pageStatus": 200,
       "atsTokens": {
         "greenhouse": [
-          "andurilindustries",
-          "figma",
-          "flexport",
-          "dialpad",
-          "boku"
+          "eve",
+          "reddit"
         ],
         "ashby": [
-          "saronic",
           "openai",
-          "talkiatry",
-          "ElevenLabs",
+          "saronic",
+          "marianaminerals",
+          "happyrobot.ai",
+          "resend",
+          "withclutch",
+          "illumio",
+          "harvey",
+          "prosper-ai",
           "volta",
-          "tako"
+          "ElevenLabs"
         ]
       },
-      "unsupportedAts": [],
+      "unsupportedAts": [
+        "rippling"
+      ],
       "boards": [],
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -13163,17 +13153,17 @@
       "atsTokens": {
         "greenhouse": [
           "generalcatalyst",
-          "judihealth",
-          "rebuildmanufacturing",
-          "mark43",
           "relativity",
-          "gusto",
-          "taketwo"
+          "gitlab"
+        ],
+        "lever": [
+          "pigment"
         ],
         "ashby": [
-          "iceye",
-          "arca",
-          "valinor"
+          "kayak",
+          "nace.ai",
+          "teamworks",
+          "Superhuman"
         ]
       },
       "unsupportedAts": [],
@@ -13242,18 +13232,18 @@
       "pageStatus": 200,
       "atsTokens": {
         "greenhouse": [
-          "rithum",
-          "sentinellabs",
-          "tulip",
-          "leolabsinc",
-          "vinteden"
+          "quince",
+          "fivetran",
+          "conga",
+          "keepersecurity",
+          "keyfactorinc",
+          "datavant2"
         ],
         "lever": [
-          "floqast"
+          "leantaas"
         ],
         "ashby": [
-          "Jellyfish",
-          "delinea"
+          "litmus"
         ]
       },
       "unsupportedAts": [],
@@ -13269,18 +13259,18 @@
       "pageStatus": 200,
       "atsTokens": {
         "greenhouse": [
-          "rithum",
-          "sentinellabs",
-          "tulip",
-          "leolabsinc",
-          "vinteden"
+          "quince",
+          "fivetran",
+          "conga",
+          "keepersecurity",
+          "keyfactorinc",
+          "datavant2"
         ],
         "lever": [
-          "floqast"
+          "leantaas"
         ],
         "ashby": [
-          "Jellyfish",
-          "delinea"
+          "litmus"
         ]
       },
       "unsupportedAts": [],
@@ -13332,22 +13322,14 @@
       "pageStatus": 200,
       "atsTokens": {
         "greenhouse": [
-          "wizinc",
+          "cultureamp",
+          "squarespace",
+          "coalition",
           "adyen",
-          "usenourish"
+          "trustpilot"
         ],
         "ashby": [
-          "codat",
-          "arca",
-          "livekit",
-          "allarahealth",
-          "Tekion"
-        ],
-        "personio_com": [
-          "personio"
-        ],
-        "teamtailor": [
-          "spiko"
+          "tebi"
         ]
       },
       "unsupportedAts": [],
@@ -13389,26 +13371,24 @@
           "cresta",
           "obsidiansecurity",
           "discord",
-          "postscript",
-          "snorkelai",
-          "superapp"
+          "snorkelai"
         ],
         "lever": [
-          "lyrahealth"
+          "lyrahealth",
+          "payjoy"
         ],
         "ashby": [
+          "baseten",
+          "sevenai",
+          "ramp",
           "fable",
           "cylake-inc",
-          "sevenai",
           "Braintrust",
-          "ramp",
           "tin-can",
           "brettonai",
           "netic",
           "lightfield",
-          "ResolveAI",
-          "atomic-financial",
-          "baseten"
+          "ResolveAI"
         ]
       },
       "unsupportedAts": [],
@@ -13493,12 +13473,13 @@
       "pageStatus": 200,
       "atsTokens": {
         "greenhouse": [
-          "wizinc",
-          "usenourish",
-          "databricks"
+          "databricks",
+          "garnerhealth",
+          "figma",
+          "oscar"
         ],
         "ashby": [
-          "benchling"
+          "ramp"
         ]
       },
       "unsupportedAts": [],
@@ -13514,12 +13495,12 @@
       "pageStatus": 200,
       "atsTokens": {
         "greenhouse": [
-          "wizinc",
-          "usenourish",
-          "databricks"
+          "figma",
+          "oscar"
         ],
         "ashby": [
-          "benchling"
+          "ramp",
+          "notion"
         ]
       },
       "unsupportedAts": [],
@@ -13547,23 +13528,17 @@
       "pageStatus": 200,
       "atsTokens": {
         "greenhouse": [
-          "faire",
-          "machindustries",
-          "zocdoc",
-          "vardaspace",
-          "houserx",
-          "forteracorporation"
+          "rightwayhealthcare",
+          "checkr"
         ],
         "lever": [
-          "cfsenergy"
+          "mainspringenergy"
         ],
         "ashby": [
-          "sarvam",
-          "dualentry",
-          "norm",
-          "rain",
-          "runlayer",
-          "Distyl"
+          "ramp",
+          "cobot",
+          "freight-company",
+          "Abridge"
         ]
       },
       "unsupportedAts": [],
@@ -13579,23 +13554,17 @@
       "pageStatus": 200,
       "atsTokens": {
         "greenhouse": [
-          "faire",
-          "machindustries",
-          "zocdoc",
-          "vardaspace",
-          "houserx",
-          "forteracorporation"
+          "rightwayhealthcare",
+          "checkr"
         ],
         "lever": [
-          "cfsenergy"
+          "mainspringenergy"
         ],
         "ashby": [
-          "sarvam",
-          "dualentry",
-          "norm",
-          "rain",
-          "runlayer",
-          "Distyl"
+          "ramp",
+          "cobot",
+          "freight-company",
+          "Abridge"
         ]
       },
       "unsupportedAts": [],
@@ -13624,14 +13593,14 @@
       "atsTokens": {
         "greenhouse": [
           "databricks",
-          "dataiku"
-        ],
-        "ashby": [
-          "cognition",
-          "fal-ai"
+          "braze",
+          "sambanovasystems",
+          "bitwarden"
         ]
       },
-      "unsupportedAts": [],
+      "unsupportedAts": [
+        "bamboohr"
+      ],
       "boards": [],
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -13666,14 +13635,14 @@
       "atsTokens": {
         "greenhouse": [
           "databricks",
-          "dataiku"
-        ],
-        "ashby": [
-          "cognition",
-          "fal-ai"
+          "braze",
+          "sambanovasystems",
+          "bitwarden"
         ]
       },
-      "unsupportedAts": [],
+      "unsupportedAts": [
+        "bamboohr"
+      ],
       "boards": [],
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -13722,17 +13691,16 @@
       "pageStatus": 200,
       "atsTokens": {
         "greenhouse": [
-          "signifyd95",
+          "shopmy",
+          "trueanomalyinc",
+          "chime",
           "usenourish",
-          "recursionpharmaceuticals",
-          "whisperaero",
-          "anthropic"
+          "everlaw"
         ],
         "ashby": [
-          "benchling",
-          "arch.com",
-          "higgsfieldai",
-          "zafran-security"
+          "modal",
+          "Envoy",
+          "higgsfieldai"
         ]
       },
       "unsupportedAts": [],
@@ -13867,19 +13835,14 @@
       "pageOk": true,
       "pageStatus": 200,
       "atsTokens": {
+        "lever": [
+          "pyka"
+        ],
         "workable": [
           "talentpluto"
-        ],
-        "workday": [
-          {
-            "host": "tempus.wd5.myworkdayjobs.com",
-            "site": "Tempus_Careers"
-          }
         ]
       },
-      "unsupportedAts": [
-        "rippling"
-      ],
+      "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -13942,12 +13905,10 @@
       "company": "Bank of America",
       "pageUrl": "https://careers.bankofamerica.com/en-us",
       "resolvedUrl": "https://careers.bankofamerica.com/en-us",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 403,
       "atsTokens": {},
-      "unsupportedAts": [
-        "avature"
-      ],
+      "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -13956,12 +13917,10 @@
       "company": "Bank of America",
       "pageUrl": "https://careers.bankofamerica.com/en-us/job-search",
       "resolvedUrl": "https://careers.bankofamerica.com/en-us/job-search",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 403,
       "atsTokens": {},
-      "unsupportedAts": [
-        "avature"
-      ],
+      "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -13970,12 +13929,10 @@
       "company": "Bank of America",
       "pageUrl": "https://careers.bankofamerica.com/en-us/students",
       "resolvedUrl": "https://careers.bankofamerica.com/en-us/students",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 403,
       "atsTokens": {},
-      "unsupportedAts": [
-        "avature"
-      ],
+      "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -14169,8 +14126,8 @@
       "company": "BMO Capital Markets",
       "pageUrl": "https://capitalmarkets.bmo.com/en/careers/",
       "resolvedUrl": "https://capitalmarkets.bmo.com/en/careers/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 403,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -14322,14 +14279,7 @@
       "resolvedUrl": "https://www.53.com/content/fifth-third/en/careers.html/",
       "pageOk": true,
       "pageStatus": 200,
-      "atsTokens": {
-        "workday": [
-          {
-            "host": "fifththird.wd5.myworkdayjobs.com",
-            "site": "53careers"
-          }
-        ]
-      },
+      "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,
@@ -14360,14 +14310,7 @@
       "resolvedUrl": "https://www.53.com/content/fifth-third/en/careers/early-careers.html",
       "pageOk": true,
       "pageStatus": 200,
-      "atsTokens": {
-        "workday": [
-          {
-            "host": "fifththird.wd5.myworkdayjobs.com",
-            "site": "53careers"
-          }
-        ]
-      },
+      "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,
@@ -14377,8 +14320,8 @@
       "company": "KeyBank",
       "pageUrl": "https://www.key.com/about/careers.html",
       "resolvedUrl": "https://www.key.com/about/careers.html",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 0,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -14408,8 +14351,8 @@
       "company": "KeyBank",
       "pageUrl": "https://www.key.com/about/careers/working-with-us.html",
       "resolvedUrl": "https://www.key.com/about/careers/working-with-us.html",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 0,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -14617,8 +14560,8 @@
       "company": "MassMutual",
       "pageUrl": "https://www.massmutualtrust.com/",
       "resolvedUrl": "https://www.massmutualtrust.com/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 403,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -14743,9 +14686,16 @@
       "company": "The Hartford",
       "pageUrl": "https://www.thehartford.com/careers",
       "resolvedUrl": "https://www.thehartford.com/careers",
-      "pageOk": false,
-      "pageStatus": 0,
-      "atsTokens": {},
+      "pageOk": true,
+      "pageStatus": 200,
+      "atsTokens": {
+        "workday": [
+          {
+            "host": "thehartford.wd5.myworkdayjobs.com",
+            "site": "Careers_External"
+          }
+        ]
+      },
       "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,
@@ -15017,8 +14967,13 @@
       "unsupportedAts": [
         "radancy"
       ],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:citi/2",
+          "jobsSeen": 20
+        }
+      ],
+      "jobsSeen": 20,
       "relevantRoles": 0
     },
     {
@@ -15049,8 +15004,8 @@
       "company": "Federal Reserve System",
       "pageUrl": "https://www.federalreserve.gov/careers-jobs-by-category.htm",
       "resolvedUrl": "https://www.federalreserve.gov/careers-jobs-by-category.htm",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 0,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -15134,13 +15089,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:groupon/jobs",
-          "jobsSeen": 2
-        }
-      ],
-      "jobsSeen": 2,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -15246,8 +15196,8 @@
       "company": "Avant",
       "pageUrl": "https://avant.wd503.myworkdayjobs.com/External_Careers",
       "resolvedUrl": "https://avant.wd503.myworkdayjobs.com/External_Careers",
-      "pageOk": false,
-      "pageStatus": 429,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {
         "workday": [
           {
@@ -15476,10 +15426,10 @@
       "boards": [
         {
           "source": "Workday:kcura/External_Career_Site",
-          "jobsSeen": 60
+          "jobsSeen": 40
         }
       ],
-      "jobsSeen": 60,
+      "jobsSeen": 40,
       "relevantRoles": 0
     },
     {
@@ -15521,10 +15471,10 @@
       "boards": [
         {
           "source": "Greenhouse:vividseatsllc",
-          "jobsSeen": 8
+          "jobsSeen": 9
         }
       ],
-      "jobsSeen": 8,
+      "jobsSeen": 9,
       "relevantRoles": 0
     },
     {
@@ -15542,10 +15492,10 @@
       "boards": [
         {
           "source": "Greenhouse:vividseatsllc",
-          "jobsSeen": 8
+          "jobsSeen": 9
         }
       ],
-      "jobsSeen": 8,
+      "jobsSeen": 9,
       "relevantRoles": 0
     },
     {
@@ -15587,10 +15537,10 @@
       "boards": [
         {
           "source": "Greenhouse:spothero",
-          "jobsSeen": 10
+          "jobsSeen": 9
         }
       ],
-      "jobsSeen": 10,
+      "jobsSeen": 9,
       "relevantRoles": 0
     },
     {
@@ -16471,10 +16421,10 @@
       "boards": [
         {
           "source": "Greenhouse:aclu",
-          "jobsSeen": 18
+          "jobsSeen": 17
         }
       ],
-      "jobsSeen": 18,
+      "jobsSeen": 17,
       "relevantRoles": 0
     },
     {
@@ -16555,10 +16505,10 @@
       "boards": [
         {
           "source": "Oracle:fa-etnf-saasfaprod1/CX_1001",
-          "jobsSeen": 563
+          "jobsSeen": 561
         }
       ],
-      "jobsSeen": 563,
+      "jobsSeen": 561,
       "relevantRoles": 0
     },
     {
@@ -17013,10 +16963,14 @@
     "project44"
   ],
   "confirmedNoOpenPostings": [
+    "Coursera",
     "Deel",
+    "Fidelity Investments",
     "GTCR",
     "Index Ventures",
-    "Spotify"
+    "Northwestern Mutual",
+    "Spotify",
+    "Visa"
   ],
   "confirmedNoMatchingRoles": [
     "3Red Partners",
@@ -17032,15 +16986,13 @@
     "Alpaca",
     "Amazon",
     "Anchorage Digital",
-    "Andreessen Horowitz",
     "Anduril",
-    "Apollo Global Management",
     "Ariel Investments",
     "Asana",
     "Avant",
     "B2C2",
     "Bain Capital Ventures",
-    "Battery Ventures",
+    "Basis Technologies",
     "Belvedere Trading",
     "Benchling",
     "Benzinga",
@@ -17051,6 +17003,7 @@
     "Brex",
     "Bridgewater Associates",
     "Buffer",
+    "Canonical",
     "Center for AI Safety",
     "Chicago Trading Company",
     "Chime",
@@ -17062,11 +17015,11 @@
     "Connor Clark & Lunn",
     "Consensys",
     "CoreWeave",
-    "Coursera",
     "DRW",
     "Databricks",
     "Datadog",
     "Decagon",
+    "Dimensional Fund Advisors",
     "Discord",
     "DoorDash",
     "Dropbox",
@@ -17080,7 +17033,6 @@
     "ExodusPoint",
     "FactSet",
     "Faire",
-    "Fifth Third Bank",
     "Figma",
     "First Round Capital (Dorm Room Fund)",
     "Fivetran",
@@ -17108,10 +17060,11 @@
     "IMC Trading",
     "Insight Partners",
     "Instacart",
+    "Intel",
     "Invisible Technologies",
+    "Jain Global",
     "Jane Street",
     "Jump Trading",
-    "KeyBank",
     "Keyrock",
     "Khan Academy",
     "Khosla Ventures",
@@ -17125,17 +17078,19 @@
     "Lyft",
     "M&T Bank",
     "Man Group",
+    "MassMutual",
     "Menlo Ventures",
     "Mercor",
     "Mercury",
     "Merkle Science",
-    "Microsoft",
     "Millennium",
     "Mistral AI",
     "Modal",
     "MongoDB",
     "Morgan Stanley",
+    "Morningstar",
     "Mozilla",
+    "NVIDIA",
     "Nasdaq",
     "Neuberger Berman",
     "Notion",
@@ -17143,8 +17098,9 @@
     "Old Mission Capital",
     "OpenAI",
     "Optiver",
+    "Palantir",
     "Paxos",
-    "PayPal",
+    "Peak6",
     "Pear VC",
     "Perplexity",
     "Pinterest",
@@ -17173,8 +17129,10 @@
     "Sprout Social",
     "Squarepoint Capital",
     "Stand Out For Good",
+    "Stand Together",
     "Stripe",
     "Supabase",
+    "T. Rowe Price",
     "TPG",
     "Talos",
     "The Athletic",
@@ -17182,16 +17140,13 @@
     "Toast",
     "Tower Research Capital",
     "TransMarket Group",
-    "Travelers",
     "Twilio",
     "University of Chicago",
     "Upstart",
-    "Vanguard",
     "Vercel",
     "Verition Fund Management",
     "Verkada",
     "Virtu Financial",
-    "Visa",
     "Vivid Seats",
     "Voleon Group",
     "Walleye Capital",
@@ -17201,6 +17156,7 @@
     "Wellington Management",
     "Wikimedia Foundation",
     "William Blair",
+    "Workday",
     "Workiva",
     "WorldQuant",
     "Zapier",
@@ -17210,7 +17166,9 @@
     "Accel",
     "Adobe",
     "AllianceBernstein",
+    "Andreessen Horowitz",
     "Anysphere (Cursor)",
+    "Apollo Global Management",
     "Apple",
     "Ares Management",
     "Argonne National Laboratory",
@@ -17221,7 +17179,7 @@
     "Bain Capital",
     "Bank of America",
     "Barclays",
-    "Basis Technologies",
+    "Battery Ventures",
     "BlackRock",
     "Blackstone",
     "Bloomberg",
@@ -17229,7 +17187,6 @@
     "Brevan Howard",
     "CME Group",
     "Calamos Investments",
-    "Canonical",
     "Capital Group",
     "Capital One",
     "Carlyle",
@@ -17243,13 +17200,12 @@
     "Contrary",
     "D. E. Shaw",
     "Deutsche Bank",
-    "Dimensional Fund Advisors",
     "Discover Financial Services",
     "Doist",
     "FIS",
     "Federal Reserve System",
     "Felicis",
-    "Fidelity Investments",
+    "Fifth Third Bank",
     "Fiserv",
     "Five Rings",
     "Founders Fund",
@@ -17266,30 +17222,26 @@
     "HashiCorp",
     "Hyde Park Venture Partners",
     "Inmar Intelligence",
-    "Intel",
     "Invesco",
     "JPMorgan Chase",
-    "Jain Global",
     "Jump Capital",
     "KKR",
+    "KeyBank",
     "LPL Financial",
     "Lightbank",
     "M25",
     "MFS Investment Management",
     "Macquarie",
     "Madison Dearborn Partners",
-    "MassMutual",
     "Mastercard",
     "Meta",
-    "Morningstar",
+    "Microsoft",
     "Motorola Solutions",
     "NEA",
     "NORC at the University of Chicago",
-    "NVIDIA",
     "Nationwide",
     "Netflix",
     "Northern Trust Asset Management",
-    "Northwestern Mutual",
     "Nuveen",
     "OCA Ventures",
     "Oaktree Capital Management",
@@ -17298,8 +17250,7 @@
     "PIMCO",
     "Pacific Life",
     "Packback",
-    "Palantir",
-    "Peak6",
+    "PayPal",
     "Pritzker Group Venture Capital",
     "Pritzker Private Capital",
     "Raymond James",
@@ -17307,21 +17258,20 @@
     "Russell Investments",
     "ShipBob",
     "Snowflake",
-    "Stand Together",
     "State Street",
     "Synchrony",
-    "T. Rowe Price",
     "Tempus AI",
     "The Hartford",
     "Thoma Bravo",
+    "Travelers",
     "Two Sigma",
     "U.S. Bank",
     "Uptake",
+    "Vanguard",
     "Viking Global Investors",
     "Vista Equity Partners",
     "Wells Fargo",
     "Wind Point Partners",
-    "Workday",
     "dbt Labs"
   ]
 }
