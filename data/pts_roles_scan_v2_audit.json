@@ -1,5 +1,5 @@
 {
-  "searchedAt": "2026-12-19T17:30:52.392Z",
+  "searchedAt": "2026-12-20T17:40:44.065Z",
   "companies": [
     "Google",
     "Meta",
@@ -398,8 +398,8 @@
       "company": "Apple",
       "pageUrl": "https://jobs.apple.com/en-us/search?location=united-states-USA",
       "resolvedUrl": "https://jobs.apple.com/en-us/search?location=united-states-USA",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 0,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -2443,7 +2443,7 @@
     {
       "company": "Mercor",
       "pageUrl": "https://work.mercor.com/login",
-      "resolvedUrl": "https://access.mercor.com/?client_id=client_01M61Q04M7PDDPK9TM6DQ6501J&redirect_uri=https%3A%2F%2Fwork.mercor.com%2Fauth%2Fcallback&state=Fe26.2*1*67b0901312761405e1bfd66084f9a5fa3a01dd5107522f915886b67ff5e951a7*McqPBFvxROJibnY6mRpExQ*tVORNGmdmkthi0uR3YdVL_n0JNcLCLeFThFfYtFDoz3B0elBgeEZ8NLbbWJtHStZ6xw1Tqd4682ntF5r4R5pv8Ki6IqAtpAe36O8VzO8fnj7-YC6QgCPfG6vu1mXhyrTPzLIEgykNQQNsko16V0YTojUGrT5yugSL6TQnIrvrS2P3xg93C5ryj9Pxo3_2QUL*1797702086755*9ee828d39bf101fd82eb134b45f569dd9b985aedda72580ec06d7791b4da08aa*K4k70_QNN4iFYd8W_UBuE4d_NtG0Ai-0Qkjp_PwcIFo%7E2&authorization_session_id=01MA7NQJDW0DPMFQ130SSBNWFG",
+      "resolvedUrl": "https://access.mercor.com/?client_id=client_01M61Q04M7PDDPK9TM6DQ6501J&redirect_uri=https%3A%2F%2Fwork.mercor.com%2Fauth%2Fcallback&state=Fe26.2*1*c5d9df3699de39add08bdbd77942be3f7be81c039e0049280052d0d5336ae694*5UVMcyimNSY-rg3mGQnTeQ*REu1Xn6k0K1rOQMSrC9kB_NtV9aYjfsvKCwD8Q4q0XL0OTS4wr7JrNMIPJPVXcAhp7v7JXT1jANIryoa1d0cTj1rVBEMmbtvNgQ4MOlFGazGtjS4bV_PZwPE7gT4TFa5BITdsDYLkjhThgDdHV9oaOcsG0zTi4UIp2XKxg8c0gP1sLV8JpzLd36Mwbn95xaI*1797789085829*84b07d1d5e73193debc3e7ed547642cfc6195dbeefc83f2a5ec14e33b2ae1c5c*EY5SX4jZjtbgEnuLlwExJhldGFuhYO-xzN59caZXpHA%7E2&authorization_session_id=01MAA8PJ8BVA37MQ6M6D20VCMA",
       "pageOk": true,
       "pageStatus": 200,
       "atsTokens": {},
@@ -3384,18 +3384,18 @@
       "boards": [
         {
           "source": "Workday:inmar/inmarcareers",
-          "jobsSeen": 23
+          "jobsSeen": 47
         }
       ],
-      "jobsSeen": 23,
+      "jobsSeen": 47,
       "relevantRoles": 0
     },
     {
       "company": "Inmar Intelligence",
       "pageUrl": "https://inmar.wd1.myworkdayjobs.com/inmarcareers",
       "resolvedUrl": "https://inmar.wd1.myworkdayjobs.com/inmarcareers",
-      "pageOk": false,
-      "pageStatus": 429,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {
         "workday": [
           {
@@ -3405,8 +3405,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:inmar/inmarcareers",
+          "jobsSeen": 47
+        }
+      ],
+      "jobsSeen": 47,
       "relevantRoles": 0
     },
     {
@@ -4519,8 +4524,8 @@
       "company": "Fiserv",
       "pageUrl": "https://fiserv.wd5.myworkdayjobs.com/EXT/",
       "resolvedUrl": "https://fiserv.wd5.myworkdayjobs.com/EXT/",
-      "pageOk": false,
-      "pageStatus": 429,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {
         "workday": [
           {
@@ -4934,8 +4939,8 @@
       "company": "T. Rowe Price",
       "pageUrl": "https://troweprice.wd5.myworkdayjobs.com/TRowePrice/",
       "resolvedUrl": "https://troweprice.wd5.myworkdayjobs.com/TRowePrice/",
-      "pageOk": false,
-      "pageStatus": 429,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {
         "workday": [
           {
@@ -5132,16 +5137,9 @@
       "company": "Capital Group",
       "pageUrl": "https://www.capitalgroup.com/about-us/careers.html?msockid=3724d577c7926aca0b13cd76c67e6b64",
       "resolvedUrl": "https://www.capitalgroup.com/about-us/careers.html?msockid=3724d577c7926aca0b13cd76c67e6b64",
-      "pageOk": true,
-      "pageStatus": 200,
-      "atsTokens": {
-        "workday": [
-          {
-            "host": "capgroup.wd1.myworkdayjobs.com",
-            "site": "capitalgroupcareers"
-          }
-        ]
-      },
+      "pageOk": false,
+      "pageStatus": 0,
+      "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,
@@ -5223,13 +5221,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:wellington/Campus",
-          "jobsSeen": 2
-        }
-      ],
-      "jobsSeen": 2,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -5251,13 +5244,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:wellington/Campus",
-          "jobsSeen": 2
-        }
-      ],
-      "jobsSeen": 2,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -6337,8 +6325,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:jainglobal/LinkedInCareerSite",
+          "jobsSeen": 6
+        }
+      ],
+      "jobsSeen": 6,
       "relevantRoles": 0
     },
     {
@@ -6356,8 +6349,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:jainglobal/LinkedInCareerSite",
+          "jobsSeen": 11
+        }
+      ],
+      "jobsSeen": 11,
       "relevantRoles": 0
     },
     {
@@ -7260,8 +7258,13 @@
       "unsupportedAts": [
         "phenom"
       ],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:shawinc/External",
+          "jobsSeen": 40
+        }
+      ],
+      "jobsSeen": 40,
       "relevantRoles": 0
     },
     {
@@ -7380,8 +7383,8 @@
       "company": "Ares Management",
       "pageUrl": "https://aresmgmt.wd1.myworkdayjobs.com/External",
       "resolvedUrl": "https://aresmgmt.wd1.myworkdayjobs.com/External",
-      "pageOk": false,
-      "pageStatus": 429,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {
         "workday": [
           {
@@ -7670,8 +7673,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:baincapital/External_Public",
+          "jobsSeen": 1
+        }
+      ],
+      "jobsSeen": 1,
       "relevantRoles": 0
     },
     {
@@ -7701,8 +7709,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:baincapital/external_public",
+          "jobsSeen": 18
+        }
+      ],
+      "jobsSeen": 18,
       "relevantRoles": 0
     },
     {
@@ -7769,9 +7782,7 @@
         "greenhouse": [
           "acquia",
           "alertmedia",
-          "nasuni",
-          "energyexemplarllc",
-          "eso"
+          "nasuni"
         ],
         "lever": [
           "sonatype"
@@ -7904,8 +7915,8 @@
       "pageStatus": 200,
       "atsTokens": {
         "greenhouse": [
-          "atoms",
           "andurilindustries",
+          "atoms",
           "boxinc",
           "flexport"
         ],
@@ -7914,8 +7925,8 @@
           "cx2"
         ],
         "ashby": [
-          "harvey",
           "illumio",
+          "harvey",
           "headway",
           "openai",
           "skydio"
@@ -7983,14 +7994,13 @@
       "atsTokens": {
         "greenhouse": [
           "generalcatalyst",
-          "gusto",
-          "relativity",
-          "helsing",
-          "taketwo"
+          "andurilindustries"
         ],
-        "ashby": [
-          "Serval",
-          "illumio"
+        "workday": [
+          {
+            "host": "teladoc.wd503.myworkdayjobs.com",
+            "site": "teladochealth_is_hiring"
+          }
         ]
       },
       "unsupportedAts": [],
@@ -8091,32 +8101,9 @@
       "company": "Insight Partners",
       "pageUrl": "https://jobs.insightpartners.com/jobs",
       "resolvedUrl": "https://jobs.insightpartners.com/jobs",
-      "pageOk": true,
-      "pageStatus": 200,
-      "atsTokens": {
-        "greenhouse": [
-          "keepersecurity",
-          "quince",
-          "gomotive",
-          "launchdarkly",
-          "coreview"
-        ],
-        "ashby": [
-          "goteleport",
-          "companycam",
-          "remarcable-inc",
-          "checkout.com"
-        ],
-        "smartrecruiters": [
-          "Mirantis"
-        ],
-        "personio": [
-          "chrono24"
-        ],
-        "jazzhr": [
-          "snapptinc"
-        ]
-      },
+      "pageOk": false,
+      "pageStatus": 0,
+      "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,
@@ -8130,29 +8117,15 @@
       "pageStatus": 200,
       "atsTokens": {
         "greenhouse": [
-          "keepersecurity",
-          "quince",
-          "gomotive",
-          "launchdarkly",
-          "coreview"
+          "scaleops"
         ],
         "ashby": [
-          "goteleport",
-          "companycam",
-          "remarcable-inc",
-          "checkout.com"
-        ],
-        "smartrecruiters": [
-          "Mirantis"
-        ],
-        "personio": [
-          "chrono24"
-        ],
-        "jazzhr": [
-          "snapptinc"
+          "duck-duck-go"
         ]
       },
-      "unsupportedAts": [],
+      "unsupportedAts": [
+        "bamboohr"
+      ],
       "boards": [],
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -8201,18 +8174,13 @@
       "pageStatus": 200,
       "atsTokens": {
         "greenhouse": [
+          "adyen",
+          "anthropic",
           "lightningai",
-          "gomotive",
-          "justworks",
-          "dorsia"
+          "gomotive"
         ],
         "ashby": [
-          "hebbia-ai",
-          "livekit",
-          "plaid"
-        ],
-        "smartrecruiters": [
-          "Nexthink"
+          "hebbia-ai"
         ]
       },
       "unsupportedAts": [],
@@ -8261,18 +8229,16 @@
           "payjoy"
         ],
         "ashby": [
+          "ramp",
           "cogent-security",
           "notable",
           "tin-can",
-          "ramp",
           "baseten",
           "sevenai",
           "fable",
           "cylake-inc",
           "Braintrust",
-          "brettonai",
-          "netic",
-          "lightfield"
+          "brettonai"
         ]
       },
       "unsupportedAts": [],
@@ -8357,13 +8323,14 @@
       "pageStatus": 200,
       "atsTokens": {
         "greenhouse": [
+          "andurilindustries",
           "garnerhealth",
           "databricks",
           "justworks",
-          "studsinc",
-          "andurilindustries"
+          "studsinc"
         ],
         "ashby": [
+          "duck-duck-go",
           "benchling",
           "artsy",
           "plaid"
@@ -8382,13 +8349,14 @@
       "pageStatus": 200,
       "atsTokens": {
         "greenhouse": [
+          "andurilindustries",
           "garnerhealth",
           "databricks",
           "justworks",
-          "studsinc",
-          "andurilindustries"
+          "studsinc"
         ],
         "ashby": [
+          "duck-duck-go",
           "benchling",
           "artsy",
           "plaid"
@@ -8419,16 +8387,14 @@
       "pageStatus": 200,
       "atsTokens": {
         "greenhouse": [
+          "withcoverage",
+          "nascompany",
           "gleanwork",
-          "ohalogenetics",
-          "lattice"
+          "ohalogenetics"
         ],
         "ashby": [
           "squadhealth",
-          "Profound",
-          "Cyberhaven",
-          "guild",
-          "veho-tech-inc"
+          "Profound"
         ]
       },
       "unsupportedAts": [],
@@ -8444,16 +8410,14 @@
       "pageStatus": 200,
       "atsTokens": {
         "greenhouse": [
+          "withcoverage",
+          "nascompany",
           "gleanwork",
-          "ohalogenetics",
-          "lattice"
+          "ohalogenetics"
         ],
         "ashby": [
           "squadhealth",
-          "Profound",
-          "Cyberhaven",
-          "guild",
-          "veho-tech-inc"
+          "Profound"
         ]
       },
       "unsupportedAts": [],
@@ -8481,12 +8445,11 @@
       "pageStatus": 200,
       "atsTokens": {
         "greenhouse": [
-          "databricks",
           "scopely",
-          "mattermost"
+          "databricks"
         ],
-        "ashby": [
-          "aegis-ai"
+        "pinpoint": [
+          "forterro"
         ]
       },
       "unsupportedAts": [],
@@ -8523,12 +8486,11 @@
       "pageStatus": 200,
       "atsTokens": {
         "greenhouse": [
-          "databricks",
           "scopely",
-          "mattermost"
+          "databricks"
         ],
-        "ashby": [
-          "aegis-ai"
+        "pinpoint": [
+          "forterro"
         ]
       },
       "unsupportedAts": [],
@@ -8580,10 +8542,10 @@
       "pageStatus": 200,
       "atsTokens": {
         "greenhouse": [
+          "anthropic",
           "peregrinetechnologies",
           "carta",
-          "obsidiansecurity",
-          "anthropic"
+          "obsidiansecurity"
         ],
         "lever": [
           "h1"
@@ -8603,7 +8565,7 @@
     {
       "company": "Menlo Ventures",
       "pageUrl": "https://www.menloschool.org/internships/",
-      "resolvedUrl": "https://www.menloschool.org/internships/",
+      "resolvedUrl": "https://www.menloschool.org/livewhale/?login",
       "pageOk": true,
       "pageStatus": 200,
       "atsTokens": {},
@@ -9975,8 +9937,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:groupon/jobs",
+          "jobsSeen": 2
+        }
+      ],
+      "jobsSeen": 2,
       "relevantRoles": 0
     },
     {
@@ -10082,8 +10049,8 @@
       "company": "Avant",
       "pageUrl": "https://avant.wd503.myworkdayjobs.com/External_Careers",
       "resolvedUrl": "https://avant.wd503.myworkdayjobs.com/External_Careers",
-      "pageOk": false,
-      "pageStatus": 429,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {
         "workday": [
           {
@@ -10312,10 +10279,10 @@
       "boards": [
         {
           "source": "Workday:kcura/External_Career_Site",
-          "jobsSeen": 0
+          "jobsSeen": 40
         }
       ],
-      "jobsSeen": 0,
+      "jobsSeen": 40,
       "relevantRoles": 0
     },
     {
@@ -10465,21 +10432,16 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:wonder/Grubhub_Careers",
-          "jobsSeen": 9
-        }
-      ],
-      "jobsSeen": 9,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
       "company": "Grubhub",
       "pageUrl": "https://wonder.wd1.myworkdayjobs.com/Grubhub_Careers",
       "resolvedUrl": "https://wonder.wd1.myworkdayjobs.com/Grubhub_Careers",
-      "pageOk": false,
-      "pageStatus": 429,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {
         "workday": [
           {
@@ -10489,8 +10451,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:wonder/Grubhub_Careers",
+          "jobsSeen": 14
+        }
+      ],
+      "jobsSeen": 14,
       "relevantRoles": 0
     },
     {

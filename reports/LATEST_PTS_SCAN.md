@@ -1,6 +1,6 @@
 # PTS Latest Part-Time Internship Scan
 
-Last updated: 2026-12-19T17:30:52.392Z
+Last updated: 2026-12-20T17:40:44.065Z
 
 ## Summary
 
@@ -10,9 +10,9 @@ Last updated: 2026-12-19T17:30:52.392Z
 - New stable job URLs since previous scan: 0
 - No longer present since previous scan: 0
 - Employers with matching roles: 2
-- Confirmed no open postings: 6
-- Openings but no matching role: 188
-- Could not fully verify: 112
+- Confirmed no open postings: 9
+- Openings but no matching role: 191
+- Could not fully verify: 106
 
 ## Roles By Employer Category
 

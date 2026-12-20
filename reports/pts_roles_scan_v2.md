@@ -1,6 +1,6 @@
 # Part-Time Internship Scan v2
 
-Scanned: 2026-12-19T17:30:52.392Z
+Scanned: 2026-12-20T17:40:44.065Z
 Employers searched: 308
 Career pages checked: 726
 Part-time roles: 2
@@ -63,8 +63,11 @@ _None._
 - Deel
 - GTCR
 - Index Ventures
+- Morningstar
+- Nuveen
+- Oaktree Capital Management
 - Spotify
-- Visa
+- Wellington Management
 
 ## Confirmed: Open Postings Exist, None Matched
 
@@ -86,6 +89,7 @@ _None._
 - Asana
 - Avant
 - B2C2
+- Bain Capital
 - Bain Capital Ventures
 - Basis Technologies
 - Battery Ventures
@@ -128,7 +132,7 @@ _None._
 - ExodusPoint
 - FactSet
 - Faire
-- Fifth Third Bank
+- Fidelity Investments
 - Figma
 - First Round Capital (Dorm Room Fund)
 - Fivetran
@@ -146,7 +150,6 @@ _None._
 - Grafana Labs
 - Groupon
 - Grubhub
-- Guardian Life
 - GuidePoint Security
 - Handshake
 - Harris Associates (Oakmark)
@@ -157,13 +160,13 @@ _None._
 - Hugging Face
 - IMC Trading
 - Inmar Intelligence
-- Insight Partners
 - Instacart
+- Intel
 - Invisible Technologies
 - JPMorgan Chase
+- Jain Global
 - Jane Street
 - Jump Trading
-- KeyBank
 - Keyrock
 - Khan Academy
 - Khosla Ventures
@@ -175,7 +178,6 @@ _None._
 - Linear
 - Lucid Software
 - Lyft
-- M&T Bank
 - Man Group
 - Menlo Ventures
 - Mercor
@@ -191,6 +193,7 @@ _None._
 - NVIDIA
 - Nasdaq
 - Netflix
+- Neuberger Berman
 - Notion
 - Nubank
 - Old Mission Capital
@@ -198,6 +201,7 @@ _None._
 - Optiver
 - Palantir
 - Paxos
+- PayPal
 - Pear VC
 - Perplexity
 - Pinterest
@@ -206,6 +210,7 @@ _None._
 - PostHog
 - Qube Research & Technologies
 - Ramp
+- Raymond James
 - Reddit
 - Relativity
 - Replit
@@ -228,6 +233,7 @@ _None._
 - Stand Together
 - Stripe
 - Supabase
+- T. Rowe Price
 - TPG
 - Talos
 - The Athletic
@@ -235,21 +241,21 @@ _None._
 - Toast
 - Tower Research Capital
 - TransMarket Group
-- Travelers
 - Twilio
 - University of Chicago
 - Upstart
+- Vanguard
 - Vercel
 - Verition Fund Management
 - Verkada
 - Virtu Financial
+- Visa
 - Vivid Seats
 - Voleon Group
 - Walleye Capital
 - Warburg Pincus
 - Wealthfront
 - Wealthsimple
-- Wellington Management
 - Wikimedia Foundation
 - William Blair
 - Workiva
@@ -274,7 +280,6 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Automattic
 - BMO Capital Markets
 - Baillie Gifford
-- Bain Capital
 - Bank of America
 - Barclays
 - BlackRock
@@ -303,7 +308,7 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - FIS
 - Federal Reserve System
 - Felicis
-- Fidelity Investments
+- Fifth Third Bank
 - Fiserv
 - Five Rings
 - Founders Fund
@@ -315,15 +320,17 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Google
 - Graham Capital Management
 - Greylock
+- Guardian Life
 - HashiCorp
 - Hyde Park Venture Partners
-- Intel
+- Insight Partners
 - Invesco
-- Jain Global
 - Jump Capital
 - KKR
+- KeyBank
 - LPL Financial
 - Lightbank
+- M&T Bank
 - M25
 - MFS Investment Management
 - Macquarie
@@ -331,27 +338,21 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - MassMutual
 - Mastercard
 - Meta
-- Morningstar
 - Motorola Solutions
 - NEA
 - NORC at the University of Chicago
 - Nationwide
-- Neuberger Berman
 - Northern Trust Asset Management
 - Northwestern Mutual
-- Nuveen
 - OCA Ventures
-- Oaktree Capital Management
 - Origin Ventures
 - PGIM
 - PIMCO
 - Pacific Life
 - Packback
-- PayPal
 - Peak6
 - Pritzker Group Venture Capital
 - Pritzker Private Capital
-- Raymond James
 - Retool
 - Russell Investments
 - S&P Global
@@ -359,14 +360,13 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Snowflake
 - State Street
 - Synchrony
-- T. Rowe Price
 - Tempus AI
 - The Hartford
 - Thoma Bravo
+- Travelers
 - Two Sigma
 - U.S. Bank
 - Uptake
-- Vanguard
 - Viking Global Investors
 - Vista Equity Partners
 - Wells Fargo

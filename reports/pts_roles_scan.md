@@ -1,8 +1,8 @@
 # Part-Time Internship Scan (v1: ATS boards)
 
-Scanned: 2026-12-19T17:29:50.861Z
+Scanned: 2026-12-20T17:39:26.376Z
 Employers in universe: 308
-Employers with at least one live ATS board: 193
+Employers with at least one live ATS board: 203
 Part-time roles: 2
 Term-time roles, hours not stated: 0
 
@@ -23,9 +23,7 @@ _None._
 - Meta
 - Apple
 - Adobe
-- Intel
 - Workday
-- Bloomberg
 - Mistral AI
 - Anysphere (Cursor)
 - dbt Labs
@@ -33,37 +31,26 @@ _None._
 - Retool
 - Inmar Intelligence
 - Chainalysis
-- PayPal
-- Visa
-- FIS
+- Mastercard
 - Global Payments
 - BlackRock
-- Vanguard
-- Fidelity Investments
-- T. Rowe Price
 - Invesco
 - Franklin Templeton
 - PIMCO
 - PGIM
-- Nuveen
 - AllianceBernstein
 - Capital Group
 - Dimensional Fund Advisors
-- Wellington Management
-- Neuberger Berman
 - MFS Investment Management
 - Russell Investments
 - Northern Trust Asset Management
 - State Street
-- Morningstar
 - S&P Global
 - Baillie Gifford
 - Arrowstreet
 - CME Group
 - LPL Financial
-- Raymond James
 - Millennium
-- Brevan Howard
 - Jain Global
 - Peak6
 - Two Sigma
@@ -73,7 +60,6 @@ _None._
 - Apollo Global Management
 - Ares Management
 - Blue Owl Capital
-- Oaktree Capital Management
 - KKR
 - Carlyle
 - Bain Capital
@@ -108,11 +94,15 @@ _None._
 - Barclays
 - Deutsche Bank
 - BMO Capital Markets
-- Macquarie
 - U.S. Bank
+- Fifth Third Bank
+- KeyBank
+- M&T Bank
 - Allstate
 - Northwestern Mutual
 - MassMutual
+- Guardian Life
+- Travelers
 - The Hartford
 - Nationwide
 - Pacific Life
