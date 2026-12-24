@@ -1,6 +1,6 @@
 # Part-Time Internship Scan v2
 
-Scanned: 2026-12-23T19:32:32.338Z
+Scanned: 2026-12-24T19:28:47.878Z
 Employers searched: 308
 Career pages checked: 726
 Part-time roles: 2
@@ -59,7 +59,11 @@ _None._
 
 ## Confirmed: Enumerated Source Reports No Open Postings
 
+- AllianceBernstein
+- Capital Group
+- Franklin Templeton
 - GTCR
+- Index Ventures
 - Spotify
 - Visa
 
@@ -74,15 +78,16 @@ _None._
 - Airbnb
 - Airtable
 - Akuna Capital
-- Allstate
 - Alpaca
 - Amazon
 - Anchorage Digital
+- Andreessen Horowitz
 - Anduril
 - Ariel Investments
 - Asana
 - Avant
 - B2C2
+- Bain Capital
 - Bain Capital Ventures
 - Basis Technologies
 - Battery Ventures
@@ -112,6 +117,7 @@ _None._
 - Databricks
 - Datadog
 - Decagon
+- Deutsche Bank
 - Discord
 - DoorDash
 - Dropbox
@@ -125,7 +131,6 @@ _None._
 - ExodusPoint
 - FactSet
 - Faire
-- Fifth Third Bank
 - Figma
 - First Round Capital (Dorm Room Fund)
 - Fivetran
@@ -140,10 +145,10 @@ _None._
 - Geneva Trading
 - GitLab
 - Glean
+- Global Payments
 - Grafana Labs
 - Groupon
 - Grubhub
-- Guardian Life
 - GuidePoint Security
 - Handshake
 - Harris Associates (Oakmark)
@@ -153,15 +158,16 @@ _None._
 - Hudson River Trading
 - Hugging Face
 - IMC Trading
+- Inmar Intelligence
+- Insight Partners
 - Instacart
+- Intel
 - Invisible Technologies
-- JPMorgan Chase
+- Jain Global
 - Jane Street
 - Jump Trading
-- KeyBank
 - Keyrock
 - Khan Academy
-- Khosla Ventures
 - Kin Insurance
 - Kleiner Perkins
 - Kraken
@@ -170,7 +176,6 @@ _None._
 - Linear
 - Lucid Software
 - Lyft
-- M&T Bank
 - Man Group
 - Menlo Ventures
 - Mercor
@@ -184,12 +189,14 @@ _None._
 - Mozilla
 - NVIDIA
 - Nasdaq
-- Northwestern Mutual
 - Notion
 - Nubank
+- Nuveen
 - Old Mission Capital
 - OpenAI
 - Optiver
+- PGIM
+- PIMCO
 - Palantir
 - Paxos
 - PayPal
@@ -227,10 +234,12 @@ _None._
 - TPG
 - Talos
 - The Athletic
+- The Hartford
 - Thrive Capital
 - Toast
 - Tower Research Capital
 - TransMarket Group
+- Travelers
 - Twilio
 - University of Chicago
 - Upstart
@@ -245,6 +254,7 @@ _None._
 - Wealthfront
 - Wealthsimple
 - Wellington Management
+- Wells Fargo
 - Wikimedia Foundation
 - William Blair
 - Workday
@@ -259,8 +269,7 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 
 - Accel
 - Adobe
-- AllianceBernstein
-- Andreessen Horowitz
+- Allstate
 - Anysphere (Cursor)
 - Apollo Global Management
 - Apple
@@ -270,7 +279,6 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Automattic
 - BMO Capital Markets
 - Baillie Gifford
-- Bain Capital
 - Bank of America
 - Barclays
 - BlackRock
@@ -280,7 +288,6 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Brevan Howard
 - CME Group
 - Calamos Investments
-- Capital Group
 - Capital One
 - Carlyle
 - Cboe Global Markets
@@ -294,7 +301,6 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Coursera
 - D. E. Shaw
 - Deel
-- Deutsche Bank
 - Dimensional Fund Advisors
 - Discover Financial Services
 - Doist
@@ -302,29 +308,28 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Federal Reserve System
 - Felicis
 - Fidelity Investments
+- Fifth Third Bank
 - Fiserv
 - Five Rings
 - Founders Fund
-- Franklin Templeton
 - GenZVC
 - General Catalyst
-- Global Payments
 - Goldman Sachs
 - Google
 - Graham Capital Management
 - Greylock
+- Guardian Life
 - HashiCorp
 - Hyde Park Venture Partners
-- Index Ventures
-- Inmar Intelligence
-- Insight Partners
-- Intel
 - Invesco
-- Jain Global
+- JPMorgan Chase
 - Jump Capital
 - KKR
+- KeyBank
+- Khosla Ventures
 - LPL Financial
 - Lightbank
+- M&T Bank
 - M25
 - MFS Investment Management
 - Macquarie
@@ -341,12 +346,10 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Netflix
 - Neuberger Berman
 - Northern Trust Asset Management
-- Nuveen
+- Northwestern Mutual
 - OCA Ventures
 - Oaktree Capital Management
 - Origin Ventures
-- PGIM
-- PIMCO
 - Pacific Life
 - Packback
 - Peak6
@@ -361,15 +364,12 @@ No official source was enumerated (custom careers portal, unsupported ATS, form-
 - Synchrony
 - T. Rowe Price
 - Tempus AI
-- The Hartford
 - Thoma Bravo
-- Travelers
 - Two Sigma
 - U.S. Bank
 - Uptake
 - Vanguard
 - Viking Global Investors
 - Vista Equity Partners
-- Wells Fargo
 - Wind Point Partners
 - dbt Labs
